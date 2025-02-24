@@ -26,8 +26,8 @@ publisher:
 #
 dependencies:
   hl7.fhir.uv.fhir-clinical-document: 1.0.0
-  hl7.fhir.au.core: 1.0.0
-  hl7.fhir.au.base: 5.0.0
+  hl7.fhir.au.core: 1.0.1
+  hl7.fhir.au.base: 5.0.1
 #   hl7.fhir.us.mcode:
 #     id: mcode
 #     uri: http://hl7.org/fhir/us/mcode/ImplementationGuide/hl7.fhir.us.mcode

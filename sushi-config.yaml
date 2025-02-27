@@ -3,22 +3,27 @@
 # │  used properties are included. For a list of all supported properties and their functions,     │
 # │  see: https://fshschool.org/docs/sushi/configuration/.                                         │
 # ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
-id: fhir.example
-canonical: http://example.org
-name: au-aged-care-clinical-note
+id: au.digitalhealth.r4.AgedCareClinicalNote
+canonical: http://ns.electronichealth.net.au/fhir/cn
+name: AgedCareClinicalNote
 # title: Example Title
 # description: Example Implementation Guide for getting started with SUSHI
 status: draft # draft | active | retired | unknown
+extension:
+  - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+    valueCode: draft
+  - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm  #<<<<< the default FMM level for the artifacts in this IG
+    valueInteger: 0
 version: 0.1.0
 fhirVersion: 4.0.1 # https://www.hl7.org/fhir/valueset-FHIR-version.html
 copyrightYear: 2025+
 releaseLabel: ci-build
-# license: CC0-1.0 # https://www.hl7.org/fhir/valueset-spdx-license.html
-# jurisdiction: urn:iso:std:iso:3166#US "United States of America" # https://www.hl7.org/fhir/valueset-jurisdiction.html
+license: Apache-2.0 # https://www.hl7.org/fhir/valueset-spdx-license.html
+jurisdiction: urn:iso:std:iso:3166#AU "Australia" # https://www.hl7.org/fhir/valueset-jurisdiction.html
 publisher:
-  name: Example Publisher
+  name: Australian Digital Health Agency
   url: http://example.org/example-publisher
-  # email: test@example.org
+  email: help@digitalhealth.gov.au
 
 # The dependencies property corresponds to IG.dependsOn. The key is the
 # package id and the value is the version (or dev/current). For advanced
@@ -45,14 +50,21 @@ dependencies:
 # with supported extensions (e.g., .md/.xml) will be treated as
 # sub-pages.
 #
-# pages:
-#   index.md:
-#     title: Example Home
-#   implementation.xml:
-#   examples.xml:
-#     title: Examples Overview
-#     simpleExamples.xml:
-#     complexExamples.xml:
+pages:
+  index.md:
+    title: Home
+  profiles-and-extensions.md:
+    title: Profiles-and-Extensions  
+  conformance.md:
+    title: Conformance Overview
+  terminology.md:
+    title: Terminology
+  artefacts.md:
+    title: Artefacts
+  disclaimers.md:
+    title: Disclaimers
+  downloads.md:
+    title: Downloads
 #
 #
 # The parameters property represents IG.definition.parameter. Rather
@@ -64,9 +76,36 @@ dependencies:
 # For parameters defined by the FHIR Tools IG see:
 # http://build.fhir.org/ig/FHIR/fhir-tools-ig/branches/master/CodeSystem-ig-parameters.html
 #
-# parameters:
-#   excludettl: true
-#   validation: [allow-any-extensions, no-broken-links]
+# parameters:  # see https://confluence.hl7.org/display/FHIR/Implementation+Guide+Parameters
+#   path-resource:
+#     input/resources
+#     fsh-generated/resources
+#   path-pages:
+#     - input/pagecontent
+#     - input/intro-notes
+#     - fsh-generated/includes
+#     - input/resources  
+#     #- input/summaries
+#   # path-expansion-params: '../../input/_resources/exp-params.json' 
+#   active-tables: false
+#   apply-contact: true
+#   apply-jurisdiction: true
+#   apply-publisher: true
+#   apply-version: true
+#   show-inherited-invariants: false
+#   usage-stats-opt-out: true
+#   excludexml: false
+#   excludejson: false
+#   excludettl: false
+#   excludemap: true
+#   shownav: false
+#  logging:
+#     - tx #tx: Messages describing the use of the terminology server (for debugging)
+#     - html #html: Log when validating an html page (troubleshooting only - leave off)
+#     - generate #generate: Log when producing an individual resource (troubleshooting only - leave off)
+#     - init #init: Messages describing the start up process (for debugging)
+#     - progress #progress: Overall progress messages
+#   releaselabel: CI Build
 #
 # ╭────────────────────────────────────────────menu.xml────────────────────────────────────────────╮
 # │ The menu property will be used to generate the input/menu.xml file. The menu is represented    │
@@ -79,6 +118,12 @@ dependencies:
 menu:
   Home: index.html
   Artifacts: artifacts.html
+  FHIR Artefacts:
+    "Profiles-and-Extensions": profiles-and-extensions.html
+    "Terminology": terminology.html
+  Conformance: conformance.html
+  Disclaimers: disclaimers.html
+  Downloads: downloads.html
 
 # ╭───────────────────────────Less Common Implementation Guide Properties──────────────────────────╮
 # │  Uncomment the properties below to configure additional properties on the ImplementationGuide  │
@@ -89,12 +134,12 @@ menu:
 # contact directly and follow the format outlined in the ImplementationGuide resource and
 # ContactDetail.
 #
-# contact:
-#   - name: Bob Smith
-#     telecom:
-#       - system: email # phone | fax | email | pager | url | sms | other
-#         value: bobsmith@example.org
-#         use: work
+contact:
+  - name: Australian Digital Health Agency
+    telecom:
+      - system: email # phone | fax | email | pager | url | sms | other
+        value: mailto:help@digitalhealth.gov.au
+        use: work
 #
 #
 # The global property corresponds to the IG.global property, but it
@@ -177,6 +222,10 @@ menu:
 # * useContext
 # * copyright
 # * packageId
+experimental: false
+# * useContext
+copyright: Copyright © 2025 Australian Digital Health Agency - All rights reserved. This content is licensed under a Creative Commons Attribution 4.0 International License. See [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/)
+packageId: au.digitalhealth.r4.AgedCareClinicalNote
 #
 #
 # ╭──────────────────────────────────────────SUSHI flags───────────────────────────────────────────╮

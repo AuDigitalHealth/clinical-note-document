@@ -1,13 +1,13 @@
 
 Alias: $au-hpio = http://hl7.org.au/fhir/StructureDefinition/au-hpio
 Alias: $au-timezone = http://hl7.org.au/fhir/StructureDefinition/au-timezone
-Alias: $cn-healthcare-service-type = http://ns.electronichealth.net.au/fhir/hc/ValueSet/hc-healthcare-service-type
+Alias: $cn-healthcare-service-type = http://ns.electronichealth.net.au/fhir/cn/ValueSet/cn-healthcare-service-type
 
 Profile: HCHealthcareService
 Parent: AUBaseHealthcareService
 Id: hc-healthcareservice
-Title: "HC Healthcare Service"
-Description: "This profile defines a provider HealthConnect entry for a healthcare service or category of services delivered at a location by an organisation."
+Title: "CN Healthcare Service"
+Description: "This profile defines a provider ClinicalNote entry for a healthcare service or category of services delivered at a location by an organisation."
 * ^status = #draft
 * ^experimental = false
 * obeys inv-cn-01

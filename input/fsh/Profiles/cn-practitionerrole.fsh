@@ -43,7 +43,7 @@ Description: "This profile defines a practitioner in role for an organisation at
 * location ^short = "Location at which this role is provided. Reference to be the same Location as the referenced HealthcareService for this role."
 * location ^definition = "Location details describing where the role is being provided."
 * healthcareService 1..1 
-* healthcareService only Reference(HCHealthcareService)
+* healthcareService only Reference(CNHealthcareService)
 * healthcareService ^short = "Healthcare service at which this role is provided."
 * healthcareService ^definition = "Healthcare details describing where the role is being provided."
 * telecom 

@@ -7,6 +7,9 @@ Description: "This profile specialises the [FHIR Clinical Document Composition P
 // @TODO:Tarek Look at FHIR Clinical Document Composition and constrain unneeded stuff
 * extension[information-recipient] 1..*
 * extension[information-recipient].extension[party].valueReference ^short = "If Practitioner details are known, use PractitionerRole profile. Otherwise, use the Organisation profile."
+
+* extension[information-recipient].extension[type].valueCodeableConcept from $participation-information-recipient (required)
+
 * extension[information-recipient].extension[party].valueReference only Reference(AUAgedCareClinNoteOrganization or AUAgedCareClinNotePractitionerRole)
 
 * type ^short = "Progress note.. is this the right code?"
@@ -44,7 +47,7 @@ Description: "This profile specialises the [FHIR Clinical Document Composition P
 // * section[sectionNarrative].extension[section-note] ^short = "Additional notes that apply to the section (but not to specific resource)."
 // * section[sectionNarrative].extension[section-note] ^definition = "Additional notes that apply to the section (but not to specific resource)."
 
-* section.text 1..1
+* section[sectionNarrative].text 1..1
 * section[sectionNarrative].code = $loinc#61149-1
 * section[sectionNarrative].entry only Reference(DocumentReference)
 * section[sectionNarrative].entry MS
@@ -57,7 +60,7 @@ Description: "This profile specialises the [FHIR Clinical Document Composition P
 * section[sectionNarrative].entry[attachment] only Reference(AUAgedCareClinNoteDocumentReference)
 
 
-* section.text 1..1
+* section[sectionMedications].text 1..1
 * section[sectionMedications] ^short = "Medications Section"
 * section[sectionMedications] ^definition = "The medications section details current and/or past medications taken by the patient. This is not a prescription or a legally recognised medicine chart."
 

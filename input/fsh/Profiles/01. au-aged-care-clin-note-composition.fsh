@@ -21,9 +21,7 @@ Description: "This profile specialises the [FHIR Clinical Document Composition P
 * author 1..1
 * author only Reference(AUAgedCareClinNoteOrganization or AUAgedCareClinNotePractitionerRole)
 
-
 * custodian only Reference(AUAgedCareClinNoteOrganization)
-
 
 * section ^slicing.discriminator[0].type = #pattern
 * section ^slicing.discriminator[=].path = "code"
@@ -43,10 +41,6 @@ Description: "This profile specialises the [FHIR Clinical Document Composition P
 * section[sectionNarrative] ^short = "Narrative Section"
 * section[sectionNarrative] ^definition = "The narrative section details relevant clinical data for the identified patient."
 
-// * section[sectionNarrative].extension contains Note named section-note 0..1
-// * section[sectionNarrative].extension[section-note] ^short = "Additional notes that apply to the section (but not to specific resource)."
-// * section[sectionNarrative].extension[section-note] ^definition = "Additional notes that apply to the section (but not to specific resource)."
-
 * section[sectionNarrative].text 1..1
 * section[sectionNarrative].code = $loinc#61149-1
 * section[sectionNarrative].entry only Reference(DocumentReference)
@@ -59,14 +53,9 @@ Description: "This profile specialises the [FHIR Clinical Document Composition P
 * section[sectionNarrative].entry contains attachment 0..* MS
 * section[sectionNarrative].entry[attachment] only Reference(AUAgedCareClinNoteDocumentReference)
 
-
 * section[sectionMedications].text 1..1
 * section[sectionMedications] ^short = "Medications Section"
 * section[sectionMedications] ^definition = "The medications section details current and/or past medications taken by the patient. This is not a prescription or a legally recognised medicine chart."
-
-// * section[sectionNarrative].extension contains Note named section-note 0..1
-// * section[sectionNarrative].extension[section-note] ^short = "Additional notes that apply to the section (but not to specific resource)."
-// * section[sectionNarrative].extension[section-note] ^definition = "Additional notes that apply to the section (but not to specific resource)."
 
 * section[sectionMedications].code = $loinc#10160-0
 * section[sectionMedications].entry only Reference(MedicationStatement)

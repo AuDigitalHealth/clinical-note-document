@@ -5,5 +5,75 @@ Title: "AU Aged Care Clinical Note - Composition"
 Description: "This profile specialises the [FHIR Clinical Document Composition Profile](https://build.fhir.org/ig/HL7/fhir-clinical-document/StructureDefinition-clinical-document-composition.html) for the purposes of an Aged Care Clinical Note in Australia. .... *** Place Holder ***" // @TODO:Tarek
 
 // @TODO:Tarek Look at FHIR Clinical Document Composition and constrain unneeded stuff
+* extension[information-recipient] 1..*
+* extension[information-recipient].extension[party].valueReference ^short = "If Practitioner details are known, use PractitionerRole profile. Otherwise, use the Organisation profile."
+* extension[information-recipient].extension[party].valueReference only Reference(AUAgedCareClinNoteOrganization or AUAgedCareClinNotePractitionerRole)
+
+* type ^short = "Progress note.. is this the right code?"
+* type.coding = $loinc#11506-3
 
 * subject only Reference(AUAgedCareClinNotePatient)
+
+* author ^short = "If Practitioner details are known, use PractitionerRole profile. Otherwise, use the Organisation profile."
+* author 1..1
+* author only Reference(AUAgedCareClinNoteOrganization or AUAgedCareClinNotePractitionerRole)
+
+
+* custodian only Reference(AUAgedCareClinNoteOrganization)
+
+
+* section ^slicing.discriminator[0].type = #pattern
+* section ^slicing.discriminator[=].path = "code"
+* section ^slicing.ordered = false
+* section ^slicing.rules = #open
+* section ^short = "Sections composing the aged care clinical note"
+* section ^definition = "The root of the sections that make up the aged care clinical note composition."
+
+* section.extension contains $section-note named section-note 0..1
+* section.extension[section-note] ^short = "Additional notes that apply to the section (but not to a specific resource)."
+* section.extension[section-note] ^definition = "Additional notes that apply to the section (but not to a specific resource)."
+
+* section contains
+    sectionNarrative 0..1 MS and
+    sectionMedications 0..1 MS
+
+* section[sectionNarrative] ^short = "Narrative Section"
+* section[sectionNarrative] ^definition = "The narrative section details relevant clinical data for the identified patient."
+
+// * section[sectionNarrative].extension contains Note named section-note 0..1
+// * section[sectionNarrative].extension[section-note] ^short = "Additional notes that apply to the section (but not to specific resource)."
+// * section[sectionNarrative].extension[section-note] ^definition = "Additional notes that apply to the section (but not to specific resource)."
+
+* section.text 1..1
+* section[sectionNarrative].code = $loinc#61149-1
+* section[sectionNarrative].entry only Reference(DocumentReference)
+* section[sectionNarrative].entry MS
+* section[sectionNarrative].entry ^slicing.discriminator[0].type = #profile
+* section[sectionNarrative].entry ^slicing.discriminator[=].path = "resolve()"
+* section[sectionNarrative].entry ^slicing.rules = #open
+* section[sectionNarrative].entry ^short = "Attachments that are relevant to this section."
+* section[sectionNarrative].entry ^definition = "The narrative section may be supported by any number of attachments in any format"
+* section[sectionNarrative].entry contains attachment 0..* MS
+* section[sectionNarrative].entry[attachment] only Reference(AUAgedCareClinNoteDocumentReference)
+
+
+* section.text 1..1
+* section[sectionMedications] ^short = "Medications Section"
+* section[sectionMedications] ^definition = "The medications section details current and/or past medications taken by the patient. This is not a prescription or a legally recognised medicine chart."
+
+// * section[sectionNarrative].extension contains Note named section-note 0..1
+// * section[sectionNarrative].extension[section-note] ^short = "Additional notes that apply to the section (but not to specific resource)."
+// * section[sectionNarrative].extension[section-note] ^definition = "Additional notes that apply to the section (but not to specific resource)."
+
+* section[sectionMedications].code = $loinc#10160-0
+* section[sectionMedications].entry only Reference(MedicationStatement)
+* section[sectionMedications].entry MS
+* section[sectionMedications].entry ^slicing.discriminator[0].type = #profile
+* section[sectionMedications].entry ^slicing.discriminator[=].path = "resolve()"
+* section[sectionMedications].entry ^slicing.rules = #open
+* section[sectionMedications].entry ^short = "Medication statements that are relevant to this section."
+* section[sectionMedications].entry ^definition = "The medications section may include any number of relevant medication statements"
+* section[sectionMedications].entry contains medicationStatement 0..* MS
+* section[sectionMedications].entry[medicationStatement] only Reference(AUAgedCareClinNoteMedicationStatement)
+
+

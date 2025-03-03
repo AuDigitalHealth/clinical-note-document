@@ -7,6 +7,7 @@ Description: "TBD"
 * ^status = #draft
 * ^experimental = false
 
-
 * practitioner only Reference(AUAgedCareClinNotePractitioner)
+
+* organization 1..1
 * organization only Reference(AUAgedCareClinNoteOrganization)

@@ -54,7 +54,7 @@ pages:
   index.md:
     title: Home
   profiles-and-extensions.md:
-    title: Profiles-and-Extensions  
+    title: Profiles and Extensions  
   conformance.md:
     title: Conformance Overview
   terminology.md:
@@ -119,7 +119,7 @@ menu:
   Home: index.html
   Artifacts: artifacts.html
   FHIR Artefacts:
-    "Profiles-and-Extensions": profiles-and-extensions.html
+    "Profiles and Extensions": profiles-and-extensions.html
     "Terminology": terminology.html
   Conformance: conformance.html
   Disclaimers: disclaimers.html

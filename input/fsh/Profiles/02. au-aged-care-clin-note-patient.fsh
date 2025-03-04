@@ -33,12 +33,12 @@ Description: "This profile defines a patient who is a resident or a consumer of 
 
 * identifier 1..
 * identifier ^short = "Patient's identifiers"
-* name 1.. 
+* name 1..
 * name.family 1..
 * name.family ^short = "Patient's family name"
 * name.given 1..
 * name.given ^short = "Patient's given name"
-* gender 1..
+* gender from http://hl7.org/fhir/ValueSet/administrative-gender
 * gender ^short = "male | female | other | unknown"
 * gender ^definition = "Patient's sex"
 * birthDate ^short = "Patient's date of birth"

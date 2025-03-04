@@ -1,4 +1,4 @@
-Alias: $au-informal-carer-existence-indicator = http://ns.electronichealth.net.au/fhir/cn/ValueSet/au-informal-carer-existence-indicator
+Alias: $au-informal-carer-existence-indicator = http://ns.electronichealth.net.au/fhir/cn/ValueSet/au-informal-carer-existence-indicator-vs
 
 Extension: AUInformalCarerExistenceIndicator
 Id: au-informal-carer-existence-indicator

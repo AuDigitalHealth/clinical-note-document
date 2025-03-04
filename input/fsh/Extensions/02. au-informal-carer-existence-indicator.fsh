@@ -1,5 +1,3 @@
-Alias: $au-informal-carer-existence-indicator = http://ns.electronichealth.net.au/fhir/cn/ValueSet/au-informal-carer-existence-indicator-vs
-
 Extension: AUInformalCarerExistenceIndicator
 Id: au-informal-carer-existence-indicator
 Title: "Informal Carer Existence Indicator"
@@ -14,7 +12,7 @@ Context: Patient
 * url = "http://ns.electronichealth.net.au/fhir/cn/StructureDefinition/au-informal-carer-existence-indicator" (exactly)
 * value[x] 1..
 * value[x] only Coding
-* value[x] from $au-informal-carer-existence-indicator (required)
+* value[x] from AUInformalCarerExistenceIndicatorValueSet (required)
 * value[x] ^short = "Informal Carer Existence Indicator coding"
 * value[x] ^definition = "Coding of the Informal Carer Existence."
 * value[x] ^binding.description = "Informal carer existence coding"

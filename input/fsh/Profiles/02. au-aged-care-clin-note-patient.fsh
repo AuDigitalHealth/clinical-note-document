@@ -30,6 +30,7 @@ Description: "This profile defines a patient who is a resident or a consumer of 
 * extension[AustralianIndigenousStatus] ^short = "Patient's indigenous status"
 
 * extension[AUInformalCarerExistenceIndicator] ^short = "Patient's informal carer existence indicator"
+* extension[AUInformalCarerExistenceIndicator].valueCoding from AUInformalCarerExistenceIndicatorValueSet (required)
 
 * identifier 1..
 * identifier ^short = "Patient's identifiers"

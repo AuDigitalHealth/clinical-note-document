@@ -2,7 +2,7 @@ Profile: AUAgedCareClinNotePatient
 Parent: AUCorePatient
 Id: au-aged-care-clin-note-patient
 Title: "AU Aged Care Clinical Note - Patient"
-Description: "This profile defines a patient who is a resident or a consumer of Aged Care Clinical Note"
+Description: "This profile defines a patient who is a resident or a consumer of Aged Care Clinical Note."
 
 * ^status = #draft
 * ^experimental = false

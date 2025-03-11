@@ -11,6 +11,8 @@ Description: "This profile constrains [AU Core Organization](https://build.fhir.
 * . ^short = "A department or a unit within a healthcare organisation in Australian Aged Care Clinical Note context"
 
 * identifier only Identifier
+* identifier[hpio] 0..0
+* identifier[abn] 0..0
 
 * partOf 1..1
 * partOf only Reference(AUAgedCareClinNoteOrganization)

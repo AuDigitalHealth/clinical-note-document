@@ -8,5 +8,5 @@ The following are the indented usage scenarios for this profile:
 
 The following are the key changes made to the parent [AU Core Organization](https://build.fhir.org/ig/hl7au/au-fhir-core/StructureDefinition-au-core-organization.html) to meet the requirements of this Implementation Guide:
 
-- `Organization.identifier` is still optional and can only be of type [Identifier](https://hl7.org/fhir/R4/datatypes.html#Identifier) to avoid using HPIO, ABN or other identifier types not applicable to departments or units.
+- `Organization.identifier` is still optional and can only be of type [Identifier](https://hl7.org/fhir/R4/datatypes.html#Identifier). Slices for HPIO, ABN, and other identifier types not applicable to departments or units are not allowed.
 - `Organization.partOf` was made mandatory and *SHALL* reference an [AU Aged Care Clinical Note - Organization](StructureDefinition-au-aged-care-clin-note-organization.html)

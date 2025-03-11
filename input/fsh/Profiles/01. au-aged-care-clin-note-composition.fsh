@@ -8,7 +8,7 @@ Description: "This profile specialises the [FHIR Clinical Document Composition P
 * extension[information-recipient] 1..*
 * extension[information-recipient].extension[party].valueReference ^short = "If Practitioner details are known, use PractitionerRole profile. Otherwise, use the Organisation profile."
 
-* extension[information-recipient].extension[type].valueCodeableConcept from $participation-information-recipient (required)
+* extension[information-recipient].extension[type].valueCodeableConcept from InformationRecipientVS (required)
 
 * extension[information-recipient].extension[party].valueReference only Reference(AUAgedCareClinNoteOrganization or AUAgedCareClinNoteDepartment or AUAgedCareClinNotePractitionerRole)
 

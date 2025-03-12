@@ -1,9 +1,8 @@
-Alias: $v2-0203 = http://terminology.hl7.org.au/CodeSystem/v2-0203
-
 Instance: au-aged-care-clin-note-practitionerrole-ex
-InstanceOf: PractitionerRole
+InstanceOf: AUAgedCareClinNotePractitionerRole
 Usage: #example
-* meta.profile = "http://ns.electronichealth.net.au/fhir/cn/StructureDefinition/au-aged-care-clin-note-practitionerrole"
+Title: "AU Aged Care Clinical Note - PractitionerRole example"
+Description: "An example of a practitionerrole with Medicare provider number."
 * identifier.type = $v2-0203#UPIN
 * identifier.type.text = "Medicare Provider Number"
 * identifier.system = "http://ns.electronichealth.net.au/id/medicare-provider-number"

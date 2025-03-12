@@ -4,7 +4,6 @@ Id: au-aged-care-clin-note-practitionerrole
 Title: "AU Aged Care Clinical Note - PractitionerRole"
 Description: "This profile of PractitionerRole defines a Aged Care Health Note Practitioner Role."
 
-* identifier 1..
 * identifier ^short = "Healthcare provider's identifier"
 * practitioner only Reference(AUAgedCareClinNotePractitioner)
 * organization 1..1

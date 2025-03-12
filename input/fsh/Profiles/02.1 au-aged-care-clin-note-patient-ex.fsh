@@ -1,21 +1,13 @@
-Alias: $australian-indigenous-status-cs = https://healthterminologies.gov.au/fhir/CodeSystem/australian-indigenous-status-1
-Alias: $au-informal-carer-existence-indicator-cs = http://ns.electronichealth.net.au/fhir/cn/CodeSystem/au-informal-carer-existence-indicator-cs
-Alias: $sct = http://snomed.info/sct
-Alias: $ihi-status-1 = https://healthterminologies.gov.au/fhir/CodeSystem/ihi-status-1
-Alias: $ihi-record-status-1 = https://healthterminologies.gov.au/fhir/CodeSystem/ihi-record-status-1
-Alias: $v2-0203 = http://terminology.hl7.org/CodeSystem/v2-0203
-Alias: $date-accuracy-indicator-1 = https://healthterminologies.gov.au/fhir/CodeSystem/date-accuracy-indicator-1
-
 Instance: au-aged-care-clin-note-patient-ex
-InstanceOf: Patient
+InstanceOf: AUAgedCareClinNotePatient
 Usage: #example
-* meta.profile = "http://ns.electronichealth.net.au/fhir/cn/StructureDefinition/au-aged-care-clin-note-patient"
+Title: "AU Aged Care Clinical Note - Anne Thompson"
+Description: "An example of patient Anne Thompson with IHI, Medicare number and Medical record number"
 * extension[AustralianIndigenousStatus].valueCoding = $australian-indigenous-status-cs#1 "Aboriginal but not Torres Strait Islander origin"
 * extension[AUInformalCarerExistenceIndicator].valueCoding = $au-informal-carer-existence-indicator-cs#1 "Yes"
-
-* extension[+].extension.url = "value"
-* extension[=].extension.valueCodeableConcept = $sct#446141000124107 "Identifies as female gender (finding)"
-* extension[=].url = "http://hl7.org/fhir/StructureDefinition/individual-genderIdentity"
+// * extension[PGenderIdentity].extension.url = "value"
+* extension[PGenderIdentity].extension[value].valueCodeableConcept = $sct#446141000124107 "Identifies as female gender (finding)"
+* extension[PGenderIdentity].url = "http://hl7.org/fhir/StructureDefinition/individual-genderIdentity"
 
 * identifier.extension[IHIStatus].valueCoding = $ihi-status-1#active
 * identifier[=].extension[IHIRecordStatus].valueCoding = $ihi-record-status-1#verified "verified"

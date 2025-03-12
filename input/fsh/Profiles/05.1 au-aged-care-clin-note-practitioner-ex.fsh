@@ -1,11 +1,8 @@
-Alias: $v2-0203 = http://terminology.hl7.org/CodeSystem/v2-0203
-Alias: $v2-0203_1 = http://terminology.hl7.org.au/CodeSystem/v2-0203
-Alias: $1220.0 = http://www.abs.gov.au/ausstats/abs@.nsf/mf/1220.0
-
 Instance: au-aged-care-clin-note-practitioner-ex
-InstanceOf: Practitioner
+InstanceOf: AUAgedCareClinNotePractitioner
 Usage: #example
-* meta.profile = "http://ns.electronichealth.net.au/fhir/cn/StructureDefinition/au-aged-care-clin-note-practitioner"
+Title: "AU Aged Care Clinical Note - Dr Helen Mayo"
+Description: "An example of practitioner Helen Mayo at Down under hospital"
 * identifier[0].type = $v2-0203#NPI "National provider identifier"
 * identifier[=].type.text = "HPI-I"
 * identifier[=].system = "http://ns.electronichealth.net.au/id/hi/hpii/1.0"

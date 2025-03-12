@@ -3,15 +3,6 @@ Parent: AUCorePatient
 Id: au-aged-care-clin-note-patient
 Title: "AU Aged Care Clinical Note - Patient"
 Description: "This profile defines a patient who is a resident or a consumer of Aged Care Clinical Note."
-
-* ^status = #draft
-* ^experimental = false
-* ^publisher = "Australian Digital Health Agency"
-* ^date = "2025-03-04"
-* ^contact.telecom.system = #email
-* ^contact.telecom.value = "help@digitalhealth.gov.au"
-* ^copyright = "Copyright © 2025 Australian Digital Health Agency - All rights reserved. This content is licensed under a Creative Commons Attribution 4.0 International License. See https://creativecommons.org/licenses/by/4.0/."
-
 * . ^short = "Identification details for the patient"
 * obeys inv-cn-01
 * obeys inv-cn-02
@@ -38,7 +29,7 @@ Description: "This profile defines a patient who is a resident or a consumer of 
 * name[preferredlName].use = #usual (exactly)
 * name.family 1..
 * name.family ^short = "Patient's family name"
-* name.given 1..
+// * name.given 1..
 * name.given ^short = "Patient's given name"
 * gender from http://hl7.org/fhir/ValueSet/administrative-gender
 * gender ^short = "Patient's sex (male | female | other | unknown)"

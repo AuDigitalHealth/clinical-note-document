@@ -1,11 +1,21 @@
+Invariant: FamilyNameLength
+Description: "Family name must be between 1 and 40 characters, allowing the alphabetic and numeric character sets (including special characters), and may contain blank characters as per METeOR id 613331"
+* severity = #warning
+* expression = "Patient.name.family.matches('^.{1,40}$')"
+
+Invariant: GivenNameLength
+Description: "Given name must be between 1 and 40 characters, allowing the alphabetic and numeric character sets (including special characters), and may contain blank characters as per METeOR id 613340"
+* severity = #warning
+* expression = "Patient.name.given.matches('^.{1,40}$')"
+
 Profile: AUAgedCareClinNotePatient
 Parent: AUCorePatient
 Id: au-aged-care-clin-note-patient
 Title: "AU Aged Care Clinical Note - Patient"
 Description: "This profile defines a patient who is a resident or a consumer of Aged Care Clinical Note."
 * . ^short = "Identification details for the patient"
-* obeys inv-cn-01
-* obeys inv-cn-02
+* obeys FamilyNameLength
+* obeys GivenNameLength
 
 * extension contains
     au-informal-carer-existence-indicator named AUInformalCarerExistenceIndicator 0..*
@@ -37,13 +47,5 @@ Description: "This profile defines a patient who is a resident or a consumer of 
 * birthDate.extension[DateAccuracyIndicator] ^short = "Patient's date of birth accuracy indicator"
 * birthDate.extension[DateAccuracyIndicator] 0.. 
 
-Invariant: inv-cn-01
-Description: "The maximum character length of the family name should be 40 characters as per METeOR id 613331"
-* severity = #warning
-* expression = "Patient.name.family.matches('^[a-zA-Z0-9]{0,40}$')"
 
-Invariant: inv-cn-02
-Description: "The maximum character length of the given name should be 40 characters as per METeOR id 613340"
-* severity = #warning
-* expression = "Patient.name.given.matches('^[a-zA-Z0-9]{0,40}$')"
 

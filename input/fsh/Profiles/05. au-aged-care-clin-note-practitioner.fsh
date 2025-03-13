@@ -1,9 +1,15 @@
+Invariant: PracIdentifierLength
+Description: "Identifier must be between 1 and 20 characters, allowing the alphabetic and numeric character sets (including special characters), and may contain blank characters."
+Expression: "identifier.value.matches('^.{1,20}$')"
+Severity: #error
+
 Profile: AUAgedCareClinNotePractitioner
 Parent: AUCorePractitioner
 Id: au-aged-care-clin-note-practitioner
 Title: "AU Aged Care Clinical Note - Practitioner"
 Description: "This profile defines a practitioner, in an Australian Aged Care Clinical Note context."
-* identifier 1..
+* identifier 1..*
+* identifier.value obeys PracIdentifierLength
 * identifier ^short = "Healthcare provider's identifier"
 * name.family ^short = "Healthcare provider's family name"
 * name.given ^short = "Healthcare provider's given name"

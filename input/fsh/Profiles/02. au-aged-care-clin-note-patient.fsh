@@ -10,6 +10,7 @@ Description: "This profile defines a patient who is a resident or a consumer of 
 * extension contains
     au-informal-carer-existence-indicator named AUInformalCarerExistenceIndicator 0..*
 
+* extension[PGenderIdentity] 1..
 * extension[PGenderIdentity] ^short = "Patient's gender"
 * extension[PGenderIdentity].extension[value].valueCodeableConcept from GenderIdentity (preferred)
 * extension[AustralianIndigenousStatus] ^short = "Patient's indigenous status"
@@ -30,12 +31,11 @@ Description: "This profile defines a patient who is a resident or a consumer of 
 * name.family 1..
 * name.family ^short = "Patient's family name"
 * name.given ^short = "Patient's given name"
-* gender from http://hl7.org/fhir/ValueSet/administrative-gender
 * gender ^short = "Patient's sex (male | female | other | unknown)"
 * gender ^definition = "Patient's sex"
 * birthDate ^short = "Patient's date of birth"
 * birthDate.extension[DateAccuracyIndicator] ^short = "Patient's date of birth accuracy indicator"
-* birthDate.extension[DateAccuracyIndicator] 1.. 
+* birthDate.extension[DateAccuracyIndicator] 0.. 
 
 Invariant: inv-cn-01
 Description: "The maximum character length of the family name should be 40 characters as per METeOR id 613331"

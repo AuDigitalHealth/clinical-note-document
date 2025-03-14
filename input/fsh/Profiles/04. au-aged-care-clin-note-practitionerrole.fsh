@@ -2,12 +2,9 @@ Profile: AUAgedCareClinNotePractitionerRole
 Parent: AUCorePractitionerRole
 Id: au-aged-care-clin-note-practitionerrole
 Title: "AU Aged Care Clinical Note - PractitionerRole"
-Description: "TBD"
+Description: "This profile of PractitionerRole defines a Aged Care Health Note Practitioner Role."
 
-* ^status = #draft
-* ^experimental = false
-
+* identifier ^short = "Healthcare provider's identifier"
 * practitioner only Reference(AUAgedCareClinNotePractitioner)
-
 * organization 1..1
 * organization only Reference(AUAgedCareClinNoteOrganization)

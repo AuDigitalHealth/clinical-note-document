@@ -4,4 +4,4 @@ Alias: $loinc = http://loinc.org
 Alias: $section-note = http://hl7.org/fhir/StructureDefinition/note
 Alias: $v3-participation-type = http://terminology.hl7.org/CodeSystem/v3-ParticipationType
 Alias: $v2-0203 = http://terminology.hl7.org.au/CodeSystem/v2-0203
-
+Alias: $1220.0 = http://www.abs.gov.au/ausstats/abs@.nsf/mf/1220.0

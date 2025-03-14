@@ -1,6 +1,6 @@
 Invariant: OrgIdentifierLength
 Description: "Identifier must be between 1 and 20 characters, allowing the alphabetic and numeric character sets (including special characters), and may contain blank characters."
-Expression: "identifier.value.matches('^.{1,20}$')"
+Expression: "value.length() >= 1 and value.length() <= 20"
 Severity: #error
 
 Profile: AUAgedCareClinNoteOrganization
@@ -15,7 +15,7 @@ Description: "This profile constrains [AU Core Organization](https://build.fhir.
 * . ^short = "A healthcare organisation in Australian Aged Care Clinical Note context"
 
 * identifier 1..*
-* identifier.value obeys OrgIdentifierLength
+* identifier obeys OrgIdentifierLength
 
 * address only AustralianAddress
 * address.city 1..1

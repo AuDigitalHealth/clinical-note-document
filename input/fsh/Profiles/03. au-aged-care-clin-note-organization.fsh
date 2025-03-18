@@ -1,12 +1,21 @@
+Invariant: OrgIdentifierLength
+Description: "Identifier must be between 1 and 20 characters, allowing the alphabetic and numeric character sets (including special characters), and may contain blank characters."
+Expression: "value.length() >= 1 and value.length() <= 20"
+Severity: #error
+
 Profile: AUAgedCareClinNoteOrganization
 Parent: AUCoreOrganization
 Id: au-aged-care-clin-note-organization
 Title: "AU Aged Care Clinical Note - Organization"
-Description: "TBD"
+Description: "This profile constrains [AU Core Organization](https://build.fhir.org/ig/hl7au/au-fhir-core/StructureDefinition-au-core-organization.html) to meet the requirements of this Implementation Guide for a healthcare organisation. Implementers are highly encouraged to review AU Core Organization profile before using this profile."
 
 * ^status = #draft
 * ^experimental = false
 
-* . ^short = "An organisation in Australian aged care clinical note context"
+* . ^short = "A healthcare organisation in Australian Aged Care Clinical Note context"
 
-* identifier[hpio] 1..1
+* identifier 1..*
+* identifier obeys OrgIdentifierLength
+
+* address only AustralianAddress
+* address.city 1..1

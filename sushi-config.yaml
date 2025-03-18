@@ -76,7 +76,8 @@ pages:
 # For parameters defined by the FHIR Tools IG see:
 # http://build.fhir.org/ig/FHIR/fhir-tools-ig/branches/master/CodeSystem-ig-parameters.html
 #
-# parameters:  # see https://confluence.hl7.org/display/FHIR/Implementation+Guide+Parameters
+parameters:  # see https://confluence.hl7.org/display/FHIR/Implementation+Guide+Parameters
+  path-expansion-params: '../../input/_resources/exp-params.json'
 #   path-resource:
 #     input/resources
 #     fsh-generated/resources

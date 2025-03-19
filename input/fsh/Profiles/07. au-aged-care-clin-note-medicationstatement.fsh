@@ -4,5 +4,9 @@ Id: au-aged-care-clin-note-medicationstatement
 Title: "AU Aged Care Clinical Note - MedicationStatement"
 Description: "TBD"
 
-* ^status = #draft
-* ^experimental = false
+* medicationReference only Reference(AUAgedCareClinNoteMedication)
+* medicationReference MS
+* subject only Reference(AUAgedCareClinNotePatient)
+* basedOn MS
+* reasonCode MS
+* dosage MS

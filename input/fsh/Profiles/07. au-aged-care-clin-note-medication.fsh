@@ -7,16 +7,15 @@ Description: "The purpose of this profile is to provide a core representation of
 * extension ^slicing.discriminator.type = #value
 * extension ^slicing.discriminator.path = "url"
 * extension ^slicing.rules = #open
+* extension ^slicing.description = "Extensions on Medications"
+* extension ^slicing.ordered = false
+
 * extension contains
-    MedicationBrandName named brandName 0..1 MS
-    // $medication-generic-name named genericName 0..1 
-// * extension[brandName] MS   
-// * extension[genericName] MS
-* extension[brandName] ^short = "Medication brand name"
-// * extension[genericName] ^short = "Medication generic drug name"
-// * ingredient 1..
-// * ingredient MS
-// * ingredient ^short = "Active ingredient prescribing (AIP)"
-// * ingredient.strength MS
-// * ingredient.strength ^short = "Medications requested as compound formulas"
-// * form MS
+    MedicationBrandName named brandName 0..1 MS and
+    MedicationGenericName named genericName 0..1 MS
+
+* ingredient 1..* MS
+* ingredient ^short = "Active ingredient prescribing (AIP)"
+* ingredient.strength MS
+* ingredient.strength ^short = "Medications requested as compound formulas"
+* form MS

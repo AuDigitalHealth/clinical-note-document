@@ -1,11 +1,11 @@
 Invariant: carer-indicator-error
 Description: "If indicator is not 'Yes', then no carers SHALL be provided."
-Expression: "extension.where(url = 'indicator').value.coding.where(system = 'http://ns.electronichealth.net.au/fhir/cn/CodeSystem/au-informal-carer-existence-indicator-cs' and code != '1') implies extension.where(url = 'carer').empty()"
+Expression: "extension.where(url = 'indicator').value.coding.where(system = 'http://ns.electronichealth.net.au/fhir/cn/CodeSystem/au-informal-carer-existence-indicator-cs').code != '1' implies extension.where(url = 'carer').empty()"
 Severity: #error
 
 Invariant: carer-indicator-warning
 Description: "If indicator is 'Yes', then at least one carer SHOULD be provided."
-Expression: "extension.where(url = 'indicator').value.coding.where(system = 'http://ns.electronichealth.net.au/fhir/cn/CodeSystem/au-informal-carer-existence-indicator-cs' and code = '1') and extension.where(url = 'carer').empty()"
+Expression: "extension.where(url = 'indicator').value.coding.where(system = 'http://ns.electronichealth.net.au/fhir/cn/CodeSystem/au-informal-carer-existence-indicator-cs').code = '1' implies extension.where(url = 'carer').value.exists()"
 Severity: #warning
 
 Extension: AUInformalCarer

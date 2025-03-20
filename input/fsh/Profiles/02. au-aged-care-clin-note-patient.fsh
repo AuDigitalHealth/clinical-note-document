@@ -27,6 +27,9 @@ Description: "This profile defines a patient who is a resident or a consumer of 
 * extension[indigenousStatus] ^short = "Patient's indigenous status"
 
 * extension[informalCarer] ^short = "Patient's informal carer information"
+//* extension[informalCarer] obeys carer-indicator-error
+//* extension[informalCarer] obeys carer-indicator-warning
+
 
 * identifier ^short = "Patient's identifiers"
 

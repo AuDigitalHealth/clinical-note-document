@@ -18,34 +18,30 @@ Description: "This profile defines a patient who is a resident or a consumer of 
 * obeys GivenNameLength
 
 * extension contains
-    au-informal-carer-existence-indicator named AUInformalCarerExistenceIndicator 0..*
+    AUInformalCarer named informalCarer 0..1
 
-* extension[PGenderIdentity] 1..
-* extension[PGenderIdentity] ^short = "Patient's gender"
-* extension[PGenderIdentity].extension[value].valueCodeableConcept from GenderIdentity (preferred)
-* extension[AustralianIndigenousStatus] ^short = "Patient's indigenous status"
-* extension[AUInformalCarerExistenceIndicator] ^short = "Patient's informal carer existence indicator"
-* extension[AUInformalCarerExistenceIndicator].valueCoding from AUInformalCarerExistenceIndicatorValueSet (required)
+* extension[genderIdentity] 1..*
+* extension[genderIdentity] ^short = "Patient's gender"
 
 * extension[indigenousStatus] 1..1
-* extension[PGenderIdentity] 1..
+* extension[indigenousStatus] ^short = "Patient's indigenous status"
 
-* identifier 1..
+* extension[informalCarer] ^short = "Patient's informal carer information"
+
 * identifier ^short = "Patient's identifiers"
-* name 1..*
+
 * name ^slicing.discriminator.type = #value
 * name ^slicing.discriminator.path = "use"
 * name ^slicing.rules = #open
 * name contains preferredlName 0..1
 * name[preferredlName].use = #usual (exactly)
-* name.family 1..
+* name.family 1..1
 * name.family ^short = "Patient's family name"
 * name.given ^short = "Patient's given name"
+
 * gender ^short = "Patient's sex (male | female | other | unknown)"
 * gender ^definition = "Patient's sex"
+
 * birthDate ^short = "Patient's date of birth"
-* birthDate.extension[DateAccuracyIndicator] ^short = "Patient's date of birth accuracy indicator"
-* birthDate.extension[DateAccuracyIndicator] 0.. 
-
-
+* birthDate.extension[accuracyIndicator] ^short = "Patient's date of birth accuracy indicator"
 

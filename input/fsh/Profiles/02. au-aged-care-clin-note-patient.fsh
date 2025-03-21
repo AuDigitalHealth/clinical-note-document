@@ -23,7 +23,7 @@ Description: "This profile defines a patient who is a resident or a consumer of 
 * extension contains
     AUInformalCarer named informalCarer 0..1
 
-* extension[genderIdentity] 1..*
+* extension[genderIdentity] 0..*
 * extension[genderIdentity] ^short = "Patient's gender"
 
 * extension[indigenousStatus] 1..1

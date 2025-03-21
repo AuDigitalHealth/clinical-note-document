@@ -11,18 +11,22 @@ Description: "The Informal Carer Existence Indicator code system defines concept
 * ^versionNeeded = true
 * ^content = #complete
 * ^count = 5
-* #1 
-    "Yes"
-    "Yes"
-* #2
-    "No"
-    "No"
-* #97
-    "Not applicable"
-    "Not applicable"
-* #98
-    "Unknown"
-    "Unknown"
-* #99
-    "Not stated/inadequately described"
-    "Not stated/inadequately described"
+* #1 "Yes" "Yes"
+* #1 ^designation.language = #en-AU
+* #1 ^designation.value = "Yes"
+
+* #2 "No" "No"
+* #2 ^designation.language = #en-AU
+* #2 ^designation.value = "No"
+
+* #97 "Not applicable" "Not applicable"
+* #97 ^designation.language = #en-AU
+* #97 ^designation.value = "Not applicable"
+
+* #98 "Unknown" "Unknown"
+* #98 ^designation.language = #en-AU
+* #98 ^designation.value = "Unknown"
+
+* #99 "Not stated/inadequately described" "Not stated/inadequately described"
+* #99 ^designation.language = #en-AU
+* #99 ^designation.value = "Not stated/inadequately described" 

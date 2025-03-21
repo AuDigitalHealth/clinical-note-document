@@ -36,7 +36,7 @@ Description: "This profile defines a patient who is a resident or a consumer of 
 * name ^slicing.discriminator.type = #value
 * name ^slicing.discriminator.path = "use"
 * name ^slicing.rules = #open
-* name contains preferredlName 0..1
+* name contains preferredlName 0..*
 * name[preferredlName].use = #usual (exactly)
 * name.family 1..1
 * name.family ^short = "Patient's family name"

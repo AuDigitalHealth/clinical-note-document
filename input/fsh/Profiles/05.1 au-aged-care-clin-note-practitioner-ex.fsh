@@ -3,9 +3,7 @@ InstanceOf: AUAgedCareClinNotePractitioner
 Usage: #example
 Title: "AU Aged Care Clinical Note - Dr Helen Mayo"
 Description: "An example of practitioner Helen Mayo at Down under hospital"
-//* identifier[hpii].type = $v2-0203#NPI "National provider identifier"
-//* identifier[=].type.text = "HPI-I"
-//* identifier[=].system = "http://ns.electronichealth.net.au/id/hi/hpii/1.0"
+
 * identifier[hpii].value = "8003619900015717"
 * identifier[+].type = $v2-0203-au#AHPRA "Australian Health Practitioner Regulation Agency Registration Number"
 * identifier[=].type.text = "Ahpra Registration Number"

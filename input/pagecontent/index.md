@@ -1,4 +1,4 @@
-# AgedCareClinicalNote FHIR ImplementationGuide
+# Aged Care Clinical Note FHIR ImplementationGuide
 
 > {% include active-development-boilerplate.md %}
 

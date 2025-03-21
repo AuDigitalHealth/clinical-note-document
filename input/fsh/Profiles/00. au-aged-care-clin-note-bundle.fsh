@@ -25,9 +25,7 @@ Description: "This profile specialises the [FHIR Clinical Document Bundle](https
 * entry[patient].resource only AUAgedCareClinNotePatient
 * entry[patient].resource 1..1
 
-* entry[organization].resource only AUAgedCareClinNoteOrganization
-
-* entry[department].resource only AUAgedCareClinNoteDepartment
+* entry[organization].resource only AUAgedCareClinNoteOrganization or AUAgedCareClinNoteDepartment
 
 * entry[practitionerRole].resource only AUAgedCareClinNotePractitionerRole
 

@@ -3,41 +3,59 @@
 # │  used properties are included. For a list of all supported properties and their functions,     │
 # │  see: https://fshschool.org/docs/sushi/configuration/.                                         │
 # ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
-id: au.digitalhealth.r4.AgedCareClinicalNote
+id: au.digitalhealth.r4.agedcareclinicalnote
+packageId: au.digitalhealth.r4.agedcareclinicalnote
 canonical: http://ns.electronichealth.net.au/fhir/cn
 name: AgedCareClinicalNote
-# title: Example Title
-# description: Example Implementation Guide for getting started with SUSHI
+title: Aged Care Clinical Note
+description: This Implementation Guide defines an Aged Care Clinical Note document within Australian context.
+
 status: draft # draft | active | retired | unknown
 extension:
   - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
     valueCode: draft
   - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm  #<<<<< the default FMM level for the artifacts in this IG
     valueInteger: 0
+releaseLabel: ci-build
+experimental: false
+
+
 version: 0.1.0
 fhirVersion: 4.0.1 # https://www.hl7.org/fhir/valueset-FHIR-version.html
+
 copyrightYear: 2025+
-releaseLabel: ci-build
+copyright: >-
+  Copyright © 2025 Australian Digital Health Agency - All rights reserved. This content is licensed under a Creative Commons Attribution 4.0 International License. See https://creativecommons.org/licenses/by/4.0/.
 license: Apache-2.0 # https://www.hl7.org/fhir/valueset-spdx-license.html
 jurisdiction: urn:iso:std:iso:3166#AU "Australia" # https://www.hl7.org/fhir/valueset-jurisdiction.html
+
 publisher:
   name: Australian Digital Health Agency
   url: http://example.org/example-publisher
   email: help@digitalhealth.gov.au
+contact:
+  - name: Australian Digital Health Agency
+    telecom:
+      - system: email # phone | fax | email | pager | url | sms | other
+        value: mailto:help@digitalhealth.gov.au
+        use: work
+
 
 # The dependencies property corresponds to IG.dependsOn. The key is the
 # package id and the value is the version (or dev/current). For advanced
 # use cases, the value can be an object with keys for id, uri, and version.
 #
 dependencies:
-  hl7.fhir.uv.fhir-clinical-document: 1.0.0
-  hl7.fhir.au.core: 1.0.0
-  hl7.fhir.au.base: 5.0.0
-#   hl7.fhir.us.mcode:
-#     id: mcode
-#     uri: http://hl7.org/fhir/us/mcode/ImplementationGuide/hl7.fhir.us.mcode
-#     version: 1.0.0
-#
+  hl7.fhir.uv.fhir-clinical-document: 
+    version: 1.0.0
+    uri: http://hl7.org/fhir/uv/fhir-clinical-document/ImplementationGuide/hl7.fhir.uv.fhir-clinical-document
+  hl7.fhir.au.base: 
+    version: 5.0.0
+    uri: http://hl7.org.au/fhir/ImplementationGuide/hl7.fhir.au.base
+  hl7.fhir.au.core: 
+    version: 1.0.0
+    uri: http://hl7.org.au/fhir/core/ImplementationGuide/hl7.fhir.au.core
+
 #
 # The pages property corresponds to IG.definition.page. SUSHI can
 # auto-generate the page list, but if the author includes pages in
@@ -88,11 +106,14 @@ parameters:  # see https://confluence.hl7.org/display/FHIR/Implementation+Guide+
 #     - input/resources  
 #     #- input/summaries
 #   # path-expansion-params: '../../input/_resources/exp-params.json' 
-#   active-tables: false
-#   apply-contact: true
-#   apply-jurisdiction: true
-#   apply-publisher: true
-#   apply-version: true
+  active-tables: false
+  apply-contact: true
+  apply-jurisdiction: true
+  apply-publisher: true
+  apply-version: true
+  apply-license: true
+  propagate-status: true
+  pin-canonicals: pin-multiples
 #   show-inherited-invariants: false
 #   usage-stats-opt-out: true
 #   excludexml: false
@@ -135,12 +156,7 @@ menu:
 # contact directly and follow the format outlined in the ImplementationGuide resource and
 # ContactDetail.
 #
-contact:
-  - name: Australian Digital Health Agency
-    telecom:
-      - system: email # phone | fax | email | pager | url | sms | other
-        value: mailto:help@digitalhealth.gov.au
-        use: work
+
 #
 #
 # The global property corresponds to the IG.global property, but it
@@ -223,10 +239,8 @@ contact:
 # * useContext
 # * copyright
 # * packageId
-experimental: false
 # * useContext
-copyright: Copyright © 2025 Australian Digital Health Agency - All rights reserved. This content is licensed under a Creative Commons Attribution 4.0 International License. See [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/)
-packageId: au.digitalhealth.r4.AgedCareClinicalNote
+
 #
 #
 # ╭──────────────────────────────────────────SUSHI flags───────────────────────────────────────────╮

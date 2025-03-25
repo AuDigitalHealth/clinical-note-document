@@ -18,3 +18,5 @@ Alias: $v2-0203_1 = http://terminology.hl7.org.au/CodeSystem/v2-0203
 
 Alias: $medication-brand-name = http://hl7.org.au/fhir/StructureDefinition/medication-brand-name
 Alias: $medication-generic-name = http://hl7.org.au/fhir/StructureDefinition/medication-generic-name
+
+Alias: $administrative-gender = http://hl7.org/fhir/administrative-gender

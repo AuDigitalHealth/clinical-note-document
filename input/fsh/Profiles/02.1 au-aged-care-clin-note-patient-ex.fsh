@@ -11,23 +11,30 @@ Description: "An example of patient Anne Thompson with IHI, Medicare number and 
 
 * extension[genderIdentity].extension[value].valueCodeableConcept = $sct#446141000124107 "Identifies as female gender"
 
-* identifier[ihi].extension[ihiStatus].valueCoding = $ihi-status-1#active
-* identifier[ihi].extension[ihiRecordStatus].valueCoding = $ihi-record-status-1#verified "verified"
-* identifier[ihi].type = $v2-0203#NI
-* identifier[ihi].type.text = "IHI"
-* identifier[ihi].system = "http://ns.electronichealth.net.au/id/hi/ihi/1.0"
-* identifier[ihi].value = "8003608000228445"
+* extension[recordedSexOrGender].extension[value].valueCodeableConcept = $administrative-gender#female "Female"
 
-* identifier[medicare].type = $v2-0203#MC
-* identifier[medicare].type.text = "Medicare Number"
-* identifier[medicare].system = "http://ns.electronichealth.net.au/id/medicare-number"
-* identifier[medicare].value = "6951449601"
+* identifier[0].extension[0].url = "http://hl7.org.au/fhir/StructureDefinition/ihi-status"
+* identifier[=].extension[=].valueCoding = $ihi-status-1#active "active"
+* identifier[=].extension[+].url = "http://hl7.org.au/fhir/StructureDefinition/ihi-record-status"
+* identifier[=].extension[=].valueCoding = $ihi-record-status-1#verified "verified"
+* identifier[=].type = $v2-0203#NI "National unique individual identifier"
+* identifier[=].type.text = "IHI"
+* identifier[=].system = "http://ns.electronichealth.net.au/id/hi/ihi/1.0"
+* identifier[=].value = "8003608833357361"
+
+* identifier[+].type = $v2-0203#MC "Patient's Medicare Number"
+* identifier[=].type.text = "Medicare Number"
+* identifier[=].system = "http://ns.electronichealth.net.au/id/medicare-number"
+* identifier[=].value = "32788511952"
+* identifier[=].period.end = "2019-05"
 
 * identifier[+].type = $v2-0203#MR "Medical record number"
 * identifier[=].type.text = "Medical Record Number"
 * identifier[=].system = "http://ns.electronichealth.net.au/id/hpio-scoped/medicalrecord/1.0/8003621566684455"
 * identifier[=].value = "123456"
 * identifier[=].assigner.display = "NSW Example Hospital"
+
+
 * name.use = #official
 * name.text = "Mrs. Anne Thompson"
 * name.family = "Thompson"

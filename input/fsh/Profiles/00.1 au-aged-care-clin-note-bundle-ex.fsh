@@ -91,12 +91,16 @@ Usage: #inline
 * extension[informalCarer].extension[indicator].valueCodeableConcept = $au-informal-carer-existence-indicator-cs#1 "Yes"
 * extension[informalCarer].extension[carer].valueReference.display = "Mr. John Doe (Brother)"
 * extension[genderIdentity].extension[value].valueCodeableConcept = $sct#446141000124107 "Identifies as female gender"
-* identifier[ihi].extension[ihiStatus].valueCoding = $ihi-status-1#active
-* identifier[ihi].extension[ihiRecordStatus].valueCoding = $ihi-record-status-1#verified "verified"
-* identifier[ihi].type = $v2-0203#NI
-* identifier[ihi].type.text = "IHI"
-* identifier[ihi].system = "http://ns.electronichealth.net.au/id/hi/ihi/1.0"
-* identifier[ihi].value = "8003608000228445"
+* extension[recordedSexOrGender].extension[value].valueCodeableConcept = $administrative-gender#female "Female"
+* identifier[0].extension[0].url = "http://hl7.org.au/fhir/StructureDefinition/ihi-status"
+* identifier[=].extension[=].valueCoding = $ihi-status-1#active "active"
+* identifier[=].extension[+].url = "http://hl7.org.au/fhir/StructureDefinition/ihi-record-status"
+* identifier[=].extension[=].valueCoding = $ihi-record-status-1#verified "verified"
+* identifier[=].type = $v2-0203#NI "National unique individual identifier"
+* identifier[=].type.text = "IHI"
+* identifier[=].system = "http://ns.electronichealth.net.au/id/hi/ihi/1.0"
+* identifier[=].value = "8003608833357361"
+
 * name.use = #official
 * name.text = "Mrs. Anne Thompson"
 * name.family = "Thompson"

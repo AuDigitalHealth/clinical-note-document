@@ -9,7 +9,7 @@ Description: "Given name must be between 1 and 40 characters, allowing the alpha
 * expression = "Patient.name.given.matches('^.{1,40}$')"
 
 Profile: AUAgedCareClinNotePatient
-Parent: AUCorePatient
+Parent: AUBasePatient
 Id: au-aged-care-clin-note-patient
 Title: "AU Aged Care Clinical Note - Patient"
 Description: "This profile defines a patient who is a resident or a consumer of Aged Care Clinical Note."
@@ -26,25 +26,26 @@ Description: "This profile defines a patient who is a resident or a consumer of 
 * extension[genderIdentity] 0..*
 * extension[genderIdentity] ^short = "Patient's gender"
 
-* extension[indigenousStatus] 1..1
+* extension[recordedSexOrGender] 1..1
+* extension[recordedSexOrGender] ^short = "Patient's sex"
+
 * extension[indigenousStatus] ^short = "Patient's indigenous status"
 
 * extension[informalCarer] ^short = "Patient's informal carer information"
 
+* identifier 1..
 * identifier ^short = "Patient's identifiers"
 
 * name ^slicing.discriminator.type = #value
 * name ^slicing.discriminator.path = "use"
 * name ^slicing.rules = #open
-* name contains preferredlName 0..*
+* name contains preferredlName 0..1
 * name[preferredlName].use = #usual (exactly)
 * name.family 1..1
 * name.family ^short = "Patient's family name"
 * name.given ^short = "Patient's given name"
 
-* gender ^short = "Patient's sex (male | female | other | unknown)"
-* gender ^definition = "Patient's sex"
-
+* birthDate 1..1
 * birthDate ^short = "Patient's date of birth"
 * birthDate.extension[accuracyIndicator] ^short = "Patient's date of birth accuracy indicator"
 

@@ -8,7 +8,7 @@ This guide is a collection of HL7™ FHIR® Release 4 (R4) artefacts authored an
 
 The goal of the Aged Care Clinical Note document is to provide a consistent method for passing clinical information relevant to an aged care setting from one healthcare organisation to another in a safe and secure method using existing point-to-point transfer mechanisms. It aims at addressing an identified gap in how healthcare organisations transfer health information between aged care clinical information systems (CIS) where a standard format does not exist.
 
-This Implementation Guide outlines scenarios where the Aged Care Clinical Note document is beneficial and recommends a structured format using FHIR artefacts.
+This Implementation Guide outlines scenarios where the Aged Care Clinical Note document is beneficial and recommends a structured format using FHIR artefacts. At this stage, this Implementation Guide doesn't provide any guidance on how the Aged Care Clinical Note document may be exchanged. It assumes that already established exchange mechanisms will continue to be used in the first instance.
 
 ### Overview
 The development of the clinical note document has emerged from the Aged Care Clinical Information Systems (ACCIS) Standards, which responded to recommendations 68 and 109 of the Royal Commission into Aged Care Quality and Safety. 

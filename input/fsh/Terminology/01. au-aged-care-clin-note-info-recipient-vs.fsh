@@ -1,6 +1,6 @@
 ValueSet: InformationRecipientVS
 Id: information-recipient-vs
-Title: "Information Recipient Value Set"
+Title: "Information Recipient"
 Description: "Subset of codes from v3-ParticipationType for use as Clinical Document Information Recipient codes."
 
 * ^experimental = false

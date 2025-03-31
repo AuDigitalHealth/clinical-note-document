@@ -1,5 +1,6 @@
-This section outlines the conformance expectations for systems implementing the HealthConnect. The Implementation guide includes profiles, extensions, and operations that conform to Health Connect requirements. The following sections describe the conformance artefacts in this implementation guide, explaining how they should be interpreted, providing definitions for Must Support and Mandatory elements, and outlining the process for declaring conformance.
+### Mandatory and Must Support Elements
+General guidance on mandatory and must support elements
  
-### Actors and Capability Statements
+### Exchange Patterns
  
-TBD
+Mention that this implementation guide is not concerned with exchange so no actors or capability statements as such

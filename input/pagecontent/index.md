@@ -6,18 +6,49 @@
 
 This guide is a collection of HL7™ FHIR® Release 4 (R4) artefacts authored and maintained by the Australian Digital Health Agency.
 
+The goal of the Aged Care Clinical Note document is to provide a consistent method for passing clinical information relevant to an aged care setting from one healthcare organisation to another in a safe and secure method using existing point-to-point transfer mechanisms. It aims at addressing an identified gap in how healthcare organisations transfer health information between aged care clinical information systems (CIS) where a standard format does not exist.
+
+This Implementation Guide outlines scenarios where the Aged Care Clinical Note document is beneficial and recommends a structured format using FHIR artefacts.
+
+### Overview
+The development of the clinical note document has emerged from the Aged Care Clinical Information Systems (ACCIS) Standards, which responded to recommendations 68 and 109 of the Royal Commission into Aged Care Quality and Safety. 
+The development of the ACCIS Standards identified a gap in how healthcare organisations transfer clinical information to and from an aged care clinical information system (CIS) to another clinical software system where a standard format does not already exist. 
+
+The development of the clinical note document supports and aligns with interoperability as a strategic priority in the Australian National Digital Health Strategy, as outlined in the National Healthcare Interoperability Plan 2023-2028, which states that interoperability of clinical information is essential to high-quality, sustainable health care in which clinical information is collected in a prescribed manner and can be shared in real time with patients and their providers. 
+
+Specifically, Action 3.5 in Priority Area 3 – Information Sharing is to assess the current interoperability between GP and residential aged care facility systems, identifying issues, requirements and potential solutions to resolve issues. 
+
+The clinical note document also aligns with Outcome 3 of the Aged Care Data and Digital Strategy 2024-2029: Data is shared and reused securely to deliver a sustainable and continually improving aged care system. 
+
+Standards create consistency and compatibility, support a single source of truth, and enable interoperability. This document describes the scenarios and business requirements for the clinical note document, leveraging existing standards and infrastructure. 
+
+Efforts to standardise software systems aligns to the interoperability principles stated in the National Healthcare Interoperability Plan [Agency2023]. The sections in this document specifically aligns to the following interoperability principles: 
+-	health information is discoverable and accessible 
+-	national healthcare identifiers are used across the healthcare sector 
+-	national digital health standards and specifications are agreed and adopted 
+-	core national healthcare digital infrastructure is used across the sector 
+-	collaboration and stakeholder engagement underpin interoperability.
+
+The standardising of software systems needs to reflect the above interoperability principles.
+
+
 ### How to read this guide
 
 This guide is divided into several pages which are listed at the top of each page in the menu bar.
 
-- [Home](index.html): This page provides the introduction and scope for the implementation guide.
-- [FHIR Artefacts](artefacts.html): This page contains a navigable list for all the FHIR artefacts defined in this guide.
+- [Home](index.html): This page provides the introduction and scope for the Implementation Guide.
+- [Use Cases](use-cases.html): This page highlights some potential use cases for the Aged Care Clinical Note document.
+- [Conformance](conformance.html): This page describes the set of rules to claim conformance to this guide including the expectations for *Mandatory* and *Must Support* elements.
+- [Guidance](guidance.html): These pages provide additional guidance on some topics to ensure a clearer pathway for consistent implementation by adopting organisations. These topics are:
+  - [Sex and Gender](sex-and-gender.html): This page provides guidance on how to represent and interpret sex and gender concepts.
+  - [Terminology](terminology-guidance.html): This page provide guidance on some key terminology concepts that are key for interoperability.
+  - [Authoring and Receiving Party](authoring-and-receiving-party.html): This page provides guidance on how to represent sending and receiving parties of the Aged Care Clinical Note document.
 - [FHIR Artefacts](artifacts.html): These pages provide detailed descriptions and formal definitions for all the FHIR artefacts defined in this guide.
   - [Profiles and Extensions](profiles-and-extensions.html): This page lists the FHIR profiles and extensions that are defined in this guide.
-  - [Terminology](terminology.html): This page lists the FHIR terminology that are defined in this guide.
-- [Conformance](conformance.html): This page describes the set of rules to claim conformance to this guide including the expectations for *Mandatory* and *Must Support* elements.
-- [Disclaimers](disclaimers.html): This page lists the licensing, copyright, and disclaimers under which this guide is issued.
+  - [Terminology Artefacts](terminology-artefacts.html): This page lists the FHIR terminology that are defined in this guide.
+- [Examples](examples.html): This page lists all the examples used in this Implementation Guide.
 - [Downloads](downloads.html): This page provides links to downloadable artefacts including the Agency FHIR NPM package.
+- [Disclaimers](disclaimers.html): This page lists the licensing, copyright, and disclaimers under which this guide is issued.
 
 ### Relationships with other work
 

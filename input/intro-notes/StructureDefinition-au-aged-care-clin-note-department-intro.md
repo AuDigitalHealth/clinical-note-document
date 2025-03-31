@@ -1,10 +1,10 @@
-**Indented Usage Scenarios:**
+### Usage scenarios
 
 The following are the indented usage scenarios for this profile:
 
 - To represent the [intended recipient - department](StructureDefinition-au-aged-care-clin-note-composition-definitions.html#key_Composition.extension:information-recipient.extension:party.value[x]) of an Aged Care Clinical Note document
 
-**Key Changes to AU Core Organization Profile**
+### Key Changes to AU Core Organization Profile
 
 The following are the key changes made to the parent [AU Core Organization](https://build.fhir.org/ig/hl7au/au-fhir-core/StructureDefinition-au-core-organization.html) to meet the requirements of this Implementation Guide:
 

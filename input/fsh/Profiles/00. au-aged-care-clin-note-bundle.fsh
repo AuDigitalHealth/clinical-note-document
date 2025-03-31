@@ -7,13 +7,18 @@ Description: "This profile specialises the [FHIR Clinical Document Bundle](https
 
 * . ^short = "Australian Aged Care Clinical Note document Bundle"
 
+* identifier MS
+
+* timestamp MS
+
+* type MS
+
 * entry[clinical-document-composition].resource only AUAgedCareClinNoteComposition
-* entry[clinical-document-composition].resource 1..1
+* entry[clinical-document-composition].resource 1..1 MS
 
 * entry contains
     patient 1..1 MS and
     organization 0..* MS and
-    department 0..* MS and
     practitionerRole 0..* MS and
     practitioner 0..* MS and
     documentReference 0..* MS and

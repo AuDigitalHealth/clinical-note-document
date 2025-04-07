@@ -1,5 +1,11 @@
 @TODO: Stephen when he is back
 
+### FHIR Clinical Document
+The implications of using FHIR clinical document, inherited must support and obligations
+
+### AU Core and AU Base
+The implications of using AU Core and AU Base, inherited must support and obligations
+
 ### Mandatory and Must Support Elements
 General guidance on mandatory and must support elements
 

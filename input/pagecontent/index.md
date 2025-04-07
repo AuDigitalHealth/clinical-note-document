@@ -42,7 +42,7 @@ This guide is divided into several pages which are listed at the top of each pag
 - [Guidance](guidance.html): These pages provide additional guidance on some topics to ensure a clearer pathway for consistent implementation by adopting organisations. These topics are:
   - [Sex and Gender](sex-and-gender.html): This page provides guidance on how to represent and interpret sex and gender concepts.
   - [Terminology](terminology-guidance.html): This page provide guidance on some key terminology concepts that are key for interoperability.
-  - [Authoring and Receiving Party](authoring-and-receiving-party.html): This page provides guidance on how to represent sending and receiving parties of the Aged Care Clinical Note document.
+  - [Author and Recipient](author-and-recipient.html): This page provides guidance on how to represent authoring and receiving parties of the Aged Care Clinical Note document.
 - [FHIR Artefacts](artifacts.html): These pages provide detailed descriptions and formal definitions for all the FHIR artefacts defined in this guide.
   - [Profiles and Extensions](profiles-and-extensions.html): This page lists the FHIR profiles and extensions that are defined in this guide.
   - [Terminology Artefacts](terminology-artefacts.html): This page lists the FHIR terminology that are defined in this guide.

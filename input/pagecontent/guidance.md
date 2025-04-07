@@ -1,3 +1,3 @@
 - [Sex and Gender](sex-and-gender.html)
 - [Terminology](terminology-guidance.html)
-- [Authoring and Receiving Party](authoring-and-receiving-party.html)
+- [Author and Recipient](author-and-recipient.html)

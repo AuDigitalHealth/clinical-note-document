@@ -82,8 +82,8 @@ pages:
       title: Sex and Gender
     terminology-guidance.md:
       title: Terminology
-    authoring-and-receiving-party.md:
-      title: Authoring and Receiving Party
+    author-and-recipient.md:
+      title: Author and Recipient
   fhir-artefacts.md:
     title: FHIR Artefcats
     artifacts.html:
@@ -159,7 +159,7 @@ menu:
   Guidance:
     Sex and Gender: sex-and-gender.html
     Terminology: terminology-guidance.html
-    Authoring and Receiving Party: authoring-and-receiving-party.html
+    Author and Recipient: author-and-recipient.html
   FHIR Artefacts:
     Artefacts Summary: artifacts.html
     Profiles and Extensions: profiles-and-extensions.html

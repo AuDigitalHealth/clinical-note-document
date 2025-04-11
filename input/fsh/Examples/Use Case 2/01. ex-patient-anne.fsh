@@ -1,8 +1,8 @@
-Instance: au-aged-care-clin-note-patient-ex
+Instance: ex-patient-anne
 InstanceOf: AUAgedCareClinNotePatient
 Usage: #example
-Title: "AU Aged Care Clinical Note - Anne Thompson"
-Description: "An example of patient Anne Thompson with IHI, Medicare number and Medical record number"
+Title: "Example Patient - Anne Thompson"
+Description: "An example of an aged care patient, Anne Thompson, that conforms to the [AU Aged Care Clinical Note - Patient](StructureDefinition-au-aged-care-clin-note-patient.html). Anne lives at [Sunshine Residential Aged Care Home](Organization-ex-organization-sunshine-acrh.html)."
 
 * extension[indigenousStatus].valueCoding = $australian-indigenous-status-cs#1 "Aboriginal but not Torres Strait Islander origin"
 
@@ -30,10 +30,15 @@ Description: "An example of patient Anne Thompson with IHI, Medicare number and 
 
 * identifier[+].type = $v2-0203#MR "Medical record number"
 * identifier[=].type.text = "Medical Record Number"
-* identifier[=].system = "http://ns.electronichealth.net.au/id/hpio-scoped/medicalrecord/1.0/8003621566684455"
+* identifier[=].system = "urn:oid:2.16.840.1.113883.19.5"
 * identifier[=].value = "123456"
-* identifier[=].assigner.display = "NSW Example Hospital"
+* identifier[=].assigner = Reference(Organization/ex-organization-sunshine-acrh)
 
+* address.use = #home
+* address.line = "123 Sunshine Blvd"
+* address.city = "Brisbane"
+* address.state = "QLD"
+* address.postalCode = "4000"
 
 * name.use = #official
 * name.text = "Mrs. Anne Thompson"
@@ -43,6 +48,9 @@ Description: "An example of patient Anne Thompson with IHI, Medicare number and 
 * name.use = #usual
 * name.family = "Thompson"
 * name.given = "Anne"
+
 * gender = #female
+
 * birthDate.extension[DateAccuracyIndicator].valueCoding = $date-accuracy-indicator-1#AAE
-* birthDate = "1978-10-11"
+* birthDate = "1954-10-11"
+

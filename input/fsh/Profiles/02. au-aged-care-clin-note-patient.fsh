@@ -27,13 +27,14 @@ Description: "This profile defines a patient who is a resident or a consumer of 
 * extension[genderIdentity] ^short = "Patient's gender"
 
 * extension[recordedSexOrGender] 1..1
+* extension[recordedSexOrGender].extension[value].valueCodeableConcept from http://hl7.org/fhir/ValueSet/administrative-gender (preferred) 
 * extension[recordedSexOrGender] ^short = "Patient's sex"
 
 * extension[indigenousStatus] ^short = "Patient's indigenous status"
 
 * extension[informalCarer] ^short = "Patient's informal carer information"
 
-* identifier 1..
+* identifier 1..*
 * identifier ^short = "Patient's identifiers"
 
 * name ^slicing.discriminator.type = #value

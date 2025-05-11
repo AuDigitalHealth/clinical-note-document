@@ -2,7 +2,7 @@ Profile: AUAgedCareClinNoteComposition
 Parent: ClinicalDocumentComposition
 Id: au-aged-care-clin-note-composition
 Title: "AU Aged Care Clinical Note - Composition"
-Description: "This profile specialises the [FHIR Clinical Document Composition Profile](https://build.fhir.org/ig/HL7/fhir-clinical-document/StructureDefinition-clinical-document-composition.html) for the purposes of an Aged Care Clinical Note in Australia."
+Description: "This profile specialises the [FHIR Clinical Document Composition Profile](https://build.fhir.org/ig/HL7/fhir-clinical-document/StructureDefinition-clinical-document-composition.html) for the purposes of an Aged Care Clinical Note in Australia. All the guidelines and conformance requirements defined of the FHIR Clinical Document Composition apply. The FHIR Clinical Document Composition requires a category value of 'clinical-note'. While this value hasn't been defined yet, this Implementation Guide defines its own Composition.category value in coordinate with the [National Clinical Terminology Service (NCTS)][https://developer.digitalhealth.gov.au/resources/resource-services/national-clinical-terminology-service-ncts]. The choice of Composition.category value will be reviewed in the future."
 
 * . ^short = "Australian Aged Care Clinical Note Composition"
 

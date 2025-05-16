@@ -9,7 +9,7 @@ Description: "Given name must be between 1 and 40 characters, allowing the alpha
 * expression = "Patient.name.given.matches('^.{1,40}$')"
 
 Profile: AUAgedCareClinNotePatient
-Parent: AUBasePatient
+Parent: AUCorePatient
 Id: au-aged-care-clin-note-patient
 Title: "AU Aged Care Clinical Note - Patient"
 Description: "This profile defines a patient who is a resident or a consumer of Aged Care Clinical Note."
@@ -26,9 +26,8 @@ Description: "This profile defines a patient who is a resident or a consumer of 
 * extension[genderIdentity] 0..*
 * extension[genderIdentity] ^short = "Patient's gender"
 
-* extension[recordedSexOrGender] 1..1
+* extension[recordedSexOrGender]
 * extension[recordedSexOrGender].extension[value].valueCodeableConcept from http://hl7.org/fhir/ValueSet/administrative-gender (preferred) 
-* extension[recordedSexOrGender] ^short = "Patient's sex"
 
 * extension[indigenousStatus] ^short = "Patient's indigenous status"
 

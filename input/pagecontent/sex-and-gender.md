@@ -7,9 +7,4 @@ The Clinical Note document incorporates the Recorded Sex or Gender extension to 
 ### Administrative Gender (Patient.gender)
 The Clinical Note document facilitates the exchange of a Patient's gender data through [Individual Gender Identity](http://hl7.org/fhir/StructureDefinition/individual-genderIdentity) rather than relying on Administrative Gender, represented in the element Patient.gender as the primary gender property.
 
-### Deriving Clinical Note Patient from AU Base Patient
-To enable the exchange of Patient's gender and sex data, it was appropriate to derive [Cinical Note Patient](StructureDefinition-au-aged-care-clin-note-patient.html) from [AU Base Patient](http://hl7.org.au/fhir/StructureDefinition/au-patient) instead of [AU Core Patient](http://hl7.org.au/fhir/core/StructureDefinition/au-core-patient) as the latter enforces the mandatory inclusion of the Patient.gender data element and imposes a support obligation for it.
-
-
-
 

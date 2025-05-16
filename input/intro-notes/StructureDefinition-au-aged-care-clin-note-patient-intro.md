@@ -14,6 +14,6 @@ The following are supported usage scenarios for this profile:
 - This profile supports the sex, gender, and related concepts of: Gender Identity
 - Patient names shall be provided in parts such as `name.family` and `name.given`
   - Aged Care Clinical Note Preferred Name extension can be used to specify preferred name of the patient
-  - The Clinical Note patient incorporates the [Individual Gender Identity](http://hl7.org/fhir/StructureDefinition/individual-genderIdentity) and [Person Recorded Sex or Gender](http://hl7.org/fhir/StructureDefinition/individual-recordedSexOrGender) extensions to facilitate the exchange of Patient's gender and sex data (as outlined in the [HL7 Gender Harmony IG](https://hl7.org/xprod/ig/uv/gender-harmony/informative1/)).
+  - The Clinical Note patient incorporates the [Individual Gender Identity](http://hl7.org/fhir/StructureDefinition/individual-genderIdentity) extension to facilitate the exchange of Patient's gender data (as outlined in the [HL7 Gender Harmony IG](https://hl7.org/xprod/ig/uv/gender-harmony/informative1/)).
 
 

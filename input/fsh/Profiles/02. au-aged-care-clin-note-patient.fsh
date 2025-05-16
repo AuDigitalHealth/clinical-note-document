@@ -23,18 +23,9 @@ Description: "This profile defines a patient who is a resident or a consumer of 
 * extension contains
     AUInformalCarer named informalCarer 0..1
 
-* extension[genderIdentity] 0..*
 * extension[genderIdentity] ^short = "Patient's gender"
 
-* extension[recordedSexOrGender]
-* extension[recordedSexOrGender].extension[value].valueCodeableConcept from http://hl7.org/fhir/ValueSet/administrative-gender (preferred) 
-
-* extension[indigenousStatus] ^short = "Patient's indigenous status"
-
 * extension[informalCarer] ^short = "Patient's informal carer information"
-
-* identifier 1..*
-* identifier ^short = "Patient's identifiers"
 
 * name ^slicing.discriminator.type = #value
 * name ^slicing.discriminator.path = "use"

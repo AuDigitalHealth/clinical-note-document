@@ -14,7 +14,6 @@ Id: au-aged-care-clin-note-patient
 Title: "AU Aged Care Clinical Note - Patient"
 Description: "This profile defines a patient who is a resident or a consumer of Aged Care Clinical Note."
 
-
 * . ^short = "Australian Aged Care Clinical Note Patient"
 
 * obeys FamilyNameLength
@@ -22,8 +21,6 @@ Description: "This profile defines a patient who is a resident or a consumer of 
 
 * extension contains
     AUInformalCarer named informalCarer 0..1
-
-* extension[genderIdentity] ^short = "Patient's gender"
 
 * extension[informalCarer] ^short = "Patient's informal carer information"
 

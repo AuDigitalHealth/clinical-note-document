@@ -78,8 +78,6 @@ pages:
     title: Conformance
   guidance.md:
     title: Guidance
-    sex-and-gender.md:
-      title: Sex and Gender
     terminology-guidance.md:
       title: Terminology
     author-and-recipient.md:
@@ -157,7 +155,6 @@ menu:
   Use Cases: use-cases.html
   Conformance: conformance.html
   Guidance:
-    Sex and Gender: sex-and-gender.html
     Terminology: terminology-guidance.html
     Author and Recipient: author-and-recipient.html
   FHIR Artefacts:

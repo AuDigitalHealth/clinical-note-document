@@ -10,7 +10,7 @@ Description: "An example of a composition that conforms to [AU Aged Care Clinica
 
 * status = #final
 
-* type.coding = $loinc#11506-3 "Progress note"
+* type.coding = $nctis-data-components-1#100.32054
 
 * subject = Reference(Patient/ex-patient-anne)
 

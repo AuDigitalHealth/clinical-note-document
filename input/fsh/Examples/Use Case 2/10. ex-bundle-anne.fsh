@@ -58,7 +58,7 @@ Usage: #inline
 
 * status = #final
 
-* type.coding = $loinc#11506-3 "Progress note"
+* type.coding = $nctis-data-components-1#100.32054
 
 * subject = Reference(urn:uuid:c909bb7d-9040-4d14-9e43-5e16e0d00c14)
 

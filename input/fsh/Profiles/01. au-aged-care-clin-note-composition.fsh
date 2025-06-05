@@ -1,3 +1,8 @@
+Invariant: NarrativeTextOrEntry
+Description: "section[sectionNarrative] must have either text or at least one entry with a DocumentReference."
+* severity = #error
+* expression = "section.where(code.coding.code = '61149-1').all(text.exists() or entry.resolve().ofType(DocumentReference).exists())"
+
 Profile: AUAgedCareClinNoteComposition
 Parent: ClinicalDocumentComposition
 Id: au-aged-care-clin-note-composition
@@ -6,6 +11,7 @@ Description: "This profile specialises the [FHIR Clinical Document Composition P
 
 * . ^short = "Australian Aged Care Clinical Note Composition"
 
+* obeys NarrativeTextOrEntry
 
 * extension[information-recipient] 1..*
 
@@ -44,7 +50,7 @@ Description: "This profile specialises the [FHIR Clinical Document Composition P
 * section[sectionNarrative] ^short = "Narrative Section"
 * section[sectionNarrative] ^definition = "The narrative section details relevant clinical data for the identified patient."
 
-* section[sectionNarrative].text 1..1
+* section[sectionNarrative].text 0..1
 * section[sectionNarrative].code = $loinc#61149-1
 * section[sectionNarrative].entry only Reference(DocumentReference)
 * section[sectionNarrative].entry MS

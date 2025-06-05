@@ -21,10 +21,11 @@ Description: "This profile defines a patient who is a resident or a consumer of 
 
 * extension contains
     AUInformalCarer named informalCarer 0..1 and
-    PatSexParameterForClinicalUse named sexForClinicalUse 0..1 MS
+    PatSexParameterForClinicalUse named sexForClinicalUse 0..1 MS   
 
 * extension[informalCarer] ^short = "Patient's informal carer information"
 * extension[genderIdentity] 1..*
+* extension[indigenousStatus] 1..1
 
 * name ^slicing.discriminator.type = #value
 * name ^slicing.discriminator.path = "use"

@@ -24,3 +24,5 @@ Alias: $medication-brand-name = http://hl7.org.au/fhir/StructureDefinition/medic
 Alias: $medication-generic-name = http://hl7.org.au/fhir/StructureDefinition/medication-generic-name
 
 Alias: $administrative-gender = http://hl7.org/fhir/administrative-gender
+
+Alias: $sex-parameter-for-clinical-use = http://terminology.hl7.org/CodeSystem/sex-parameter-for-clinical-use

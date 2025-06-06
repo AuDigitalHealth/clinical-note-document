@@ -8,5 +8,5 @@ Description: "This profile of Document Reference suuports Aged Care Clinical Not
 
 * subject only Reference(AUAgedCareClinNotePatient)
 * author only Reference(AUAgedCareClinNoteOrganization or AUAgedCareClinNotePractitionerRole)
-* content ^short = "Attachments supporting clinical information such as, pathology reports and medication charts "
-* content.attachment ^short = "Attachments might be a PDF or image or other file type "
+* content ^short = "Attachments supporting clinical information such as, pathology reports and medication charts"
+* content.attachment ^short = "Attachments might be a PDF or image or other file type"

@@ -39,7 +39,7 @@ Description: "This profile specialises the [FHIR Clinical Document Composition P
 * section ^short = "Sections composing the aged care clinical note"
 * section ^definition = "The root of the sections that make up the aged care clinical note composition."
 
-* section.extension contains $section-note named section-note 0..1
+* section.extension contains $section-note named section-note 0..1 MS
 * section.extension[section-note] ^short = "Additional notes that apply to the section (but not to a specific resource)."
 * section.extension[section-note] ^definition = "Additional notes that apply to the section (but not to a specific resource)."
 
@@ -53,7 +53,7 @@ Description: "This profile specialises the [FHIR Clinical Document Composition P
 * section[sectionNarrative].text 0..1
 * section[sectionNarrative].code = $loinc#61149-1
 * section[sectionNarrative].entry only Reference(DocumentReference)
-* section[sectionNarrative].entry MS
+* section[sectionNarrative].entry
 * section[sectionNarrative].entry ^slicing.discriminator[0].type = #profile
 * section[sectionNarrative].entry ^slicing.discriminator[=].path = "resolve()"
 * section[sectionNarrative].entry ^slicing.rules = #open
@@ -68,7 +68,7 @@ Description: "This profile specialises the [FHIR Clinical Document Composition P
 
 * section[sectionMedications].code = $loinc#10160-0
 * section[sectionMedications].entry only Reference(MedicationStatement)
-* section[sectionMedications].entry MS
+* section[sectionMedications].entry
 * section[sectionMedications].entry ^slicing.discriminator[0].type = #profile
 * section[sectionMedications].entry ^slicing.discriminator[=].path = "resolve()"
 * section[sectionMedications].entry ^slicing.rules = #open

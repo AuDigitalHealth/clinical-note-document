@@ -39,7 +39,7 @@ Description: "This profile specialises the [FHIR Clinical Document Composition P
 * section ^short = "Sections composing the aged care clinical note"
 * section ^definition = "The root of the sections that make up the aged care clinical note composition."
 
-* section.extension contains $section-note named section-note 0..1 MS
+* section.extension contains $section-note named section-note 0..1
 * section.extension[section-note] ^short = "Additional notes that apply to the section (but not to a specific resource)."
 * section.extension[section-note] ^definition = "Additional notes that apply to the section (but not to a specific resource)."
 

@@ -11,7 +11,7 @@ The Aged Care Clinical Note is designed for systems that require reporting using
             <th style="width: 10%; text-align: center; vertical-align: middle;">METEOR 776938 Code</th>
             <th style="width: 10%; text-align: center; vertical-align: middle;">METEOR 776938 Definition</th>
             <th style="width: 20%; text-align: center; vertical-align: middle;">METEOR Obligation</th>
-            <th style="width: 10%; text-align: center; vertical-align: middle;">METEOR Max Occurrs</th>                    
+            <th style="width: 10%; text-align: center; vertical-align: middle;">METEOR Max Occurs</th>                    
             <th style="width: 10%; text-align: center; vertical-align: middle;">FHIR Address Data type Code</th>
             <th style="width: 20%; text-align: center; vertical-align: middle;">FHIR Address Data Type Definition</th>
             <th style="width: 10%; text-align: center; vertical-align: middle;">FHIR Element Cardinality</th>                     
@@ -282,6 +282,7 @@ The Aged Care Clinical Note is designed for systems that require reporting using
 </table>
 
 
+
 ### HL7 FHIR Address datatype to METEOR Address components cluster
 
 <table border="1" style="width: 100%; margin: auto; border-collapse: collapse;">
@@ -294,7 +295,7 @@ The Aged Care Clinical Note is designed for systems that require reporting using
             <th style="width: 10%; text-align: center; vertical-align: middle;">METEOR 776938 Code</th>
             <th style="width: 10%; text-align: center; vertical-align: middle;">METEOR 776938 Definition</th>
             <th style="width: 20%; text-align: center; vertical-align: middle;">METEOR Obligation</th>
-            <th style="width: 10%; text-align: center; vertical-align: middle;">METEOR Max Occurrs</th>                                                
+            <th style="width: 10%; text-align: center; vertical-align: middle;">METEOR Max Occurs</th>                                                
         </tr>
     </thead>
     <tbody>

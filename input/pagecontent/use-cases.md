@@ -1,4 +1,4 @@
-This section describes some common scenarios that trigger and foster the creation of the clinical note document. This section is provided to offer context and background to readers so they can understand the purpose and use of clinical note documents and how they can be applied in the future.
+This section outlines typical scenarios that lead to the creation of clinical note documents. It aims to provide readers with context and background to help them understand the purpose, usage, and potential future applications of clinical note documents.
 
 This section is not exhaustive and does not include deviations or fringe examples but is provided to better position the reader on the potential application of clinical note documents.
 

@@ -1,3 +1,8 @@
+Invariant: NarrativeOrMedicationsSection
+Description: "Composition must have either a sectionNarrative or a sectionMedications section."
+* severity = #error
+* expression = "section.where(code.coding.code = '61149-1').exists() or section.where(code.coding.code = '10160-0').exists()"
+
 Invariant: NarrativeTextOrEntry
 Description: "section[sectionNarrative] must have either text or at least one entry with a DocumentReference."
 * severity = #error
@@ -11,6 +16,7 @@ Description: "This profile specialises the [FHIR Clinical Document Composition P
 
 * . ^short = "Australian Aged Care Clinical Note Composition"
 
+* obeys NarrativeOrMedicationsSection
 * obeys NarrativeTextOrEntry
 
 * extension[information-recipient] 1..*

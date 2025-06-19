@@ -122,7 +122,7 @@ InstanceOf: AUAgedCareClinNotePatient
 Usage: #inline
 * extension[indigenousStatus].valueCoding = $australian-indigenous-status-cs#1 "Aboriginal but not Torres Strait Islander origin"
 
-* extension[informalCarer].extension[indicator].valueCodeableConcept = $au-informal-carer-existence-indicator-cs#1 "Yes"
+* extension[informalCarer].extension[indicator].valueCodeableConcept = $sct#373066001 "Yes"
 * extension[informalCarer].extension[carer].valueReference.display = "Carer Display Name"
 
 * extension[genderIdentity].extension[value].valueCodeableConcept = $sct#446141000124107 "Identifies as female gender"

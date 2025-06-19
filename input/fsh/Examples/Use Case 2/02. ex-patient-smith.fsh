@@ -6,8 +6,7 @@ Description: "An example of an aged care patient, Smith, that conforms to the [A
 
 * extension[indigenousStatus].valueCoding = $australian-indigenous-status-cs#3 "Both Aboriginal and Torres Strait Islander origin"
 
-* extension[informalCarer].extension[indicator].valueCodeableConcept = $au-informal-carer-existence-indicator-cs#1 "Yes"
-* extension[informalCarer].extension[carer].valueReference.display = "Carer Display Name"
+* extension[informalCarer].extension[indicator].valueCodeableConcept = $sct#373067005 "No"
 
 * extension[genderIdentity].extension[value].valueCodeableConcept = $sct#446151000124109 "Male gender identity"
 

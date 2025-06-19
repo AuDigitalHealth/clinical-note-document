@@ -1,12 +1,12 @@
-Invariant: FamilyNameLength
-Description: "Family name must be between 1 and 40 characters, allowing the alphabetic and numeric character sets (including special characters), and may contain blank characters as per METeOR id 613331"
+Invariant: FamilyNameLengthNotAbsent
+Description: "Family name must be between 1 and 40 characters if data-absent-reason is not present, allowing the alphabetic and numeric character sets (including special characters), and may contain blank characters as per METeOR id 613331"
 * severity = #warning
-* expression = "Patient.name.family.matches('^.{1,40}$')"
+* expression = "Patient.name.family.extension('http://hl7.org/fhir/StructureDefinition/data-absent-reason').exists().not() implies Patient.name.family.matches('^.{1,40}$')"
 
-Invariant: GivenNameLength
-Description: "Given name must be between 1 and 40 characters, allowing the alphabetic and numeric character sets (including special characters), and may contain blank characters as per METeOR id 613340"
+Invariant: GivenNameLengthIfNotAbsent
+Description: "Given name must be between 1 and 40 characters if data-absent-reason is not present, allowing the alphabetic and numeric character sets (including special characters), and may contain blank characters as per METeOR id 613331"
 * severity = #warning
-* expression = "Patient.name.given.matches('^.{1,40}$')"
+* expression = "Patient.name.given.extension('http://hl7.org/fhir/StructureDefinition/data-absent-reason').exists().not() implies Patient.name.given.matches('^.{1,40}$')"
 
 Profile: AUAgedCareClinNotePatient
 Parent: AUCorePatient
@@ -16,8 +16,8 @@ Description: "This profile defines a patient who is a resident or a consumer of 
 
 * . ^short = "Australian Aged Care Clinical Note Patient"
 
-* obeys FamilyNameLength
-* obeys GivenNameLength
+* obeys FamilyNameLengthNotAbsent
+* obeys GivenNameLengthIfNotAbsent
 
 * extension contains
     AUInformalCarer named informalCarer 0..1 and

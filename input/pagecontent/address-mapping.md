@@ -269,7 +269,7 @@ The approach taken is to map the METEOR address metadata items to the equivalent
             <td style="width: 20%; text-align: center; vertical-align: middle;">An identifier of the state or territory of an address, as represented by a code.</td>
             <td style="width: 10%; text-align: center; vertical-align: middle;">Conditional</td>
             <td style="width: 6%; text-align: center; vertical-align: middle;">1</td>        
-            <td style="width: 6%; text-align: center; vertical-align: middle; background-color: #f2f2f2;">Equivalent</td>
+            <td style="width: 6%; text-align: center; vertical-align: middle; background-color: #f2f2f2;">Equivalent to</td>
             <td style="width: 10%; text-align: left; vertical-align: middle;"><a href="https://hl7.org/fhir/datatypes-definitions.html#Address.state">Address.state</a></td>
             <td style="width: 20%; text-align: center; vertical-align: middle;">Sub-unit of a country with limited sovereignty in a federally organized country. A code may be used if codes are in common use (e.g. US 2 letter state codes).</td>
             <td style="width: 8%; text-align: center; vertical-align: middle;">0..1</td>
@@ -280,7 +280,7 @@ The approach taken is to map the METEOR address metadata items to the equivalent
             <td style="width: 20%; text-align: center; vertical-align: middle;">The Australian numeric descriptor for a postal delivery area for an address.</td>
             <td style="width: 10%; text-align: center; vertical-align: middle;">Conditional</td>
             <td style="width: 6%; text-align: center; vertical-align: middle;">1</td>        
-            <td style="width: 6%; text-align: center; vertical-align: middle; background-color: #f2f2f2;">Equivalent</td>
+            <td style="width: 6%; text-align: center; vertical-align: middle; background-color: #f2f2f2;">Equivalent to</td>
             <td style="width: 10%; text-align: left; vertical-align: middle;"><a href="https://hl7.org/fhir/datatypes-definitions.html#Address.postalCode">Address.postalCode</a></td>
             <td style="width: 20%; text-align: center; vertical-align: middle;">A postal code designating a region defined by the postal service.</td>
             <td style="width: 8%; text-align: center; vertical-align: middle;">0..1</td>
@@ -291,7 +291,7 @@ The approach taken is to map the METEOR address metadata items to the equivalent
             <td style="width: 20%; text-align: center; vertical-align: middle;">The country component of an address, as represented by a code.</td>
             <td style="width: 10%; text-align: center; vertical-align: middle;">Conditional</td>
             <td style="width: 6%; text-align: center; vertical-align: middle;">1</td>        
-            <td style="width: 6%; text-align: center; vertical-align: middle; background-color: #f2f2f2;">Equivalent</td>
+            <td style="width: 6%; text-align: center; vertical-align: middle; background-color: #f2f2f2;">Equivalent to</td>
             <td style="width: 10%; text-align: left; vertical-align: middle;"><a href="https://hl7.org/fhir/datatypes-definitions.html#Address.country">Address.country</a></td>
             <td style="width: 20%; text-align: center; vertical-align: middle;">Country - a nation as commonly understood or generally accepted.</td>
             <td style="width: 8%; text-align: center; vertical-align: middle;">0..1</td>
@@ -356,12 +356,12 @@ The approach taken is to map the METEOR address metadata items to the equivalent
             <td style="width: 10%; text-align: left; vertical-align: middle;"><a href="https://hl7.org/fhir/datatypes-definitions.html#Address.text">Address.text</a></td>
             <td style="width: 20%; text-align: center; vertical-align: middle;">Specifies the entire address as it should be displayed e.g. on a postal label. This may be provided instead of or as well as the specific parts.</td>
             <td style="width: 8%; text-align: center; vertical-align: middle;">0..1</td>
-            <td style="width: 10%; text-align: center; vertical-align: middle; background-color: #f2f2f2;">Equivalent</td>
-            <td style="width: 10%; text-align: center; vertical-align: middle;">26</td>
-            <td style="width: 10%; text-align: left; vertical-align: middle;"><a href="https://meteor.aihw.gov.au/content/594217">Address—address line, text X[X(179)]</a></td>
-            <td style="width: 20%; text-align: center; vertical-align: middle;">A composite of one or more standard address components, as represented by text.</td>
-            <td style="width: 10%; text-align: center; vertical-align: middle;">Conditional</td>
-            <td style="width: 6%; text-align: center; vertical-align: middle;">1</td>
+            <td style="width: 10%; text-align: center; vertical-align: middle; background-color: #f2f2f2;">No Map</td>
+            <td style="width: 10%; text-align: center; vertical-align: middle;"></td>
+            <td style="width: 10%; text-align: left; vertical-align: middle;"></td>
+            <td style="width: 20%; text-align: center; vertical-align: middle;"></td>
+            <td style="width: 10%; text-align: center; vertical-align: middle;"></td>
+            <td style="width: 6%; text-align: center; vertical-align: middle;"></td>
         </tr>
         <tr>
             <td style="width: 10%; text-align: left; vertical-align: middle;"><a href="https://hl7.org/fhir/datatypes-definitions.html#Address.line">Address.line</a></td>
@@ -378,7 +378,7 @@ The approach taken is to map the METEOR address metadata items to the equivalent
             <td style="width: 10%; text-align: left; vertical-align: middle;"><a href="https://hl7.org/fhir/datatypes-definitions.html#Address.city">Address.city</a></td>
             <td style="width: 20%; text-align: center; vertical-align: middle;">The name of the city, town, suburb, village or other community or delivery center.</td>
             <td style="width: 8%; text-align: center; vertical-align: middle;">0..1</td>
-            <td style="width: 10%; text-align: center; vertical-align: middle; background-color: #f2f2f2;">Equivalent</td>
+            <td style="width: 10%; text-align: center; vertical-align: middle; background-color: #f2f2f2;">Equivalent to</td>
             <td style="width: 10%; text-align: center; vertical-align: middle;">22</td>
             <td style="width: 10%; text-align: left; vertical-align: middle;"><a href="https://meteor.aihw.gov.au/content/429889">Address—suburb/town/locality name, text X[X(45)]</a></td>
             <td style="width: 20%; text-align: center; vertical-align: middle;">The name of the locality/suburb of the address, as represented by text.</td>
@@ -400,7 +400,7 @@ The approach taken is to map the METEOR address metadata items to the equivalent
             <td style="width: 10%; text-align: left; vertical-align: middle;"><a href="https://hl7.org/fhir/datatypes-definitions.html#Address.state">Address.state</a></td>
             <td style="width: 20%; text-align: center; vertical-align: middle;">Sub-unit of a country with limited sovereignty in a federally organized country. A code may be used if codes are in common use (e.g. US 2 letter state codes).</td>
             <td style="width: 8%; text-align: center; vertical-align: middle;">0..1</td>
-            <td style="width: 10%; text-align: center; vertical-align: middle; background-color: #f2f2f2;">Equivalent</td>
+            <td style="width: 10%; text-align: center; vertical-align: middle; background-color: #f2f2f2;">Equivalent to</td>
             <td style="width: 6%; text-align: center; vertical-align: middle;">23</td>
             <td style="width: 10%; text-align: left; vertical-align: middle;"><a href="https://meteor.aihw.gov.au/content/722751">Address—Australian state/territory identifier, code AA[A]</a></td>
             <td style="width: 20%; text-align: center; vertical-align: middle;">An identifier of the state or territory of an address, as represented by a code.</td>
@@ -411,7 +411,7 @@ The approach taken is to map the METEOR address metadata items to the equivalent
             <td style="width: 10%; text-align: left; vertical-align: middle;"><a href="https://hl7.org/fhir/datatypes-definitions.html#Address.postalCode">Address.postalCode</a></td>
             <td style="width: 20%; text-align: center; vertical-align: middle;">A postal code designating a region defined by the postal service.</td>
             <td style="width: 8%; text-align: center; vertical-align: middle;">0..1</td>
-            <td style="width: 10%; text-align: center; vertical-align: middle; background-color: #f2f2f2;">Equivalent</td>
+            <td style="width: 10%; text-align: center; vertical-align: middle; background-color: #f2f2f2;">Equivalent to</td>
             <td style="width: 6%; text-align: center; vertical-align: middle;">24</td>
             <td style="width: 10%; text-align: left; vertical-align: middle;"><a href="https://meteor.aihw.gov.au/content/611398">Address—Australian postcode, code (Postcode datafile) NNNN</a></td>
             <td style="width: 20%; text-align: center; vertical-align: middle;">The Australian numeric descriptor for a postal delivery area for an address.</td>
@@ -422,7 +422,7 @@ The approach taken is to map the METEOR address metadata items to the equivalent
             <td style="width: 10%; text-align: left; vertical-align: middle;"><a href="https://hl7.org/fhir/datatypes-definitions.html#Address.country">Address.country</a></td>
             <td style="width: 20%; text-align: center; vertical-align: middle;">Country - a nation as commonly understood or generally accepted.</td>
             <td style="width: 8%; text-align: center; vertical-align: middle;">0..1</td>
-            <td style="width: 10%; text-align: center; vertical-align: middle; background-color: #f2f2f2;">Equivalent</td>
+            <td style="width: 10%; text-align: center; vertical-align: middle; background-color: #f2f2f2;">Equivalent to</td>
             <td style="width: 6%; text-align: center; vertical-align: middle;">25</td>
             <td style="width: 10%; text-align: left; vertical-align: middle;"><a href="https://meteor.aihw.gov.au/content/659626">Address—country identifier, country code (SACC 2016) NNNN</a></td>
             <td style="width: 20%; text-align: center; vertical-align: middle;">The country component of an address, as represented by a code.</td>

@@ -5,4 +5,9 @@ Description: "The Informal Carer Existence Indicator value set defines concepts 
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:2.16.840.1.113883.2.3.4.2.4.1"
 * ^experimental = false
-* include codes from system AUInformalCarerExistenceIndicatorCodeSystem
+
+* include http://snomed.info/sct#373066001 "Yes"
+* include http://snomed.info/sct#373067005 "No"
+* include http://terminology.hl7.org/CodeSystem/data-absent-reason#not-applicable "Not Applicable"
+* include http://terminology.hl7.org/CodeSystem/data-absent-reason#unknown "Unknown"
+* include http://terminology.hl7.org/CodeSystem/data-absent-reason#not-asked "not asked"

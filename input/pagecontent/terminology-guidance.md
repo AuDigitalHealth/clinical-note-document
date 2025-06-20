@@ -1,6 +1,4 @@
 
-Guidance on the use of Composition.category and Composition.type  - to follow.
-
 ### General terminology usage
 The Aged Care Clinical Note is designed for systems that require reporting using AIHW Meteor codes, while the exchange medium, FHIR utilises HL7/NCTS codes. This implementation guide acknowledges AIHW Meteor codes as valid and important codes; hence a number of bi-directional concept maps have been created to facilitate the translation of the AIHW Meteor codes with the HL7/NCTS codes.
 

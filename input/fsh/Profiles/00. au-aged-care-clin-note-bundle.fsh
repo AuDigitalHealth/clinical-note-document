@@ -11,8 +11,6 @@ Description: "This profile specialises the [FHIR Clinical Document Bundle](https
 
 * timestamp MS
 
-* type MS
-
 * entry[clinical-document-composition].resource only AUAgedCareClinNoteComposition
 * entry[clinical-document-composition].resource 1..1 MS
 

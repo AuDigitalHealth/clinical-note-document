@@ -2,7 +2,7 @@
 ### METEOR Address components cluster vs HL7 FHIR Address datatype
 The Aged Care Clinical Note is designed for systems that require reporting using AIHW Meteor codes, while the exchange medium, FHIR utilises HL7/NCTS codes. This implementation guide acknowledges AIHW Meteor codes as valid and important codes; hence the following mapping tables are provided between [METEOR Address components cluster 776938](https://meteor.aihw.gov.au/content/776938) and [HL7 FHIR Address datatype](https://hl7.org/fhir/R4/datatypes.html#Address). 
 
-The approach taken is to map the METEOR address metadata items to the equivalent HL7 Address datatype codes where available otherwise the more specific METEOR address metadata items were mapped to the generic text HL7 code rather than to the specific HL7 ISO-21090 address extensions.  Significant work will need to be undertaken to map the AS 4846-2014 based METEOR specific address metadata items to the ISO-21090 HL7 specific extensions and there will be some METEOR specific metadata items where there is no map at all to the ISO-21090 HL7 extensions. 
+The METEOR address data elements are mapped to the equivalent data elements in the HL7 Address datatype. Where there is no equivalent data element, the more specific METEOR address components are mapped to HL7 Address line, rather than to the specific HL7 ISO-21090 address extensions. Significant work will need to be undertaken to map the AS 4846-2014 based METEOR specific address components to the ISO-21090 HL7 specific extensions and there will be some METEOR specific metadata items where there is no map at all to the ISO-21090 HL7 extensions. 
 
 ### Mapping of data elements from [METEOR Address components cluster](https://meteor.aihw.gov.au/content/776938) to [HL7 FHIR Address datatype](https://hl7.org/fhir/R4/datatypes.html#Address) and its ISO 21090 extensions.
 
@@ -123,7 +123,7 @@ The approach taken is to map the METEOR address metadata items to the equivalent
         <tr>
             <td style="width: 6%; text-align: center; vertical-align: middle;">10</td>
             <td style="width: 10%; text-align: left; vertical-align: middle;"><a href="https://meteor.aihw.gov.au/content/429397">Address—complex road suffix, street suffix code A[A]</a></td>
-            <td style="width: 20%; text-align: center; vertical-align: middle;"></td>
+            <td style="width: 20%; text-align: center; vertical-align: middle;">An abbreviation representing the suffix of the road/thoroughfare of an address within a complex, as represented by a code.</td>
             <td style="width: 10%; text-align: center; vertical-align: middle;">Conditional</td>
             <td style="width: 6%; text-align: center; vertical-align: middle;">1</td>        
             <td style="width: 6%; text-align: center; vertical-align: middle; background-color: #f2f2f2;">Part of</td>

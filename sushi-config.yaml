@@ -82,6 +82,8 @@ pages:
       title: Terminology
     author-and-recipient.md:
       title: Author and Recipient
+    address-mapping.md:
+      title: Address Mapping      
   fhir-artefacts.md:
     title: FHIR Artefcats
     artifacts.html:
@@ -157,6 +159,7 @@ menu:
   Guidance:
     Terminology: terminology-guidance.html
     Author and Recipient: author-and-recipient.html
+    Address Mapping: address-mapping.html
   FHIR Artefacts:
     Artefacts Summary: artifacts.html
     Profiles and Extensions: profiles-and-extensions.html

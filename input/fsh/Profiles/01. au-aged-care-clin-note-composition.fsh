@@ -26,9 +26,9 @@ Description: "This profile specialises the [FHIR Clinical Document Composition P
 * extension[information-recipient].extension[party].valueReference ^short = "If Practitioner details are known, use PractitionerRole profile. Otherwise, use the Organisation profile."
 * extension[information-recipient].extension[party].valueReference only Reference(AUAgedCareClinNoteOrganization or AUAgedCareClinNoteDepartment or AUAgedCareClinNotePractitionerRole)
 
-* type ^short = "Progress note.. is this the right code?"
-* type.coding = $nctis-data-components-1#100.32054
-* category.coding = $nctis-data-components-1#100.32053
+* type ^short = "Progress note"
+* type  = $nctis-data-components-1#100.32054
+* category  = $nctis-data-components-1#100.32053
 
 * subject only Reference(AUAgedCareClinNotePatient)
 

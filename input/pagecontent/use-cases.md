@@ -1,40 +1,36 @@
-This section outlines typical scenarios that lead to the creation of clinical note documents. It aims to provide readers with context and background to help them understand the purpose, usage, and potential future applications of clinical note documents.
+This section outlines typical scenarios that lead to the creation of aged care clinical note documents. It aims to provide readers with context and background to help them understand the purpose, usage, and potential future applications of aged care clinical note documents.
 
-This section is not exhaustive and does not include deviations or fringe examples but is provided to better position the reader on the potential application of clinical note documents.
+This section is not exhaustive and does not include deviations or fringe examples but is provided to better position the reader on the potential application of aged care clinical note documents.
 
-### Clinical note document created in the residential aged care home
+### Aged Care Clinical note document created in the residential aged care home (RACH)
 
 Dr Randal has an agreement to attend a RACH on a regular basis and consults with multiple residents there. On this occasion Dr Randal visits Mr Peterson for a routine consult. During the consultation, Dr Randal takes notes regarding Mr Peterson’s weight and blood pressure. 
 
 After finishing her rounds, Dr Randal enters the notes from the consultation into Mr Peterson’s electronic record in the aged care CIS.
 
-Dr Randal needs to send the notes to her GP clinical software. Dr Randal includes a narrative and selects an optional sub-type (e.g. summary note). Dr Randal then authors the clinical note document on the aged care CIS and sends the authored clinical note document to her GP clinical software using existing point-to-point transfer mechanisms.
+Dr Randal needs to send the notes to her GP clinical software. Dr Randal includes a narrative (the human-readable, textual content within a clinical document, often rendered for viewing and understanding by healthcare professionals) and selects an optional sub-type (e.g. summary note - sub-type selection allows for further classification of type of information). Dr Randal then authors the clinical note document on the aged care CIS and sends the authored clinical note document to her GP clinical software using existing point-to-point transfer mechanisms.
 
 #### Structured Scenario
 
 <table style="border-collapse: collapse; border:none; width: 100%;">
   <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 1</td>
-    <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal completes a consultation with patient Mr Peterson.</td>
-  </tr>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal completes a consultation with patient Mr Peterson and produces notes during the consult.</td>
+  </tr>  
   <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 2</td>
-    <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal takes notes during the consult.</td>
-  </tr>
-  <tr style="border: none;">
-    <td style="border: none; border-bottom: 1px solid #ddd;">Step 3</td>
     <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal enters the notes into the aged care CIS.</td>
   </tr>
   <tr style="border: none;">
-    <td style="border: none; border-bottom: 1px solid #ddd;">Step 4</td>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Step 3</td>
     <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal selects an optional sub type.</td>
   </tr>
   <tr style="border: none;">
-    <td style="border: none; border-bottom: 1px solid #ddd;">Step 5</td>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Step 4</td>
     <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal authors the clinical note document in the aged care CIS.</td>
   </tr>
   <tr style="border: none;">
-    <td style="border: none; border-bottom: 1px solid #ddd;">Step 6</td>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Step 5</td>
     <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal sends the authored clinical note document to her GP clinical software using existing point-to-point transfer mechanisms.</td>
   </tr>
 </table>
@@ -44,7 +40,9 @@ Dr Randal needs to send the notes to her GP clinical software. Dr Randal include
   <figcaption style="text-align: center;">Figure 1: Clinical note document created in the residential aged care home</figcaption>
 </figure>
 
-### Author clinical note document with a PDF attachment in a GP clinical software
+### Author clinical note document with a PDF attachment in a GP clinical software 
+
+(PDF files are commonly used as attachments to provide a human-readable version of the content, alongside the structured XML data. These PDF attachments are often used for diagnostic reports or other clinical documents where the original format is crucial for interpretation.)
 
 Dr Randal has an agreement to attend a RACH on a regular basis. Dr Randal consults with multiple residents and has a routine consultation with Mr Peterson. During the consultation, Dr Randal takes notes regarding Mr Peterson’s weight and blood pressure. 
 
@@ -58,26 +56,22 @@ Dr Randal needs to send the notes to the aged care CIS at Mr Peterson’s RACH. 
 <table style="border-collapse: collapse; border:none; width: 100%;">
   <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 1</td>
-    <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal completes a consultation with patient Mr Peterson.</td>
-  </tr>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal completes a consultation with patient Mr Peterson and produces notes during the consult.</td>
+  </tr>  
   <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 2</td>
-    <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal takes notes during the consultation.</td>
-  </tr>
-  <tr style="border: none;">
-    <td style="border: none; border-bottom: 1px solid #ddd;">Step 3</td>
     <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal enters the notes into her GP clinical software.</td>
   </tr>
   <tr style="border: none;">
-    <td style="border: none; border-bottom: 1px solid #ddd;">Step 4</td>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Step 3</td>
     <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal authors the clinical note document in her GP clinical software.</td>
   </tr>
   <tr style="border: none;">
-    <td style="border: none; border-bottom: 1px solid #ddd;">Step 5</td>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Step 4</td>
     <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal attaches a PDF to the clinical note document.</td>
   </tr>
   <tr style="border: none;">
-    <td style="border: none; border-bottom: 1px solid #ddd;">Step 6</td>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Step 5</td>
     <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal sends the authored clinical note document (with PDF attachment) to the aged care CIS using existing point-to-point transfer mechanisms.</td>
   </tr>
 </table>
@@ -102,26 +96,22 @@ Dr Randal needs to send the notes to her GP clinical software and to Dr Smith as
 <table style="border-collapse: collapse; border:none; width: 100%;">
   <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 1</td>
-    <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal completes a multidisciplinary care plan review with patient Mr Peterson.</td>
-  </tr>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal completes a multidisciplinary care plan review with patient Mr Peterson and produces notes during the consult.</td>
+  </tr>  
   <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 2</td>
-    <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal takes notes during the consultation.</td>
-  </tr>
-  <tr style="border: none;">
-    <td style="border: none; border-bottom: 1px solid #ddd;">Step 3</td>
     <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal enters the notes into the aged care CIS.</td>
   </tr>
   <tr style="border: none;">
-    <td style="border: none; border-bottom: 1px solid #ddd;">Step 4</td>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Step 3</td>
     <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal authors the clinical note document in the aged care CIS.</td>
   </tr>
   <tr style="border: none;">
-    <td style="border: none; border-bottom: 1px solid #ddd;">Step 5</td>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Step 4</td>
     <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal sends the authored clinical note document to her clinic using existing point-to-point transfer mechanisms.</td>
   </tr>
   <tr style="border: none;">
-    <td style="border: none; border-bottom: 1px solid #ddd;">Step 6</td>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Step 5</td>
     <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal sends the authored clinical note document to Dr Smith’s clinic using existing point-to-point transfer mechanisms.</td>
   </tr>
 </table>
@@ -175,33 +165,29 @@ Dr George enters the notes from Mr Peterson’s telehealth consultation into his
 
 Dr George needs to send his notes to the aged care CIS and to Mr Peterson’s usual GP. Dr George authors the clinical note document on the GP clinical software then, using existing point-to-point transfer mechanisms, sends the authored clinical note document to the aged care CIS and to Mr Peterson’s usual GP. 
 
-Bill is the responsible staff member on duty at the RACH and reviews the clinical note document received from Dr George and feels confident in actioning documented instructions discussed in the telehealth consultation.
+Bill is the responsible staff member on duty at the RACH and reviews the clinical note document received from Dr George and feels confident in actioning documented instructions that confirm those discussed in the telehealth consultation.
 
 #### Structured Scenario
 
 <table style="border-collapse: collapse; border:none; width: 100%;">
   <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 1</td>
-    <td style="border: none; border-bottom: 1px solid #ddd;">Dr George completes an after-hours phone consultation with Mr Peterson.</td>
-  </tr>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Dr George completes an after-hours phone consultation with Mr Peterson and produces notes during the consult.</td>
+  </tr>  
   <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 2</td>
-    <td style="border: none; border-bottom: 1px solid #ddd;">Dr George takes notes during the consultation.</td>
-  </tr>
-  <tr style="border: none;">
-    <td style="border: none; border-bottom: 1px solid #ddd;">Step 3</td>
     <td style="border: none; border-bottom: 1px solid #ddd;">Dr George enters the notes into his GP clinical software.</td>
   </tr>
   <tr style="border: none;">
-    <td style="border: none; border-bottom: 1px solid #ddd;">Step 4</td>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Step 3</td>
     <td style="border: none; border-bottom: 1px solid #ddd;">Dr George authors the clinical note document in his GP clinical software.</td>
   </tr>
   <tr style="border: none;">
-    <td style="border: none; border-bottom: 1px solid #ddd;">Step 5</td>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Step 4</td>
     <td style="border: none; border-bottom: 1px solid #ddd;">Dr George sends the authored clinical note document to the aged care CIS and Mr Peterson’s usual GP using existing point-to-point transfer mechanisms.</td>
   </tr>
   <tr style="border: none;">
-    <td style="border: none; border-bottom: 1px solid #ddd;">Step 6</td>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Step 5</td>
     <td style="border: none; border-bottom: 1px solid #ddd;">Bill, the responsible staff member on duty at the RACH, reviews and actions the clinical note document received.</td>
   </tr>
 </table>

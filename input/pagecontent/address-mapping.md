@@ -302,8 +302,8 @@ The METEOR address data elements are mapped to the equivalent data elements in t
             <td style="width: 20%; text-align: center; vertical-align: middle;">A composite of one or more standard address components, as represented by text.</td>
             <td style="width: 10%; text-align: center; vertical-align: middle;">Conditional</td>
             <td style="width: 6%; text-align: center; vertical-align: middle;">1</td>        
-            <td style="width: 6%; text-align: center; vertical-align: middle; background-color: #f2f2f2;">Part of</td>
-            <td style="width: 10%; text-align: left; vertical-align: middle;"><a href="https://hl7.org/fhir/datatypes-definitions.html#Address.text">Address.text</a></td>
+            <td style="width: 6%; text-align: center; vertical-align: middle; background-color: #f2f2f2;">Equivalent to</td>
+            <td style="width: 10%; text-align: left; vertical-align: middle;"><a href="https://hl7.org/fhir/datatypes-definitions.html#Address.text">Address.line</a></td>
             <td style="width: 20%; text-align: center; vertical-align: middle;">Specifies the entire address as it should be displayed e.g. on a postal label. This may be provided instead of or as well as the specific parts.</td>
             <td style="width: 8%; text-align: center; vertical-align: middle;">0..*</td>
         </tr>
@@ -442,3 +442,6 @@ The METEOR address data elements are mapped to the equivalent data elements in t
         </tr>                         
     </tbody>
 </table>
+
+
+There is no METEOR data element for a complete address, therefore there is no METEOR equivalent to Address.text.

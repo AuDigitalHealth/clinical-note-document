@@ -40,7 +40,7 @@ Dr Randal needs to send the notes to her GP clinical software. Dr Randal include
   <figcaption style="text-align: center;">Figure 1: Clinical note document created in the residential aged care home</figcaption>
 </figure>
 
-### Author clinical note document with a PDF attachment in a GP clinical software 
+### Author clinical note document with a PDF attachment in a GP clinic system
 
 (PDF files are commonly used as attachments to provide a human-readable version of the content, alongside the structured XML data. These PDF attachments are often used for diagnostic reports or other clinical documents where the original format is crucial for interpretation.)
 

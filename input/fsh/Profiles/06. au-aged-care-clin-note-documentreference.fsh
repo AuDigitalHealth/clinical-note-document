@@ -2,7 +2,7 @@ Profile: AUAgedCareClinNoteDocumentReference
 Parent: DocumentReference
 Id: au-aged-care-clin-note-documentreference
 Title: "AU Aged Care Clinical Note - DocumentReference"
-Description: "This profile of Document Reference suuports Aged Care Clinical Notes attachments such as, pathology reports and medication charts. This profile also supports describing a document that is made available to a system and is used for documents that are not authored and assembled in FHIR e.g. documents whose form is an attachment."
+Description: "This profile of Document Reference supports Aged Care Clinical Notes attachments such as, pathology reports and medication charts. This profile also supports describing a document that is made available to a system and is used for documents that are not authored and assembled in FHIR e.g. documents whose form is an attachment."
 
 * . ^short = "Australian Aged Care Clinical Note DocumentReference"
 

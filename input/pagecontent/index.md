@@ -11,18 +11,18 @@ The goal of the Aged Care Clinical Note document is to provide a consistent meth
 This Implementation Guide outlines scenarios where the Aged Care Clinical Note document is beneficial and recommends a structured format using FHIR artefacts. At this stage, it doesn't provide any guidance on how the Aged Care Clinical Note document may be exchanged. It assumes that already established exchange mechanisms will continue to be used in the first instance.
 
 ### Overview
-The development of the clinical note document has emerged from the Aged Care Clinical Information Systems (ACCIS) Standards, which responded to recommendations 68 and 109 of the Royal Commission into Aged Care Quality and Safety. 
+The development of the clinical note document has emerged from the [Aged Care Clinical Information Systems (ACCIS) Standards](https://www.digitalhealth.gov.au/healthcare-providers/initiatives-and-programs/digital-health-standards/aged-care-clinical-information-system-accis-standards), which responded to recommendations 68 and 109 of the [Royal Commission into Aged Care Quality and Safety](https://www.royalcommission.gov.au/aged-care). 
 The development of the ACCIS Standards identified a gap in how healthcare organisations transfer clinical information to and from an aged care clinical information system (CIS) to another clinical software system where a standard format does not already exist. 
 
-The development of the clinical note document supports and aligns with interoperability as a strategic priority in the Australian National Digital Health Strategy, as outlined in the National Healthcare Interoperability Plan 2023-2028, which states that interoperability of clinical information is essential to high-quality, sustainable health care in which clinical information is collected in a prescribed manner and can be shared in real time with patients and their providers. 
+The development of the clinical note document supports and aligns with interoperability as a strategic priority in the [Australian National Digital Health Strategy](https://www.digitalhealth.gov.au/national-digital-health-strategy), as outlined in the National Healthcare Interoperability Plan 2023-2028, which states that interoperability of clinical information is essential to high-quality, sustainable health care in which clinical information is collected in a prescribed manner and can be shared in real time with patients and their providers. 
 
 Specifically, Action 3.5 in Priority Area 3 – Information Sharing is to assess the current interoperability between GP and residential aged care facility systems, identifying issues, requirements and potential solutions to resolve issues. 
 
-The clinical note document also aligns with Outcome 3 of the Aged Care Data and Digital Strategy 2024-2029: Data is shared and reused securely to deliver a sustainable and continually improving aged care system. 
+The clinical note document also aligns with Outcome 3 of the [Aged Care Data and Digital Strategy 2024-2029](https://www.health.gov.au/resources/publications/aged-care-data-and-digital-strategy-2024-2029): Data is shared and reused securely to deliver a sustainable and continually improving aged care system. 
 
 Standards create consistency and compatibility, support a single source of truth, and enable interoperability. This document describes the scenarios and business requirements for the clinical note document, leveraging existing standards and infrastructure. 
 
-Efforts to standardise software systems aligns to the interoperability principles stated in the National Healthcare Interoperability Plan [Agency2023]. The sections in this document specifically aligns to the following interoperability principles: 
+Efforts to standardise software systems aligns to the interoperability principles stated in the [National Healthcare Interoperability Plan (Agency2023)](https://www.digitalhealth.gov.au/about-us/strategies-and-plans/national-healthcare-interoperability-plan). The sections in this document specifically aligns to the following interoperability principles: 
 -	health information is discoverable and accessible 
 -	national healthcare identifiers are used across the healthcare sector 
 -	national digital health standards and specifications are agreed and adopted 
@@ -54,14 +54,6 @@ This guide is divided into several pages which are listed at the top of each pag
 This implementation guide builds on other specifications, helping ensure a consistent approach to data sharing that should ease adoption. The specific guides used, and the portions relevant from each of them are as follows:
 
 {% include dependency-table-short.xhtml %}
-
-### Cross version analysis
-
-{% include cross-version-analysis.xhtml %}
-
-### Global profiles
-
-{% include globals-table.xhtml %}
 
 ### Intellectual property considerations
 

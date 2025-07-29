@@ -1,6 +1,6 @@
 
 ### General terminology usage
-The Aged Care Clinical Note will be implemented by systems that require reporting using AIHW Meteor codes, while the exchange medium FHIR utilises HL7/NCTS codes. NCTS CodeSystems have been created for the METEOR "Person-Indigenous Status, code N", "Person-sex, code X" and "Person-gender, code X" to accommodate the occurrences when METEOR is updated with no significant change to the METEOR data element codes. These NCTS CodeSystems are then utilised in the relevant ValueSets and ConceptMaps.
+The Aged Care Clinical Note will be implemented by systems that require reporting using AIHW Meteor codes, while the exchange medium FHIR utilises HL7/NCTS codes. NCTS CodeSystems have been created for the METEOR "Person-Indigenous Status, code N", "Person-sex, code X" and "Person-gender, code X" to accommodate the occurrences when METEOR is updated with no significant change to the METEOR value domain codes. These NCTS CodeSystems are then utilised in the relevant ValueSets and ConceptMaps.
 The concept maps have been created to facilitate the translation of the AIHW Meteor codes with the HL7 codes and vice-versa.
 
 #### Value sets relevant to this Implementation Guide

@@ -11,3 +11,8 @@
 # There is a known issue with the FHIR Clinical Document Composition Profile - FHIR Clinical Documents v1.0.0-ballot version, however, this issue has been resolved in the current version.
 #The element Composition.relatesTo:replaced_document.target[x]:targetIdentifier launches straight into slicing without the slicing being set up properly first
 #The element Composition.relatesTo:appended_document.target[x]:targetIdentifier launches straight into slicing without the slicing being set up properly first
+
+# Editorial comment: FHIR Tools StructureDefinition resolution issue
+# The expansion-parameters StructureDefinition is from the FHIR tools package and may not be available on all servers, This is used for ValueSet expansion operations and does not affect the core functionality of profiles, Suppressing this error as it's a server-side dependency issue, not a profile validation problem
+No definition could be found for URL value 'http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters'
+	

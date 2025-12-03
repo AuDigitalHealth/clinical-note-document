@@ -1,10 +1,10 @@
-# Aged Care Clinical Note FHIR ImplementationGuide
+# Aged Care Clinical Note Document FHIR Implementation Guide
 
 {% include draft-ig-boilerplate.md %}
 
 ### Introduction
 
-This guide is a collection of HL7™ FHIR® Release 4 (R4) artefacts authored and maintained by the Australian Digital Health Agency.
+This guide is a collection of HL7® FHIR® Release 4 (R4) artefacts authored and maintained by the Australian Digital Health Agency.
 
 The goal of the Aged Care Clinical Note document is to provide a consistent method for passing clinical information relevant to an aged care setting from one healthcare organisation to another in a safe and secure manner using existing point-to-point transfer mechanisms. It aims at addressing an identified gap in how healthcare organisations transfer health information between aged care clinical information systems (CIS) where a standard format does not exist.
 

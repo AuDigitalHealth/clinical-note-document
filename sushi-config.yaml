@@ -3,11 +3,11 @@
 # │  used properties are included. For a list of all supported properties and their functions,     │
 # │  see: https://fshschool.org/docs/sushi/configuration/.                                         │
 # ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
-id: au.digitalhealth.r4.agedcareclinicalnote
-packageId: au.digitalhealth.r4.agedcareclinicalnote
+id: au.digitalhealth.r4.agedcareclinicalnotedocument
+packageId: au.digitalhealth.r4.agedcareclinicalnotedocument
 canonical: http://ns.electronichealth.net.au/fhir/cn
-name: AgedCareClinicalNote
-title: Aged Care Clinical Note
+name: AgedCareClinicalNoteDocument
+title: Aged Care Clinical Note Document
 description: This Implementation Guide defines an Aged Care Clinical Note document within Australian context.
 
 status: draft # draft | active | retired | unknown
@@ -16,11 +16,11 @@ extension:
     valueCode: draft
   - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm  #<<<<< the default FMM level for the artifacts in this IG
     valueInteger: 0
-releaseLabel: ci-build
+releaseLabel: Preview
 experimental: false
 
 
-version: 0.1.0
+version: 0.1.0-preview
 fhirVersion: 4.0.1 # https://www.hl7.org/fhir/valueset-FHIR-version.html
 language: en
 
@@ -28,17 +28,25 @@ copyrightYear: 2025+
 copyright: >-
   Copyright © 2025 Australian Digital Health Agency - All rights reserved. This content is licensed under a Creative Commons Attribution 4.0 International License. See https://creativecommons.org/licenses/by/4.0/.
 license: Apache-2.0 # https://www.hl7.org/fhir/valueset-spdx-license.html
-jurisdiction: urn:iso:std:iso:3166#AU "Australia" # https://www.hl7.org/fhir/valueset-jurisdiction.html
+useContext:
+  - code:
+      system: "http://terminology.hl7.org/CodeSystem/usage-context-type"
+      code: "jurisdiction"
+    valueCodeableConcept:
+      coding:
+        - system: "urn:iso:std:iso:3166"
+          code: "AU"
+          display: "Australia"  
 
 publisher:
   name: Australian Digital Health Agency
-  url: http://example.org/example-publisher
+  url: https://www.digitalhealth.gov.au
   email: help@digitalhealth.gov.au
 contact:
   - name: Australian Digital Health Agency
     telecom:
       - system: email # phone | fax | email | pager | url | sms | other
-        value: mailto:help@digitalhealth.gov.au
+        value: help@digitalhealth.gov.au
         use: work
 
 
@@ -85,7 +93,7 @@ pages:
     address-mapping.md:
       title: Address Mapping      
   fhir-artefacts.md:
-    title: FHIR Artefcats
+    title: FHIR Artefacts
     artifacts.html:
       title: Artefacts Summary
     profiles-and-extensions.md:

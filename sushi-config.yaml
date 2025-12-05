@@ -3,11 +3,11 @@
 # │  used properties are included. For a list of all supported properties and their functions,     │
 # │  see: https://fshschool.org/docs/sushi/configuration/.                                         │
 # ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
-id: au.digitalhealth.r4.agedcareclinicalnotedocument
-packageId: au.digitalhealth.r4.agedcareclinicalnotedocument
+id: au.digitalhealth.r4.agedcareclinicalnote
+packageId: au.digitalhealth.r4.agedcareclinicalnote
 canonical: http://ns.electronichealth.net.au/fhir/cn
-name: AgedCareClinicalNoteDocument
-title: Aged Care Clinical Note Document
+name: AgedCareClinicalNote
+title: Aged Care Clinical Note 
 description: This Implementation Guide defines an Aged Care Clinical Note document within Australian context.
 
 status: draft # draft | active | retired | unknown

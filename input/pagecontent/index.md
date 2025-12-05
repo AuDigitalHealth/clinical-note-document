@@ -1,4 +1,4 @@
-# Aged Care Clinical Note Document FHIR Implementation Guide
+# Aged Care Clinical Note FHIR Implementation Guide
 
 {% include draft-ig-boilerplate.md %}
 

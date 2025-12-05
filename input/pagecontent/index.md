@@ -18,7 +18,7 @@ The development of the clinical note document supports and aligns with interoper
 
 Specifically, Action 3.5 in Priority Area 3 – Information Sharing is to assess the current interoperability between GP and residential aged care facility systems, identifying issues, requirements and potential solutions to resolve issues. 
 
-The clinical note document also aligns with Outcome 3 of the [Aged Care Data and Digital Strategy 2024-2029](https://www.health.gov.au/resources/publications/aged-care-data-and-digital-strategy-2024-2029): Best efforts were made to align the Clinical Note document to the National Minimum Data Set v1.
+The clinical note document also aligns with Outcome 3 of the [Aged Care Data and Digital Strategy 2024-2029](https://www.health.gov.au/resources/publications/aged-care-data-and-digital-strategy-2024-2029): Best efforts were made to align the Clinical Note document to the National Minimum Data Set v1. Data is shared and reused securely to deliver a sustainable and continually improving aged care system. 
 
 Standards create consistency and compatibility, support a single source of truth, and enable interoperability. This document describes the scenarios and business requirements for the clinical note document, leveraging existing standards and infrastructure. 
 

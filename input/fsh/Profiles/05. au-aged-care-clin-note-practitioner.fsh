@@ -6,10 +6,10 @@ Severity: #error
 Profile: AUAgedCareClinNotePractitioner
 Parent: AUCorePractitioner
 Id: au-aged-care-clin-note-practitioner
-Title: "AU Aged Care Clinical Note - Practitioner"
-Description: "This profile defines a practitioner, in an Australian Aged Care Clinical Note context."
+Title: "AU Aged Care Clinical Note Document - Practitioner"
+Description: "This profile defines a practitioner, in an Australian Aged Care Clinical Note Document context."
 
-* . ^short = "Australian Aged Care Clinical Note Practitioner"
+* . ^short = "Australian Aged Care Clinical Note Document Practitioner"
 
 * identifier 1..*
 * identifier obeys PracIdentifierLength

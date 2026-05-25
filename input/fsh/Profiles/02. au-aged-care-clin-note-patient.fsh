@@ -11,10 +11,10 @@ Description: "Given name must be between 1 and 40 characters if data-absent-reas
 Profile: AUAgedCareClinNotePatient
 Parent: AUCorePatient
 Id: au-aged-care-clin-note-patient
-Title: "AU Aged Care Clinical Note - Patient"
-Description: "This profile defines a patient who is a resident or a consumer of Aged Care Clinical Note."
+Title: "AU Aged Care Clinical Note Document - Patient"
+Description: "This profile defines a patient who is a resident or a consumer of Aged Care Clinical Note Document."
 
-* . ^short = "Australian Aged Care Clinical Note Patient"
+* . ^short = "Australian Aged Care Clinical Note Document Patient"
 
 * obeys FamilyNameLengthNotAbsent
 * obeys GivenNameLengthIfNotAbsent

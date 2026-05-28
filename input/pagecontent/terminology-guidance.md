@@ -15,7 +15,7 @@ The concept maps have been created to facilitate the translation of the AIHW Met
 - [Person gender](https://healthterminologies.gov.au/fhir/CodeSystem/person-gender-1)
 
 ### Concept maps
- The Aged Care Clinical note document provides standards for the exchange of clinical document notes for the patient, between the Aged care CIS and GP systems. The information requirements reference the use of Meteor AIHW data to represent patient demographics (sex, gender, indigenous status) whereas the data exchange medium is FHIR. 
+ The Clinical Note document provides standards for the exchange of clinical document notes for the patient, between the Aged care CIS and GP systems. The information requirements reference the use of Meteor AIHW data to represent patient demographics (sex, gender, indigenous status) whereas the data exchange medium is FHIR. 
  Concept maps facilitate the exchange of codes from different CodeSystems e.g. METEOR and HL7. 
  
 #### Concept Maps relevant to this Implementation Guide

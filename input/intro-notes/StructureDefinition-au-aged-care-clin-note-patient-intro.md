@@ -15,5 +15,5 @@ The following are supported usage scenarios for this profile:
   - The Clinical Note document follows the HL7 AU Base guidance for [Administrative Gender (Patient.gender)](https://build.fhir.org/ig/hl7au/au-fhir-base/sexgender.html#administrative-gender-patientgender)".
   - The Clinical Note Document patient incorporates the [Individual Gender Identity](http://hl7.org/fhir/StructureDefinition/individual-genderIdentity) extension to facilitate the exchange of Patient's gender data (as outlined in the [HL7 Gender Harmony IG](https://hl7.org/xprod/ig/uv/gender-harmony/informative1/)).
 - Patient names shall be provided in parts such as `name.family` and `name.given`
-  - Aged Care Clinical Note Document Preferred Name extension can be used to specify preferred name of the patient
+  - Clinical Note Document Preferred Name extension can be used to specify preferred name of the patient
 

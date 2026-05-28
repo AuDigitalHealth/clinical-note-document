@@ -7,7 +7,7 @@
 InstanceOf: AUAgedCareClinNoteDepartment
 Usage: #example
 Title: "Example Aged Care Audiology Department"
-Description: "An example Audiology Department in an Aged Care Facility that conforms to [AU Aged Care Clinical Note Document - Department](StructureDefinition-au-aged-care-clin-note-department.html) profile."
+Description: "An example Audiology Department in an Aged Care Facility that conforms to [AU Clinical Note Document - Department](StructureDefinition-au-aged-care-clin-note-department.html) profile."
 
 * type.coding[0] = $sct#309914005 "Audiology department"
 

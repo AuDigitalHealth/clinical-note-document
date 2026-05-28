@@ -8,7 +8,7 @@ packageId: au.digitalhealth.r4.agedcareclinicalnote
 canonical: http://ns.electronichealth.net.au/fhir/cn
 name: AgedCareClinicalNoteDocument
 title: Clinical Note Document 
-description: This guide explains a standard way to structure and share aged care clinical note documents in Australia.
+description: This guide explains a standard way to structure and share clinical note documents in Australia.
 
 status: active # draft | active | retired | unknown
 extension:

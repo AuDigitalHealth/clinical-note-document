@@ -1,8 +1,8 @@
-This section outlines typical scenarios that lead to the creation of aged care clinical note documents. It aims to provide readers with context and background to help them understand the purpose, usage, and potential future applications of aged care clinical note documents.
+This section outlines typical scenarios that lead to the creation of clinical note documents. It aims to provide readers with context and background to help them understand the purpose, usage, and potential future applications of clinical note documents.
 
-This section is not exhaustive and does not include deviations or fringe examples but is provided to better position the reader on the potential application of aged care clinical note documents.
+This section is not exhaustive and does not include deviations or fringe examples but is provided to better position the reader on the potential application of clinical note documents.
 
-### Aged Care Clinical note document created in the residential aged care home (RACH)
+### Clinical note document created in the residential aged care home (RACH)
 
 Dr Randal has an agreement to attend a RACH on a regular basis and consults with multiple residents there. On this occasion Dr Randal visits Mr Peterson for a routine consult. During the consultation, Dr Randal takes notes regarding Mr Peterson’s weight and blood pressure. 
 

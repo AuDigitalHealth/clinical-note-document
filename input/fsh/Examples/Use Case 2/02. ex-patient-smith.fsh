@@ -2,7 +2,7 @@ Instance: ex-patient-smith
 InstanceOf: AUAgedCareClinNotePatient
 Usage: #example
 Title: "Example Patient - Smith"
-Description: "An example of an aged care patient, Smith, that conforms to the [AU Aged Care Clinical Note Document - Patient](StructureDefinition-au-aged-care-clin-note-patient.html). Smith lives at [Sunshine Residential Aged Care Home](Organization-ex-organization-sunshine-acrh.html)."
+Description: "An example of an aged care patient, Smith, that conforms to the [AU Clinical Note Document - Patient](StructureDefinition-au-aged-care-clin-note-patient.html). Smith lives at [Sunshine Residential Aged Care Home](Organization-ex-organization-sunshine-acrh.html)."
 
 * extension[indigenousStatus].valueCoding = $australian-indigenous-status-cs#3 "Both Aboriginal and Torres Strait Islander origin"
 

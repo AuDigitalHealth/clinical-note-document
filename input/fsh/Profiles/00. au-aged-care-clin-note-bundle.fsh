@@ -1,11 +1,11 @@
 Profile: AUAgedCareClinNoteBundle
 Parent: ClinicalDocumentBundle
 Id: au-aged-care-clin-note-bundle
-Title: "AU Aged Care Clinical Note Document - Bundle"
-Description: "This profile specialises the [FHIR Clinical Document Bundle](https://build.fhir.org/ig/HL7/fhir-clinical-document/StructureDefinition-clinical-document-bundle.html) for the purposes of the Aged Care Clinical Note Document in Australia."
+Title: "AU Clinical Note Document - Bundle"
+Description: "This profile specialises the [FHIR Clinical Document Bundle](https://build.fhir.org/ig/HL7/fhir-clinical-document/StructureDefinition-clinical-document-bundle.html) for the purposes of the Clinical Note Document in Australia."
 
 
-* . ^short = "Australian Aged Care Clinical Note Document Bundle"
+* . ^short = "Australian Clinical Note Document Bundle"
 
 * identifier MS
 

@@ -6,7 +6,7 @@
 InstanceOf: AUAgedCareClinNoteOrganization
 Usage: #example
 Title: "Example Organization - Green Aged Care Facility"
-Description: "An example of an aged care facility, Green Aged Care Facility, that conforms to [AU Aged Care Clinical Note Document - Organization](StructureDefinition-au-aged-care-clin-note-organization.html) profile."
+Description: "An example of an aged care facility, Green Aged Care Facility, that conforms to [AU Clinical Note Document - Organization](StructureDefinition-au-aged-care-clin-note-organization.html) profile."
 
 * identifier[hpio].value = "8003626566707032"
 

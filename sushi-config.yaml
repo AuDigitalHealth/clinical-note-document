@@ -3,10 +3,10 @@
 # │  used properties are included. For a list of all supported properties and their functions,     │
 # │  see: https://fshschool.org/docs/sushi/configuration/.                                         │
 # ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
-id: au.digitalhealth.r4.agedcareclinicalnote
-packageId: au.digitalhealth.r4.agedcareclinicalnote
+id: au.digitalhealth.r4.clinicalnotedocument
+packageId: au.digitalhealth.r4.clinicalnotedocument
 canonical: http://ns.electronichealth.net.au/fhir/cn
-name: AgedCareClinicalNoteDocument
+name: ClinicalNoteDocument
 title: Clinical Note Document 
 description: This guide explains a standard way to structure and share clinical note documents in Australia.
 

@@ -2,7 +2,7 @@ Instance: ex-medication-crestor
 InstanceOf: ACCND_Medication
 Usage: #example
 Title: "Example Medication - Rosuvastatin Medication"
-Description: "An example of a medication that conforms to [AU Aged Care Clinical Note - Medication](StructureDefinition-ACCND_Medication.html) profile. "
+Description: "An example of a medication that conforms to [AU Aged Care Clinical Note - Medication](StructureDefinition-accnd-medication.html) profile. "
 
 * extension[genericName].valueString = "Rosuvastatin"
 * extension[brandName].valueString = "Crestor"

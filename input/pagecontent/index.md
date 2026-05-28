@@ -37,16 +37,20 @@ The standardising of software systems needs to reflect the above interoperabilit
 This guide is divided into several pages which are listed at the top of each page in the menu bar.
 
 - [Home](index.html): This page provides the introduction and scope for the Implementation Guide.
-- [Use Cases](use-cases.html): This page highlights some potential use cases for the Aged Care Clinical Note document.
 - [Conformance](conformance.html): This page describes the set of rules to claim conformance to this guide including the expectations for *Mandatory* and *Must Support* elements.
 - [Guidance](guidance.html): These pages provide additional guidance on some topics to ensure a clearer pathway for consistent implementation by adopting organisations. These topics are:
   - [Terminology](terminology-guidance.html): This page provide guidance on some key terminology concepts that are key for interoperability.
   - [Author and Recipient](author-and-recipient.html): This page provides guidance on how to represent authoring and receiving parties of the Aged Care Clinical Note document.
+  - [Use Cases](use-cases.html): This page highlights some potential use cases for the Aged Care Clinical Note document.
+- [Security and Privacy](security-and-privacy.html): This page provides Security requirements including TLS encryption standards, FHIR communications security, and privacy obligations for Health Connect Provider Directory implementations.
 - [FHIR Artefacts](artifacts.html): These pages provide detailed descriptions and formal definitions for all the FHIR artefacts defined in this guide.
   - [Profiles and Extensions](profiles-and-extensions.html): This page lists the FHIR profiles and extensions that are defined in this guide.
   - [Terminology Artefacts](terminology-artefacts.html): This page lists the FHIR terminology that are defined in this guide.
 - [Examples](examples.html): This page lists all the examples used in this Implementation Guide.
-- [Downloads](downloads.html): This page provides links to downloadable artefacts including the Agency FHIR NPM package.
+- [Support](downloads.html): This section provides support resources for implementers.
+  - [Downloads](downloads.html): This page provides links to downloadable artefacts including the Agency FHIR NPM package.
+- [Change Log](changelog.html): This page documents the version history and changes made to this implementation guide across different releases.
+- [Licence and Legal](legal.html): This page lists the licensing, copyright, and disclaimers under which this guide is issued.
 
 ### Relationships with other work
 

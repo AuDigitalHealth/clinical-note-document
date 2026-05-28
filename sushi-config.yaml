@@ -68,8 +68,6 @@ dependencies:
 pages:
   index.md:
     title: Home
-  use-cases.md:
-    title: Use Cases
   conformance.md:
     title: Conformance
   guidance.md:
@@ -79,7 +77,9 @@ pages:
     author-and-recipient.md:
       title: Author and Recipient
     address-mapping.md:
-      title: Address Mapping    
+      title: Address Mapping
+    use-cases.md:
+      title: Use Cases    
   security-and-privacy.md:
     title: Security and Privacy
   fhir-artefacts.md:
@@ -92,8 +92,10 @@ pages:
       title: Terminology Artefacts
   examples.md:
     title: Examples
-  downloads.md:
-    title: Downloads  
+  support.md:
+    title: Support
+    downloads.md:
+      title: Downloads 
   changelog.md:
     title: Change Log
   legal.md:
@@ -154,19 +156,20 @@ parameters:  # see https://confluence.hl7.org/display/FHIR/Implementation+Guide+
 # ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
 menu:
   Home: index.html
-  Use Cases: use-cases.html
   Conformance: conformance.html
   Guidance:
     Terminology: terminology-guidance.html
     Author and Recipient: author-and-recipient.html
-    Address Mapping: address-mapping.html  
+    Address Mapping: address-mapping.html
+    Use Cases: use-cases.html  
   Security and Privacy: security-and-privacy.html
   FHIR Artefacts:
     Artefacts Summary: artifacts.html
     Profiles and Extensions: profiles-and-extensions.html
     Terminology: terminology-artefacts.html
   Examples: examples.html
-  Downloads: downloads.html
+  Support:
+    "Downloads": downloads.html
   Change Log: changelog.html
   Licence and Legal: legal.html
 

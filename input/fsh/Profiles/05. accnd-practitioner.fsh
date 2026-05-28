@@ -1,4 +1,4 @@
-Invariant: PracIdentifierLength
+Invariant: inv-01-practitioner-identifier-length
 Description: "Identifier must be between 1 and 20 characters, allowing the alphabetic and numeric character sets (including special characters), and may contain blank characters."
 Expression: "value.length() >= 1 and value.length() <= 20"
 Severity: #error
@@ -12,7 +12,7 @@ Description: "This profile defines a practitioner, in an Australian Aged Care Cl
 * . ^short = "Australian Aged Care Clinical Note Document Practitioner"
 
 * identifier 1..*
-* identifier obeys PracIdentifierLength
+* identifier obeys inv-01-practitioner-identifier-length
 * identifier ^short = "Healthcare provider's identifier"
 * name.family ^short = "Healthcare provider's family name"
 * name.given ^short = "Healthcare provider's given name"

@@ -2,7 +2,7 @@ Instance: ex-organization-sunshine-acrh
 InstanceOf: ACCND_Organization
 Usage: #example
 Title: "Example Organization - Sunshine Aged Care Home"
-Description: "An example of an aged care facility, Sunshine Aged Care Home, that conforms to [AU Aged Care Clinical Note - Organization](StructureDefinition-ACCND_Organization.html) profile. Sunshine Aged Care Home is where (Mrs. Anne Thompson)[Patient-ex-patient-anne.html] resides and where [Dr Mayo](Practitioner-ex-practitioner-helen.html) attends on regular basis."
+Description: "An example of an aged care facility, Sunshine Aged Care Home, that conforms to [AU Aged Care Clinical Note - Organization](StructureDefinition-accnd-organization.html) profile. Sunshine Aged Care Home is where (Mrs. Anne Thompson)[Patient-ex-patient-anne.html] resides and where [Dr Mayo](Practitioner-ex-practitioner-helen.html) attends on regular basis."
 
 * identifier[hpio].value = "8003626566707032"
 

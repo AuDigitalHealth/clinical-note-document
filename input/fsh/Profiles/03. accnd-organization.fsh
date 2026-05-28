@@ -1,4 +1,4 @@
-Invariant: OrgIdentifierLength
+Invariant: inv-01-org-identifier-length
 Description: "Identifier must be between 1 and 20 characters, allowing the alphabetic and numeric character sets (including special characters), and may contain blank characters."
 Expression: "value.length() >= 1 and value.length() <= 20"
 Severity: #error
@@ -12,7 +12,7 @@ Description: "This profile constrains [AU Core Organization](https://build.fhir.
 * . ^short = "Australian Aged Care Clinical Note Document Organization"
 
 * identifier 1..*
-* identifier obeys OrgIdentifierLength
+* identifier obeys inv-01-org-identifier-length
 
 * address only AustralianAddress
 * address.city 1..1

@@ -2,7 +2,7 @@ Instance: ex-practitionerrole-helen-bobrester
 InstanceOf: ACCND_PractitionerRole
 Usage: #example
 Title: "Example PractitionerRole - Dr Mayo GP at Bobrester Medical Center"
-Description: "An example of a PractitionerRole that conforms to [AU Aged Care Clinical Note - PractitionerRole](StructureDefinition-ACCND_PractitionerRole.html). It represent [Dr Mayo](Practitioner-ex-practitioner-helen.html) practicing as a GP at the [Bobrester Medical Center](Organization-ex-organization-bobrester.html)."
+Description: "An example of a PractitionerRole that conforms to [AU Aged Care Clinical Note - PractitionerRole](StructureDefinition-accnd-practitionerrole.html). It represent [Dr Mayo](Practitioner-ex-practitioner-helen.html) practicing as a GP at the [Bobrester Medical Center](Organization-ex-organization-bobrester.html)."
 
 * identifier[medicareProvider].value = "1234561A"
 * active = true

@@ -1,5 +1,5 @@
 Instance: ex-bundle-anne
-InstanceOf: ACCND_Bundle
+InstanceOf: CND_Bundle
 Usage: #example
 Title: "Example Bundle - Aged Care Clinical Note Document"
 Description: "An example of a document Bundle that conforms to the requirements of an Aged Care Clinical Note. This example is a representation of [Use Case 2](use-cases.html#author-clinical-note-document-with-a-pdf-attachment-in-a-gp-clinic-system)."
@@ -50,7 +50,7 @@ Description: "An example of a document Bundle that conforms to the requirements 
 
 
 Instance: 3187f6f8-c8ba-484a-a6f8-7da91f78e727
-InstanceOf: ACCND_Composition
+InstanceOf: CND_Composition
 Usage: #inline
 
 * extension[information-recipient].extension[type].valueCodeableConcept = $v3-participation-type#PRCP "primary information recipient"
@@ -97,7 +97,7 @@ During the visit Dr Mayo ordered rosuvastatin during the visit.. this is not a p
 
 
 Instance: c88e115a-4efd-4de5-be70-cabc24d51ced
-InstanceOf: ACCND_Organization
+InstanceOf: CND_Organization
 Usage: #inline
 * identifier[hpio].value = "8003626566707032"
 
@@ -118,7 +118,7 @@ Usage: #inline
 * address.postalCode = "4000"
 
 Instance: c909bb7d-9040-4d14-9e43-5e16e0d00c14
-InstanceOf: ACCND_Patient
+InstanceOf: CND_Patient
 Usage: #inline
 * extension[indigenousStatus].valueCoding = $australian-indigenous-status-cs#1 "Aboriginal but not Torres Strait Islander origin"
 
@@ -172,7 +172,7 @@ Usage: #inline
 
 
 Instance: e88b38af-f884-45fa-a792-faff0e9af5d2
-InstanceOf: ACCND_PractitionerRole
+InstanceOf: CND_PractitionerRole
 Usage: #inline
 * identifier[medicareProvider].value = "1234561A"
 * active = true
@@ -184,7 +184,7 @@ Usage: #inline
 * code = $sct#62247001 "General practitioner"
 
 Instance: 204ae814-b412-4c04-925b-a82e2c3a7943
-InstanceOf: ACCND_Practitioner
+InstanceOf: CND_Practitioner
 Usage: #inline
 * identifier[hpii].value = "8003619900015717"
 
@@ -213,7 +213,7 @@ Usage: #inline
 * qualification.code = $v2-0360#MD "Doctor of Medicine"
 
 Instance: 466e0daa-8b1d-4834-bc38-4e1fff95e339
-InstanceOf: ACCND_Organization
+InstanceOf: CND_Organization
 Usage: #inline
 * identifier.type = $v2-0203#XX
 * identifier.type.text = "ABN"
@@ -238,7 +238,7 @@ Usage: #inline
 * address.country = "AU"
 
 Instance: 582d02c1-75e0-45b2-80bd-970bf95ea960
-InstanceOf: ACCND_DocumentReference
+InstanceOf: CND_DocumentReference
 Usage: #inline
 
 * status = #current
@@ -249,7 +249,7 @@ Usage: #inline
 
 
 Instance: a48ea4cb-30c9-4926-9231-8ef18965c659
-InstanceOf: ACCND_Medication
+InstanceOf: CND_Medication
 Usage: #inline
 
 * extension[genericName].valueString = "Rosuvastatin"
@@ -266,7 +266,7 @@ Usage: #inline
 
 
 Instance: 55e5dc61-c7b6-40a6-9c3b-030d2459e81e
-InstanceOf: ACCND_MedicationStatement
+InstanceOf: CND_MedicationStatement
 Usage: #inline
 
 * status = #active

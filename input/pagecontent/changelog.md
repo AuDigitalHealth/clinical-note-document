@@ -4,6 +4,6 @@
 - Based on FHIR version: 4.0.1
 
 #### Changes in this version
-- Aligned changes Agency FHIR framework
-- Removed all references of draft
+- Made adjustments to align with the Agency FHIR framework
+- Removed all references of draft from the FHIR IG
 

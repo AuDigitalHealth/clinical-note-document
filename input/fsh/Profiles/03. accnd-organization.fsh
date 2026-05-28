@@ -3,10 +3,10 @@ Description: "Identifier must be between 1 and 20 characters, allowing the alpha
 Expression: "value.length() >= 1 and value.length() <= 20"
 Severity: #error
 
-Profile: ACCND_Organization
+Profile: CND_Organization
 Parent: AUCoreOrganization
-Id: accnd-organization
-Title: "ACCND Organization"
+Id: cnd-organization
+Title: "CND Organization"
 Description: "This profile constrains [AU Core Organization](https://build.fhir.org/ig/hl7au/au-fhir-core/StructureDefinition-au-core-organization.html) to meet the requirements of this Implementation Guide for a healthcare organisation. Implementers are highly encouraged to review AU Core Organization profile before using this profile."
 
 * . ^short = "Australian Aged Care Clinical Note Document Organization"

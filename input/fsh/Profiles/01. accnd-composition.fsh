@@ -8,10 +8,10 @@ Description: "section[sectionNarrative] must have either text or at least one en
 * severity = #error
 * expression = "section.where(code.coding.code = '61149-1').all(text.exists() or entry.resolve().ofType(DocumentReference).exists())"
 
-Profile: ACCND_Composition
+Profile: CND_Composition
 Parent: ClinicalDocumentComposition
-Id: accnd-composition
-Title: "ACCND Composition"
+Id: cnd-composition
+Title: "CND Composition"
 Description: "This profile specialises the [FHIR Clinical Document Composition Profile](https://build.fhir.org/ig/HL7/fhir-clinical-document/StructureDefinition-clinical-document-composition.html) for the purposes of an Aged Care Clinical Note Document in Australia. All the guidelines and conformance requirements defined of the FHIR Clinical Document Composition apply."
 
 * . ^short = "Australian Aged Care Clinical Note Document Composition"
@@ -24,7 +24,7 @@ Description: "This profile specialises the [FHIR Clinical Document Composition P
 * extension[information-recipient].extension[type].valueCodeableConcept from InformationRecipientTypeVS (required)
 
 * extension[information-recipient].extension[party].valueReference ^short = "If Practitioner details are known, use PractitionerRole profile. Otherwise, use the Organisation profile."
-* extension[information-recipient].extension[party].valueReference only Reference(ACCND_Organization or ACCND_Department or ACCND_PractitionerRole)
+* extension[information-recipient].extension[party].valueReference only Reference(CND_Organization or CND_Department or CND_PractitionerRole)
 
 * type  = $nctis-data-components-1#100.32054
 
@@ -35,13 +35,13 @@ Description: "This profile specialises the [FHIR Clinical Document Composition P
 * category[clinicalnotecategory].text = "Clinical Note Document"
 
 
-* subject only Reference(ACCND_Patient)
+* subject only Reference(CND_Patient)
 
 * author ^short = "If Practitioner details are known, use PractitionerRole profile. Otherwise, use the Organisation profile."
 * author 1..1
-* author only Reference(ACCND_Organization or ACCND_PractitionerRole)
+* author only Reference(CND_Organization or CND_PractitionerRole)
 
-* custodian only Reference(ACCND_Organization)
+* custodian only Reference(CND_Organization)
 
 * section ^slicing.discriminator[0].type = #pattern
 * section ^slicing.discriminator[=].path = "code"
@@ -71,14 +71,14 @@ Description: "This profile specialises the [FHIR Clinical Document Composition P
 * section[sectionNarrative].entry ^short = "Attachments that are relevant to this section."
 * section[sectionNarrative].entry ^definition = "The narrative section may be supported by any number of attachments in any format"
 * section[sectionNarrative].entry contains attachment 0..* MS
-* section[sectionNarrative].entry[attachment] only Reference(ACCND_DocumentReference)
+* section[sectionNarrative].entry[attachment] only Reference(CND_DocumentReference)
 
 * section[sectionMedications].text 1..1
 * section[sectionMedications] ^short = "Medications Section"
 * section[sectionMedications] ^definition = "The medications section details current and/or past medications taken by the patient. This is not a prescription or a legally recognised medicine chart."
 
 * section[sectionMedications].code = $loinc#10160-0
-* section[sectionMedications].entry only Reference(ACCND_MedicationStatement)
+* section[sectionMedications].entry only Reference(CND_MedicationStatement)
 * section[sectionMedications].entry
 * section[sectionMedications].entry ^slicing.discriminator[0].type = #profile
 * section[sectionMedications].entry ^slicing.discriminator[=].path = "resolve()"
@@ -86,6 +86,6 @@ Description: "This profile specialises the [FHIR Clinical Document Composition P
 * section[sectionMedications].entry ^short = "Medication statements that are relevant to this section."
 * section[sectionMedications].entry ^definition = "The medications section may include any number of relevant medication statements"
 * section[sectionMedications].entry contains medicationStatement 0..* MS
-* section[sectionMedications].entry[medicationStatement] only Reference(ACCND_MedicationStatement)
+* section[sectionMedications].entry[medicationStatement] only Reference(CND_MedicationStatement)
 
 

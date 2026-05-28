@@ -184,7 +184,7 @@ Usage: #inline
 * code = $sct#62247001 "General practitioner"
 
 Instance: 204ae814-b412-4c04-925b-a82e2c3a7943
-InstanceOf: AUAgedCareClinNotePractitioner
+InstanceOf: AUClinicalNoteDocumentPractitioner
 Usage: #inline
 * identifier[hpii].value = "8003619900015717"
 
@@ -238,7 +238,7 @@ Usage: #inline
 * address.country = "AU"
 
 Instance: 582d02c1-75e0-45b2-80bd-970bf95ea960
-InstanceOf: AUClinicalNoteDocumentReference
+InstanceOf: AUClinicalNoteDocumentDocumentReference
 Usage: #inline
 
 * status = #current

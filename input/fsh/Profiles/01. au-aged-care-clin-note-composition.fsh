@@ -71,7 +71,7 @@ Description: "This profile specialises the [FHIR Clinical Document Composition P
 * section[sectionNarrative].entry ^short = "Attachments that are relevant to this section."
 * section[sectionNarrative].entry ^definition = "The narrative section may be supported by any number of attachments in any format"
 * section[sectionNarrative].entry contains attachment 0..* MS
-* section[sectionNarrative].entry[attachment] only Reference(AUClinicalNoteDocumentReference)
+* section[sectionNarrative].entry[attachment] only Reference(AUClinicalNoteDocumentDocumentReference)
 
 * section[sectionMedications].text 1..1
 * section[sectionMedications] ^short = "Medications Section"

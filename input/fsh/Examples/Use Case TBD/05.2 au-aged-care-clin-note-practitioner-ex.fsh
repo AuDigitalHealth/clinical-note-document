@@ -3,10 +3,10 @@
 // so commented for now
 
 /*Instance: ex-practitioner-megan
-InstanceOf: AUAgedCareClinNotePractitioner
+InstanceOf: AUClinicalNoteDocumentPractitioner
 Usage: #example
 Title: "Example Practitioner - Dr Megan Randal"
-Description: "An example of a practitioner, Dr Megan Randal, that conforms to [AU Aged Care Clinical Note - Practitioner](StructureDefinition-au-aged-care-clin-note-practitioner.html) profile."
+Description: "An example of a practitioner, Dr Megan Randal, that conforms to [AU Clinical Note Document - Practitioner](StructureDefinition-au-aged-care-clin-note-practitioner.html) profile."
 
 * identifier[hpii].value = "8003613233385129"
 * name.family = "Randal"

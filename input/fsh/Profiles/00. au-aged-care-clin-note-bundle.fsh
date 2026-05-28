@@ -1,17 +1,17 @@
-Profile: AUAgedCareClinNoteBundle
+Profile: AUClinicalNoteDocumentBundle
 Parent: ClinicalDocumentBundle
-Id: au-aged-care-clin-note-bundle
-Title: "AU Aged Care Clinical Note Document - Bundle"
-Description: "This profile specialises the [FHIR Clinical Document Bundle](https://build.fhir.org/ig/HL7/fhir-clinical-document/StructureDefinition-clinical-document-bundle.html) for the purposes of the Aged Care Clinical Note Document in Australia."
+Id: au-aclinical-note-document-bundle
+Title: "AU Clinical Note Document - Bundle"
+Description: "This profile specialises the [FHIR Clinical Document Bundle](https://build.fhir.org/ig/HL7/fhir-clinical-document/StructureDefinition-clinical-document-bundle.html) for the purposes of the Clinical Note Document in Australia."
 
 
-* . ^short = "Australian Aged Care Clinical Note Document Bundle"
+* . ^short = "Australian Clinical Note Document Bundle"
 
 * identifier MS
 
 * timestamp MS
 
-* entry[clinical-document-composition].resource only AUAgedCareClinNoteComposition
+* entry[clinical-document-composition].resource only AUClinicalNoteDocumentComposition
 * entry[clinical-document-composition].resource 1..1
 
 * entry contains
@@ -25,18 +25,18 @@ Description: "This profile specialises the [FHIR Clinical Document Bundle](https
     medicationRequest 0..* MS
     
 
-* entry[patient].resource only AUAgedCareClinNotePatient
+* entry[patient].resource only AUClinicalNoteDocumentPatient
 
-* entry[organization].resource only AUAgedCareClinNoteOrganization or AUAgedCareClinNoteDepartment
+* entry[organization].resource only AUClinicalNoteDocumentOrganization or AUClinicalNoteDocumentDepartment
 
-* entry[practitionerRole].resource only AUAgedCareClinNotePractitionerRole
+* entry[practitionerRole].resource only AUClinicalNoteDocumentPractitionerRole
 
-* entry[practitioner].resource only AUAgedCareClinNotePractitioner
+* entry[practitioner].resource only AUClinicalNoteDocumentPractitioner
 
-* entry[documentReference].resource only AUAgedCareClinNoteDocumentReference
+* entry[documentReference].resource only AUClinicalNoteDocumentDocumentReference
 
-* entry[medication].resource only AUAgedCareClinNoteMedication
+* entry[medication].resource only AUClinicalNoteDocumentMedication
 
-* entry[medicationStatement].resource only AUAgedCareClinNoteMedicationStatement
+* entry[medicationStatement].resource only AUClinicalNoteDocumentMedicationStatement
 
-* entry[medicationRequest].resource only AUCoreMedicationRequest
+* entry[medicationRequest].resource only AUClinicalNoteDocumentMedicationRequest

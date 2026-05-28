@@ -3,13 +3,13 @@ Description: "Identifier must be between 1 and 20 characters, allowing the alpha
 Expression: "value.length() >= 1 and value.length() <= 20"
 Severity: #error
 
-Profile: AUAgedCareClinNoteOrganization
+Profile: AUClinicalNoteDocumentOrganization
 Parent: AUCoreOrganization
-Id: au-aged-care-clin-note-organization
-Title: "AU Aged Care Clinical Note Document- Organization"
+Id: au-clinical-note-document-organization
+Title: "AU Clinical Note Document- Organization"
 Description: "This profile constrains [AU Core Organization](https://build.fhir.org/ig/hl7au/au-fhir-core/StructureDefinition-au-core-organization.html) to meet the requirements of this Implementation Guide for a healthcare organisation. Implementers are highly encouraged to review AU Core Organization profile before using this profile."
 
-* . ^short = "Australian Aged Care Clinical Note Document Organization"
+* . ^short = "Australian Clinical Note Document Organization"
 
 * identifier 1..*
 * identifier obeys OrgIdentifierLength

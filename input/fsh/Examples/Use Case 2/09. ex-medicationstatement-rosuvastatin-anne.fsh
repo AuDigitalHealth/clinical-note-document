@@ -1,8 +1,8 @@
 Instance: ex-medicationstatement-rosuvastatin-anne
-InstanceOf: AUAgedCareClinNoteMedicationStatement
+InstanceOf: AUClinicalNoteDocumentMedicationStatement
 Usage: #example
-Title: "Example MedicationStatement - Rosuvastatin by Dr Mayo for patient Anne"
-Description: "An example of medication statement that conforms to [AU Aged Care Clinical Note - MedicationStatement](StructureDefinition-au-aged-care-clin-note-medicationstatement.html). This statement was made by [Dr Mayo](Practitioner-ex-practitioner-helen.html) during a visit to [Sunshine Residential Aged Care Home](Organization-ex-organization-sunshine-acrh.html)."
+Title: "Rosuvastatin by Dr Mayo for patient Anne"
+Description: "An example of medication statement that conforms to [AU Clinical Note Document - MedicationStatement](StructureDefinition-au-aged-care-clin-note-medicationstatement.html). This statement was made by [Dr Mayo](Practitioner-ex-practitioner-helen.html) during a visit to [Sunshine Residential Care Home](Organization-ex-organization-sunshine-acrh.html)."
 
 * status = #active
 * medicationReference = Reference(Medication/ex-medication-crestor)

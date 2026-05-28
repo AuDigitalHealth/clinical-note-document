@@ -3,16 +3,16 @@
 // so commented for now
 
 /*Instance: ex-org-green
-InstanceOf: AUAgedCareClinNoteOrganization
+InstanceOf: AUClinicalNoteDocumentOrganization
 Usage: #example
-Title: "Example Organization - Green Aged Care Facility"
-Description: "An example of an aged care facility, Green Aged Care Facility, that conforms to [AU Aged Care Clinical Note - Organization](StructureDefinition-au-aged-care-clin-note-organization.html) profile."
+Title: "Example Organization - Green Care Facility"
+Description: "An example of a care facility, Green Care Facility, that conforms to [AU Clinical Note Document - Organization](StructureDefinition-au-aged-care-clin-note-organization.html) profile."
 
 * identifier[hpio].value = "8003626566707032"
 
-* type.coding[0] = $sct#257652008 "Aged care facility"
+* type.coding[0] = $sct#257652008 "Care facility"
 
-* name = "Green Aged Care Facility"
+* name = "Green Care Facility"
 
 * telecom[0].system = #phone
 * telecom[=].value = "(03) 1111 4444"

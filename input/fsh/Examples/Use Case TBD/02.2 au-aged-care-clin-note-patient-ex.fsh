@@ -3,10 +3,10 @@
 // so commented for now
 
 /*Instance: ex-patient-john
-InstanceOf: AUAgedCareClinNotePatient
+InstanceOf: AUClinicalNoteDocumentPatient
 Usage: #example
 Title: "Example Patient - John Peterson"
-Description: "An example of an aged care patient, John Peterson, that conforms to the [AU Aged Care Clinical Note - Patient](StructureDefinition-au-aged-care-clin-note-patient.html)."
+Description: "An example of a patient, John Peterson, that conforms to the [AU Clinical Note Document - Patient](StructureDefinition-au-aged-care-clin-note-patient.html)."
 
 * extension[indigenousStatus].valueCoding = $australian-indigenous-status-cs#9 "Not stated/inadequately described"
 * extension[informalCarer].extension[indicator].valueCodeableConcept = $au-informal-carer-existence-indicator-cs#2 "No"

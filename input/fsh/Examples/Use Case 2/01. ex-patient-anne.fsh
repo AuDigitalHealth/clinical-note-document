@@ -1,8 +1,8 @@
 Instance: ex-patient-anne
-InstanceOf: AUAgedCareClinNotePatient
+InstanceOf: AUClinicalNoteDocumentPatient
 Usage: #example
-Title: "Example Patient - Anne Thompson"
-Description: "An example of an aged care patient, Anne Thompson, that conforms to the [AU Aged Care Clinical Note - Patient](StructureDefinition-au-aged-care-clin-note-patient.html). Anne lives at [Sunshine Residential Aged Care Home](Organization-ex-organization-sunshine-acrh.html)."
+Title: "Anne Thompson"
+Description: "An example of a patient, Anne Thompson, that conforms to the [AU Clinical Note Document - Patient](StructureDefinition-au-aged-care-clin-note-patient.html). Anne lives at [Sunshine Residential Care Home](Organization-ex-organization-sunshine-acrh.html)."
 
 * extension[indigenousStatus].valueCoding = $australian-indigenous-status-cs#1 "Aboriginal but not Torres Strait Islander origin"
 

@@ -6,12 +6,12 @@
 /*Instance: example-aged-care-department
 InstanceOf: AUAgedCareClinNoteDepartment
 Usage: #example
-Title: "Example Aged Care Audiology Department"
-Description: "An example Audiology Department in an Aged Care Facility that conforms to [AU Clinical Note Document - Department](StructureDefinition-au-aged-care-clin-note-department.html) profile."
+Title: "Example Audiology Department"
+Description: "An example Audiology Department in a Care Facility that conforms to [AU Clinical Note Document - Department](StructureDefinition-au-aged-care-clin-note-department.html) profile."
 
 * type.coding[0] = $sct#309914005 "Audiology department"
 
-* name = "Example Aged Care Audiology Department"
+* name = "Example Audiology Department"
 
 * partOf = Reference(Organization/ex-org-green)
 

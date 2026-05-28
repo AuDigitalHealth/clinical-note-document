@@ -12,7 +12,7 @@ Profile: AUAgedCareClinNotePatient
 Parent: AUCorePatient
 Id: au-aged-care-clin-note-patient
 Title: "AU Clinical Note Document - Patient"
-Description: "This profile defines a patient who is a resident or a consumer of a Clinical Note Document."
+Description: "This profile defines a patient or consumer in the context of a Clinical Note Document."
 
 * . ^short = "Australian Clinical Note Document Patient"
 

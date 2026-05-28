@@ -101,9 +101,9 @@ InstanceOf: AUAgedCareClinNoteOrganization
 Usage: #inline
 * identifier[hpio].value = "8003626566707032"
 
-* type.coding[0] = $sct#257652008 "Aged care facility"
+* type.coding[0] = $sct#257652008 "Care facility"
 
-* name = "Sunshine Aged Care Home"
+* name = "Sunshine Care Home"
 
 * telecom[0].system = #phone
 * telecom[=].value = "(03) 5550 4075"

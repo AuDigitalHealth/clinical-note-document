@@ -31,7 +31,7 @@ Description: "This profile specialises the [FHIR Clinical Document Composition P
 * category contains agedCareClinicalNoteCategory 0..1 MS
 * category[agedCareClinicalNoteCategory] ^short = "Clinical Note Document"
 * category[agedCareClinicalNoteCategory].coding  = $nctis-data-components-1#100.32053
-* category[agedCareClinicalNoteCategory].text = "Aged and Residential Care Clinical Document"
+* category[agedCareClinicalNoteCategory].text = "Clinical Note Document"
 * category[clinicalnotecategory].text = "Clinical Note Document"
 
 

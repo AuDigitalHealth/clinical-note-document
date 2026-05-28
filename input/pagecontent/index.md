@@ -5,19 +5,19 @@
 
 This guide is a collection of HL7® FHIR® Release 4 (R4) artefacts authored and maintained by the Australian Digital Health Agency.
 
-The goal of the Clinical Note document is to provide a consistent method for passing clinical information relevant to an aged care setting from one healthcare organisation to another in a safe and secure manner using existing point-to-point transfer mechanisms. It aims at addressing an identified gap in how healthcare organisations transfer health information between aged care clinical information systems (CIS) where a standard format does not exist.
+The goal of the Clinical Note document is to provide a consistent method for passing clinical information relevant to a clinical care setting from one healthcare organisation to another in a safe and secure manner using existing point-to-point transfer mechanisms. It aims at addressing an identified gap in how healthcare organisations transfer health information between clinical information systems (CIS) where a standard format does not exist.
 
 This Implementation Guide outlines scenarios where the Clinical Note document is beneficial and recommends a structured format using FHIR artefacts. At this stage, it doesn't provide any guidance on how the Clinical Note document may be exchanged. It assumes that already established exchange mechanisms will continue to be used in the first instance.
 
 ### Overview
-The development of the clinical note document has emerged from the Aged Care Clinical Information Systems (ACCIS) Requirements, which responded to recommendations 68 and 109 of the [Royal Commission into Aged Care Quality and Safety](https://www.royalcommission.gov.au/aged-care). 
-The development of the ACCIS requirements identified a gap in how healthcare organisations transfer clinical information to and from an aged care clinical information system (CIS) to another clinical software system where a standard format does not already exist. 
+The development of the clinical note document has emerged from the clinical information systems requirements workstream (ACCIS), which responded to recommendations 68 and 109 of the [Royal Commission into Quality and Safety](https://www.royalcommission.gov.au/aged-care). 
+The development of the ACCIS requirements identified a gap in how healthcare organisations transfer clinical information to and from a clinical information system (CIS) to another clinical software system where a standard format does not already exist. 
 
 The development of the clinical note document supports and aligns with interoperability as a strategic priority in the [Australian National Digital Health Strategy](https://www.digitalhealth.gov.au/national-digital-health-strategy), as outlined in the National Healthcare Interoperability Plan 2023-2028, which states that interoperability of clinical information is essential to high-quality, sustainable health care in which clinical information is collected in a prescribed manner and can be shared in real time with patients and their providers. 
 
-Specifically, Action 3.5 in Priority Area 3 – Information Sharing is to assess the current interoperability between GP and residential aged care facility systems, identifying issues, requirements and potential solutions to resolve issues. 
+Specifically, Action 3.5 in Priority Area 3 – Information Sharing is to assess the current interoperability between GP and residential care and primary care systems, identifying issues, requirements and potential solutions to resolve issues. 
 
-The clinical note document also aligns with Outcome 3 of the [Aged Care Data and Digital Strategy 2024-2029](https://www.health.gov.au/resources/publications/aged-care-data-and-digital-strategy-2024-2029): Data is shared and reused securely to deliver a sustainable and continually improving aged care system. Best efforts were made to align the Clinical Note document to the National Minimum Data Set v1.
+The clinical note document also aligns with Outcome 3 of the [Aged Care Data and Digital Strategy 2024-2029](https://www.health.gov.au/resources/publications/aged-care-data-and-digital-strategy-2024-2029): Data is shared and reused securely to deliver a sustainable and continually improving care delivery system. Best efforts were made to align the Clinical Note document to the National Minimum Data Set v1.
 
 Standards create consistency and compatibility, support a single source of truth, and enable interoperability. This document describes the scenarios and business requirements for the clinical note document, leveraging existing standards and infrastructure. 
 

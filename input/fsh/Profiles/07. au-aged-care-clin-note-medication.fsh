@@ -1,6 +1,6 @@
-Profile: AUAgedCareClinNoteMedication
+Profile: AUClinicalNoteDocumentMedication
 Parent: AUCoreMedication
-Id: au-aged-care-clin-note-medication
+Id: au-clinical-note-document-medication
 Title: "AU Clinical Note Document - Medication"
 Description: "The purpose of this profile is to provide a representation of a medication for the electronic exchange of health information between individuals, healthcare providers, and the My Health Record system infrastructure in Australia."
 

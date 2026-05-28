@@ -8,9 +8,9 @@ Description: "Given name must be between 1 and 40 characters if data-absent-reas
 * severity = #warning
 * expression = "Patient.name.given.extension('http://hl7.org/fhir/StructureDefinition/data-absent-reason').exists().not() implies Patient.name.given.matches('^.{1,40}$')"
 
-Profile: AUAgedCareClinNotePatient
+Profile: AUClinicalNoteDocumentPatient
 Parent: AUCorePatient
-Id: au-aged-care-clin-note-patient
+Id: au-clinical-note-document-patient
 Title: "AU Clinical Note Document - Patient"
 Description: "This profile defines a patient or consumer in the context of a Clinical Note Document."
 

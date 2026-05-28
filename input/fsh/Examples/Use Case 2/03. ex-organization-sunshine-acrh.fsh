@@ -1,7 +1,7 @@
 Instance: ex-organization-sunshine-acrh
-InstanceOf: AUAgedCareClinNoteOrganization
+InstanceOf: AUClinicalNoteDocumentOrganization
 Usage: #example
-Title: "Example Organization - Sunshine Care Home"
+Title: "Sunshine Care Home"
 Description: "An example of a care facility, Sunshine Care Home, that conforms to [AU Clinical Note Document - Organization](StructureDefinition-au-aged-care-clin-note-organization.html) profile. Sunshine Care Home is where (Mrs. Anne Thompson)[Patient-ex-patient-anne.html] resides and where [Dr Mayo](Practitioner-ex-practitioner-helen.html) attends on regular basis."
 
 * identifier[hpio].value = "8003626566707032"

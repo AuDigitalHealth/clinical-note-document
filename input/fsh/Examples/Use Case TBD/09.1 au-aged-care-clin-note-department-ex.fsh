@@ -4,7 +4,7 @@
 
 
 /*Instance: example-aged-care-department
-InstanceOf: AUAgedCareClinNoteDepartment
+InstanceOf: AUClinicalNoteDocumentDepartment
 Usage: #example
 Title: "Example Audiology Department"
 Description: "An example Audiology Department in a Care Facility that conforms to [AU Clinical Note Document - Department](StructureDefinition-au-aged-care-clin-note-department.html) profile."

@@ -1,7 +1,7 @@
 Instance: ex-composition-anne
-InstanceOf: AUAgedCareClinNoteComposition
+InstanceOf: AUClinicalNoteDocumentComposition
 Usage: #example
-Title: "Example Composition - Clinical Note Document Composition for patient Anne"
+Title: "Clinical Note Document Composition for patient Anne"
 Description: "An example of a composition that conforms to [AU Clinical Note Document - Composition](StructureDefinition-au-aged-care-clin-note-composition.html)."
 
 

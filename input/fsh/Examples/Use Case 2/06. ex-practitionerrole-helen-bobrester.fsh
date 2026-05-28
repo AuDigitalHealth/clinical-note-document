@@ -1,7 +1,7 @@
 Instance: ex-practitionerrole-helen-bobrester
-InstanceOf: AUAgedCareClinNotePractitionerRole
+InstanceOf: AUClinicalNoteDocumentPractitionerRole
 Usage: #example
-Title: "Example PractitionerRole - Dr Mayo GP at Bobrester Medical Center"
+Title: "Dr Mayo GP at Bobrester Medical Center"
 Description: "An example of a PractitionerRole that conforms to [AU Clinical Note Document - PractitionerRole](StructureDefinition-au-aged-care-clin-note-practitionerrole.html). It represent [Dr Mayo](Practitioner-ex-practitioner-helen.html) practicing as a GP at the [Bobrester Medical Center](Organization-ex-organization-bobrester.html)."
 
 * identifier[medicareProvider].value = "1234561A"

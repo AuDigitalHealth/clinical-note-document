@@ -3,7 +3,7 @@
 // so commented for now
 
 /*Instance: ex-org-green
-InstanceOf: AUAgedCareClinNoteOrganization
+InstanceOf: AUClinicalNoteDocumentOrganization
 Usage: #example
 Title: "Example Organization - Green Care Facility"
 Description: "An example of a care facility, Green Care Facility, that conforms to [AU Clinical Note Document - Organization](StructureDefinition-au-aged-care-clin-note-organization.html) profile."

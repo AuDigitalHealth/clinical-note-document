@@ -1,7 +1,7 @@
 Instance: ex-organization-bobrester
-InstanceOf: AUAgedCareClinNoteOrganization
+InstanceOf: AUClinicalNoteDocumentOrganization
 Usage: #example
-Title: "Example Organization - Bobrester Medical Center"
+Title: "Bobrester Medical Center"
 Description: "An example of an organization, Bobrester Medical Center, that conforms to [AU Clinical Note Document - Organization](StructureDefinition-au-aged-care-clin-note-organization.html) profile. Bobrester Medical Center is where [Dr Mayo](Practitioner-ex-practitioner-helen.html) practices as a GP."
 
 * identifier.type = $v2-0203#XX

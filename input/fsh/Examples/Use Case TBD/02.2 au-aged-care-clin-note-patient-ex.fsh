@@ -3,7 +3,7 @@
 // so commented for now
 
 /*Instance: ex-patient-john
-InstanceOf: AUAgedCareClinNotePatient
+InstanceOf: AUClinicalNoteDocumentPatient
 Usage: #example
 Title: "Example Patient - John Peterson"
 Description: "An example of a patient, John Peterson, that conforms to the [AU Clinical Note Document - Patient](StructureDefinition-au-aged-care-clin-note-patient.html)."

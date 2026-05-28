@@ -1,7 +1,7 @@
 Instance: ex-documentreference-blood-pressure
-InstanceOf: AUAgedCareClinNoteDocumentReference
+InstanceOf: AUClinicalNoteDocumentDocumentReference
 Usage: #example
-Title: "Example DocumentReference - Blood Pressure Management"
+Title: "Blood Pressure Management"
 Description: "An example of a document reference that conforms to [AU Clinical Note Document Document - DocumentReference](StructureDefinition-au-aged-care-clin-note-documentreference.html) profile. This example represents managing blood pressure guide by the Heart Foundation."
 
 * status = #current

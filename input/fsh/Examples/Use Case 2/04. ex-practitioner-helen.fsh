@@ -2,7 +2,7 @@ Instance: ex-practitioner-helen
 InstanceOf: AUAgedCareClinNotePractitioner
 Usage: #example
 Title: "Example Practitioner - Dr Helen Mayo"
-Description: "An example of a practitioner, Dr Helen Mayo, that conforms to [AU Aged Care Clinical Note - Practitioner](StructureDefinition-au-aged-care-clin-note-practitioner.html) profile. Dr Mayo practices at the [Bobrester Medical Center](Organization-ex-organization-bobrester.html) as a GP and visit [Sunshine Residential Aged Care Home](Organization-ex-organization-sunshine-acrh.html) on regular basis."
+Description: "An example of a practitioner, Dr Helen Mayo, that conforms to [AU Aged Care Clinical Note Document - Practitioner](StructureDefinition-au-aged-care-clin-note-practitioner.html) profile. Dr Mayo practices at the [Bobrester Medical Center](Organization-ex-organization-bobrester.html) as a GP and visit [Sunshine Residential Aged Care Home](Organization-ex-organization-sunshine-acrh.html) on regular basis."
 
 * identifier[hpii].value = "8003619900015717"
 

@@ -2,7 +2,7 @@ Instance: ex-bundle-anne
 InstanceOf: AUAgedCareClinNoteBundle
 Usage: #example
 Title: "Example Bundle - Aged Care Clinical Note Document"
-Description: "An example of a document Bundle that conforms to the requirements of an Aged Care Clinical Note. This example is a representation of [Use Case 2](use-cases.html#author-clinical-note-document-with-a-pdf-attachment-in-a-gp-clinic-system)."
+Description: "An example of a document Bundle that conforms to the requirements of an Aged Care Clinical Note Document. This example is a representation of [Use Case 2](use-cases.html#author-clinical-note-document-with-a-pdf-attachment-in-a-gp-clinic-system)."
 
 * meta.lastUpdated =  "2025-03-17T08:39:24+10:00"
 * language = #en-AU

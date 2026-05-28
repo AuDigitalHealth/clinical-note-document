@@ -6,21 +6,21 @@
 id: au.digitalhealth.r4.agedcareclinicalnote
 packageId: au.digitalhealth.r4.agedcareclinicalnote
 canonical: http://ns.electronichealth.net.au/fhir/cn
-name: AgedCareClinicalNote
-title: Aged Care Clinical Note 
-description: This Implementation Guide defines an Aged Care Clinical Note document within Australian context.
+name: AgedCareClinicalNoteDocument
+title: Clinical Note Document 
+description: This guide explains a standard way to structure and share aged care clinical note documents in Australia.
 
-status: draft # draft | active | retired | unknown
+status: active # draft | active | retired | unknown
 extension:
   - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
-    valueCode: draft
+    valueCode: trial-use
   - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm  #<<<<< the default FMM level for the artifacts in this IG
     valueInteger: 0
 releaseLabel: Preview
 experimental: false
 
 
-version: 0.1.0-preview
+version: 26.1.0
 fhirVersion: 4.0.1 # https://www.hl7.org/fhir/valueset-FHIR-version.html
 language: en
 

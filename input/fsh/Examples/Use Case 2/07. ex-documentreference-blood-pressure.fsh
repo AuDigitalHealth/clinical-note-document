@@ -2,7 +2,7 @@ Instance: ex-documentreference-blood-pressure
 InstanceOf: AUAgedCareClinNoteDocumentReference
 Usage: #example
 Title: "Example DocumentReference - Blood Pressure Management"
-Description: "An example of a document reference that conforms to [AU Aged Care Clinical Note - DocumentReference](StructureDefinition-au-aged-care-clin-note-documentreference.html) profile. This example represents managing blood pressure guide by the Heart Foundation."
+Description: "An example of a document reference that conforms to [AU Aged Care Clinical Note Document Document - DocumentReference](StructureDefinition-au-aged-care-clin-note-documentreference.html) profile. This example represents managing blood pressure guide by the Heart Foundation."
 
 * status = #current
 * type = $loinc#77411-7 "Cardiology Education note"

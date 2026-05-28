@@ -1,8 +1,8 @@
 Instance: ex-composition-anne
 InstanceOf: AUAgedCareClinNoteComposition
 Usage: #example
-Title: "Example Composition - Aged Care Clinical Note Composition for patient Anne"
-Description: "An example of a composition that conforms to [AU Aged Care Clinical Note - Composition](StructureDefinition-au-aged-care-clin-note-composition.html)."
+Title: "Example Composition - Aged Care Clinical Note Document Composition for patient Anne"
+Description: "An example of a composition that conforms to [AU Aged Care Clinical Note Document - Composition](StructureDefinition-au-aged-care-clin-note-composition.html)."
 
 
 * extension[information-recipient].extension[type].valueCodeableConcept = $v3-participation-type#PRCP "primary information recipient"

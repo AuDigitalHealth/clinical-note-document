@@ -1,6 +1,5 @@
 # Aged Care Clinical Note Document FHIR Implementation Guide
 
-{% include draft-ig-boilerplate.md %}
 
 ### Introduction
 

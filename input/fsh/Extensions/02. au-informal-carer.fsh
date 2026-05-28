@@ -14,7 +14,7 @@ Title: "Informal Carer"
 Description: "This extension can be used to represent information about an informal carer of an Aged Care Patient. An informal carer includes any person, such as a family member, friend or neighbour, who is giving regular, ongoing assistance to another person. This may provide healthcare providers with additional information on the patients support system and identified contact person. The definition for the patient’s informal carer existence indicator is the same described in the [definition section](https://meteor.aihw.gov.au/content/787901) of the NMDS. Additionally, this extension allows for the representation of the carer information."
 Context: Patient
 
-* ^status = #draft
+* ^status = #active
 * ^experimental = false
 
 * obeys inv-01-carer-indicator-error

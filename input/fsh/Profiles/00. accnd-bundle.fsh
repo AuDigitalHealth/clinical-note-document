@@ -1,7 +1,7 @@
-Profile: AUAgedCareClinNoteBundle
+Profile: ACCND_Bundle
 Parent: ClinicalDocumentBundle
-Id: au-aged-care-clin-note-bundle
-Title: "AU Aged Care Clinical Note Document - Bundle"
+Id: accnd-bundle
+Title: "ACCND Bundle"
 Description: "This profile specialises the [FHIR Clinical Document Bundle](https://build.fhir.org/ig/HL7/fhir-clinical-document/StructureDefinition-clinical-document-bundle.html) for the purposes of the Aged Care Clinical Note Document in Australia."
 
 
@@ -11,7 +11,7 @@ Description: "This profile specialises the [FHIR Clinical Document Bundle](https
 
 * timestamp MS
 
-* entry[clinical-document-composition].resource only AUAgedCareClinNoteComposition
+* entry[clinical-document-composition].resource only ACCND_Composition
 * entry[clinical-document-composition].resource 1..1
 
 * entry contains
@@ -25,18 +25,18 @@ Description: "This profile specialises the [FHIR Clinical Document Bundle](https
     medicationRequest 0..* MS
     
 
-* entry[patient].resource only AUAgedCareClinNotePatient
+* entry[patient].resource only ACCND_Patient
 
-* entry[organization].resource only AUAgedCareClinNoteOrganization or AUAgedCareClinNoteDepartment
+* entry[organization].resource only ACCND_Organization or ACCND_Department
 
-* entry[practitionerRole].resource only AUAgedCareClinNotePractitionerRole
+* entry[practitionerRole].resource only ACCND_PractitionerRole
 
-* entry[practitioner].resource only AUAgedCareClinNotePractitioner
+* entry[practitioner].resource only ACCND_Practitioner
 
-* entry[documentReference].resource only AUAgedCareClinNoteDocumentReference
+* entry[documentReference].resource only ACCND_DocumentReference
 
-* entry[medication].resource only AUAgedCareClinNoteMedication
+* entry[medication].resource only ACCND_Medication
 
-* entry[medicationStatement].resource only AUAgedCareClinNoteMedicationStatement
+* entry[medicationStatement].resource only ACCND_MedicationStatement
 
 * entry[medicationRequest].resource only AUCoreMedicationRequest

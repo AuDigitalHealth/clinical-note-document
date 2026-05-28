@@ -1,8 +1,8 @@
 Instance: ex-patient-smith
-InstanceOf: AUAgedCareClinNotePatient
+InstanceOf: ACCND_Patient
 Usage: #example
 Title: "Example Patient - Smith"
-Description: "An example of an aged care patient, Smith, that conforms to the [AU Aged Care Clinical Note - Patient](StructureDefinition-au-aged-care-clin-note-patient.html). Smith lives at [Sunshine Residential Aged Care Home](Organization-ex-organization-sunshine-acrh.html)."
+Description: "An example of an aged care patient, Smith, that conforms to the [AU Aged Care Clinical Note - Patient](StructureDefinition-ACCND_Patient.html). Smith lives at [Sunshine Residential Aged Care Home](Organization-ex-organization-sunshine-acrh.html)."
 
 * extension[indigenousStatus].valueCoding = $australian-indigenous-status-cs#3 "Both Aboriginal and Torres Strait Islander origin"
 
@@ -10,11 +10,11 @@ Description: "An example of an aged care patient, Smith, that conforms to the [A
 
 * extension[genderIdentity].extension[value].valueCodeableConcept = $sct#446151000124109 "Male gender identity"
 
-* extension[sexForClinicalUse].extension[value].valueCodeableConcept = $sex-parameter-for-clinical-use#male-typical "Apply male-typical setting or reference range"
-* extension[sexForClinicalUse].extension[period].valuePeriod.start = "2000-01-01"
-* extension[sexForClinicalUse].extension[period].valuePeriod.end = "2025-06-05"
-* extension[sexForClinicalUse].extension[comment].valueString = "Based on recent clinical assessment"
-* extension[sexForClinicalUse].extension[supportingInfo].valueCodeableConcept = $loinc#LA33-6 "Yes"
+* extension[sexParameterForClinicalUse].extension[value].valueCodeableConcept = $sex-parameter-for-clinical-use#male-typical "Apply male-typical setting or reference range"
+* extension[sexParameterForClinicalUse].extension[period].valuePeriod.start = "2000-01-01"
+* extension[sexParameterForClinicalUse].extension[period].valuePeriod.end = "2025-06-05"
+* extension[sexParameterForClinicalUse].extension[comment].valueString = "Based on recent clinical assessment"
+* extension[sexParameterForClinicalUse].extension[supportingInfo].valueCodeableConcept = $loinc#LA33-6 "Yes"
 
 * identifier[0].extension[0].url = "http://hl7.org.au/fhir/StructureDefinition/ihi-status"
 * identifier[=].extension[=].valueCoding = $ihi-status-1#active "active"

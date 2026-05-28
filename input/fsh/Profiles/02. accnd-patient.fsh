@@ -8,10 +8,10 @@ Description: "Given name must be between 1 and 40 characters if data-absent-reas
 * severity = #warning
 * expression = "Patient.name.given.extension('http://hl7.org/fhir/StructureDefinition/data-absent-reason').exists().not() implies Patient.name.given.matches('^.{1,40}$')"
 
-Profile: AUAgedCareClinNotePatient
+Profile: ACCND_Patient
 Parent: AUCorePatient
-Id: au-aged-care-clin-note-patient
-Title: "AU Aged Care Clinical Note Document - Patient"
+Id: accnd-patient
+Title: "ACCND Patient"
 Description: "This profile defines a patient who is a resident or a consumer of Aged Care Clinical Note Document."
 
 * . ^short = "Australian Aged Care Clinical Note Document Patient"
@@ -20,8 +20,9 @@ Description: "This profile defines a patient who is a resident or a consumer of 
 * obeys GivenNameLengthIfNotAbsent
 
 * extension contains
-    AUInformalCarer named informalCarer 0..1 and
-    PatSexParameterForClinicalUse named sexForClinicalUse 0..1 MS   
+    AUInformalCarer named informalCarer 0..1
+
+* extension[sexParameterForClinicalUse] MS
 
 * extension[informalCarer] ^short = "Patient's informal carer information"
 * extension[genderIdentity] 1..*

@@ -1,7 +1,7 @@
-Profile: AUAgedCareClinNoteMedication
+Profile: ACCND_Medication
 Parent: AUCoreMedication
-Id: au-aged-care-clin-note-medication
-Title: "AU Aged Care Clinical Note Document - Medication"
+Id: accnd-medication
+Title: "ACCND Medication"
 Description: "The purpose of this profile is to provide a representation of a medication for the electronic exchange of health information between individuals, healthcare providers, and the My Health Record system infrastructure in Australia."
 
 * . ^short = "Australian Aged Care Clinical Note Document Medication"

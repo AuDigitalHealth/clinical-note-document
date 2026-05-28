@@ -20,6 +20,39 @@
         "kind": "build"
       }
     },
+        {
+            "label": "Run SUSHI only",
+            "type": "shell",
+            "command": "npx",
+            "args": ["fsh-sushi", "."],
+            "group": "build",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared",
+                "showReuseMessage": true,
+                "clear": false
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Run auto-pub tool",
+            "type": "shell",
+            "command": "bash",
+            "args": [
+                "-c",
+                "npx publish"
+            ],
+            "group": "build",
+            "problemMatcher": [],
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": true,
+                "panel": "new"
+            }
+        },
     {
       "label": "Sushi validate",
       "type": "shell",

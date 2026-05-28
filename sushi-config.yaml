@@ -3,40 +3,28 @@
 # │  used properties are included. For a list of all supported properties and their functions,     │
 # │  see: https://fshschool.org/docs/sushi/configuration/.                                         │
 # ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
-id: au.digitalhealth.r4.agedcareclinicalnote
-packageId: au.digitalhealth.r4.agedcareclinicalnote
-canonical: http://ns.electronichealth.net.au/fhir/cn
-name: AgedCareClinicalNote
-title: Aged Care Clinical Note 
+id: au.gov.digitalhealth.accnd
+packageId: au.gov.digitalhealth.accnd
+canonical: http://digitalhealth.gov.au/fhir/accnd
+name: AgedCareClinicalNoteDocument
+title: Aged Care Clinical Note Document
 description: This Implementation Guide defines an Aged Care Clinical Note document within Australian context.
+jurisdiction: urn:iso:std:iso:3166#AU "Australia"
 
-status: draft # draft | active | retired | unknown
-extension:
-  - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
-    valueCode: draft
-  - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm  #<<<<< the default FMM level for the artifacts in this IG
-    valueInteger: 0
-releaseLabel: Preview
+status: active # draft | active | retired | unknown
+
+releaseLabel: active
 experimental: false
 
 
-version: 0.1.0-preview
+version: 26.0.0
 fhirVersion: 4.0.1 # https://www.hl7.org/fhir/valueset-FHIR-version.html
 language: en
 
-copyrightYear: 2025+
+copyrightYear: 2026+
 copyright: >-
-  Copyright © 2025 Australian Digital Health Agency - All rights reserved. This content is licensed under a Creative Commons Attribution 4.0 International License. See https://creativecommons.org/licenses/by/4.0/.
-license: Apache-2.0 # https://www.hl7.org/fhir/valueset-spdx-license.html
-useContext:
-  - code:
-      system: "http://terminology.hl7.org/CodeSystem/usage-context-type"
-      code: "jurisdiction"
-    valueCodeableConcept:
-      coding:
-        - system: "urn:iso:std:iso:3166"
-          code: "AU"
-          display: "Australia"  
+  Copyright © 2026 Australian Digital Health Agency - All rights reserved. This content is licensed under a Creative Commons Attribution 4.0 International License. See https://creativecommons.org/licenses/by/4.0/.
+license: CC-BY-4.0 # https://www.hl7.org/fhir/valueset-spdx-license.html
 
 publisher:
   name: Australian Digital Health Agency
@@ -56,13 +44,13 @@ contact:
 #
 dependencies:
   hl7.fhir.uv.fhir-clinical-document: 
-    version: 1.0.0
+    version: 1.0.1
     uri: http://hl7.org/fhir/uv/fhir-clinical-document/ImplementationGuide/hl7.fhir.uv.fhir-clinical-document
-  hl7.fhir.au.base: 
-    version: 5.0.0
+  hl7.fhir.au.base:
+    version: 6.0.0
     uri: http://hl7.org.au/fhir/ImplementationGuide/hl7.fhir.au.base
-  hl7.fhir.au.core: 
-    version: 1.0.0
+  hl7.fhir.au.core:
+    version: 2.0.0
     uri: http://hl7.org.au/fhir/core/ImplementationGuide/hl7.fhir.au.core
 
 #
@@ -91,7 +79,9 @@ pages:
     author-and-recipient.md:
       title: Author and Recipient
     address-mapping.md:
-      title: Address Mapping      
+      title: Address Mapping    
+  security-and-privacy.md:
+    title: Security and Privacy
   fhir-artefacts.md:
     title: FHIR Artefacts
     artifacts.html:
@@ -103,9 +93,11 @@ pages:
   examples.md:
     title: Examples
   downloads.md:
-    title: Downloads
-  disclaimers.md:
-    title: Disclaimers
+    title: Downloads  
+  changelog.md:
+    title: Change Log
+  legal.md:
+    title: Licence and Legal
 #
 #
 # The parameters property represents IG.definition.parameter. Rather
@@ -167,14 +159,16 @@ menu:
   Guidance:
     Terminology: terminology-guidance.html
     Author and Recipient: author-and-recipient.html
-    Address Mapping: address-mapping.html
+    Address Mapping: address-mapping.html  
+  Security and Privacy: security-and-privacy.html
   FHIR Artefacts:
     Artefacts Summary: artifacts.html
     Profiles and Extensions: profiles-and-extensions.html
     Terminology: terminology-artefacts.html
   Examples: examples.html
   Downloads: downloads.html
-  Disclaimers: disclaimers.html
+  Change Log: changelog.html
+  Licence and Legal: legal.html
 
 # ╭───────────────────────────Less Common Implementation Guide Properties──────────────────────────╮
 # │  Uncomment the properties below to configure additional properties on the ImplementationGuide  │

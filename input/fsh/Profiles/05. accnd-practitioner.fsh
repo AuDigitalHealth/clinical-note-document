@@ -3,10 +3,10 @@ Description: "Identifier must be between 1 and 20 characters, allowing the alpha
 Expression: "value.length() >= 1 and value.length() <= 20"
 Severity: #error
 
-Profile: AUAgedCareClinNotePractitioner
+Profile: ACCND_Practitioner
 Parent: AUCorePractitioner
-Id: au-aged-care-clin-note-practitioner
-Title: "AU Aged Care Clinical Note Document - Practitioner"
+Id: accnd-practitioner
+Title: "ACCND Practitioner"
 Description: "This profile defines a practitioner, in an Australian Aged Care Clinical Note Document context."
 
 * . ^short = "Australian Aged Care Clinical Note Document Practitioner"

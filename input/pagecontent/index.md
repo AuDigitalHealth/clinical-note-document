@@ -47,7 +47,6 @@ This guide is divided into several pages which are listed at the top of each pag
   - [Terminology Artefacts](terminology-artefacts.html): This page lists the FHIR terminology that are defined in this guide.
 - [Examples](examples.html): This page lists all the examples used in this Implementation Guide.
 - [Downloads](downloads.html): This page provides links to downloadable artefacts including the Agency FHIR NPM package.
-- [Disclaimers](disclaimers.html): This page lists the licensing, copyright, and disclaimers under which this guide is issued.
 
 ### Relationships with other work
 
@@ -55,8 +54,10 @@ This implementation guide builds on other specifications, helping ensure a consi
 
 {% include dependency-table-short.xhtml %}
 
-### Intellectual property considerations
+### Cross version analysis
 
-This implementation guide and the underlying FHIR specification are licensed as public domain under the [FHIR license](http://hl7.org/fhir/R4/license.html). The license page also describes rules for the use of the FHIR name and logo.
+{% include cross-version-analysis.xhtml %}
 
-{% include ip-statements.xhtml %}
+### Global profiles
+
+{% include globals-table.xhtml %}

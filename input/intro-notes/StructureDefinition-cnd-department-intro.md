@@ -9,5 +9,5 @@ The following are the key changes made to the parent [AU Core Organization](http
 
 - `Organization.identifier` is still optional and can only be of type [Identifier](https://hl7.org/fhir/R4/datatypes.html#Identifier). Slices for HPIO, ABN, and other identifier types not applicable to departments or units are not allowed.
 
-- `Organization.partOf` was made mandatory and *SHALL* reference an [ACCND Organization](StructureDefinition-accnd-organization.html)
+- `Organization.partOf` was made mandatory and *SHALL* reference an [CND Organization](StructureDefinition-cnd-organization.html)
 

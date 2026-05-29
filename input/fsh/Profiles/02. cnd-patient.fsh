@@ -12,7 +12,7 @@ Profile: CND_Patient
 Parent: AUCorePatient
 Id: cnd-patient
 Title: "CND Patient"
-Description: "This profile defines a patient who is a resident or a consumer of Aged Care Clinical Note Document."
+Description: "This profile defines a patient who is a resident or a consumer of Clinical Note Document."
 * . ^short = "Australian Clinical Note Document Patient"
 
 * obeys inv-01-family-name-length-not-absent

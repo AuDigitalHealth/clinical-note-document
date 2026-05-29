@@ -3,7 +3,7 @@ Profile: CND_PractitionerRole
 Parent: AUCorePractitionerRole
 Id: cnd-practitionerrole
 Title: "CND PractitionerRole"
-Description: "This profile of PractitionerRole defines a Aged Care Clinical Note Document Practitioner Role."
+Description: "This profile of PractitionerRole defines a Clinical Note Document Practitioner Role."
 
 * . ^short = "Australian Clinical Note Document PractitionerRole"
 

@@ -6,7 +6,7 @@ When implementing Clinical Note Document (), implementers need to be aware of FH
 - [FHIR Implementer Safety Checklist](https://hl7.org/fhir/R4/safety.html)
 - [AU Core Security and Privacy](https://build.fhir.org/ig/hl7au/au-fhir-core/security.html)
 
-Implementers of Aged Care Clinical Note Document need to be aware of their obligations regarding security, privacy, and consent in Australia.
+Implementers of Clinical Note Document need to be aware of their obligations regarding security, privacy, and consent in Australia.
 
 For HCPD, specific security requirements include:
 - Systems **SHOULD** conform to [FHIR Communications Security](https://hl7.org/fhir/R4/security.html#http) requirements.

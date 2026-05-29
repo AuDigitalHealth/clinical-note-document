@@ -7,6 +7,12 @@
 # Awaiting updated version of NCTS
 #Unknown code '100.32053' in the CodeSystem 'https://healthterminologies.gov.au/fhir/CodeSystem/nctis-data-components-1' version '1.17.0'
 #Unknown code '100.32054' in the CodeSystem 'https://healthterminologies.gov.au/fhir/CodeSystem/nctis-data-components-1' version '1.17.0'
+No definition could be found for URL value 'http://ns.electronichealth.net.au/id/hi/hpio/1.0'
+No definition could be found for URL value 'http://ns.electronichealth.net.au/id/hi/hpii/1.0'
+No definition could be found for URL value 'http://ns.electronichealth.net.au/id/medicare-number'
+No definition could be found for URL value 'http://ns.electronichealth.net.au/id/medicare-provider-number'
+No definition could be found for URL value 'http://hl7.org.au/id/ahpra-registration-number'
+No definition could be found for URL value 'http://hl7.org.au/id/abn'
 
 # There is a known issue with the FHIR Clinical Document Composition Profile - FHIR Clinical Documents v1.0.0-ballot version, however, this issue has been resolved in the current version.
 #The element Composition.relatesTo:replaced_document.target[x]:targetIdentifier launches straight into slicing without the slicing being set up properly first

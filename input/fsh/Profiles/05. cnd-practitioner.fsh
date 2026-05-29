@@ -9,7 +9,7 @@ Id: cnd-practitioner
 Title: "CND Practitioner"
 Description: "This profile defines a practitioner, in an Australian Aged Care Clinical Note Document context."
 
-* . ^short = "Australian Aged Care Clinical Note Document Practitioner"
+* . ^short = "Australian Clinical Note Document Practitioner"
 
 * identifier 1..*
 * identifier obeys inv-01-practitioner-identifier-length

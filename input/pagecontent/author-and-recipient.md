@@ -1,7 +1,7 @@
-Accurate and complete information about the author and recipient of an Aged Care Clinical Note Document is essential for creating a conformant document. This page provides specific guidance on how to populate author and recipient details within the context of this Implementation Guide, setting clear expectations for both sending and receiving systems. The aim is to eliminate any ambiguity, thereby enhancing consistency and interoperability.
+Accurate and complete information about the author and recipient of a Clinical Note Document is essential for creating a conformant document. This page provides specific guidance on how to populate author and recipient details within the context of this Implementation Guide, setting clear expectations for both sending and receiving systems. The aim is to eliminate any ambiguity, thereby enhancing consistency and interoperability.
 
 ### Author Information
-The author of the Aged Care Clinical Note Document is the responsible provider or organisation for the whole document. Keeping in mind that this is not necessarily who typed it in. Below are key notes that implementers need to keep in mind regarding the author of the Aged Care Clinical Note Document:
+The author of the Clinical Note Document is the responsible provider or organisation for the whole document. Keeping in mind that this is not necessarily who typed it in. Below are key notes that implementers need to keep in mind regarding the author of the Clinical Note Document:
 
 - Document author information is captured in the `Composition.author` element within the [CND- Composition Profile](StructureDefinition-cnd-composition.html). This is a mandatory element that SHALL be populated. Each document SHALL have only one author.
 - [FHIR Composition](https://hl7.org/fhir/R4/composition-definitions.html) allows for a section level author to be captures in [Composition.section.author](https://hl7.org/fhir/R4/composition-definitions.html#Composition.section.author). However, this Implementation Guide doesn't provide additional guidance or set any expectations on sending and receiving systems regarding this element. This MAY change in future releases based on feedback from the community.
@@ -9,11 +9,12 @@ The author of the Aged Care Clinical Note Document is the responsible provider o
 - There are two options to populate the author information of an Aged Care Clinical Note Document:
   - If the provider details are known, `Composition.author` SHALL reference an instance of [CND PractitionerRole Profile](StructureDefinition-cnd-practitionerrole.html) where both practitioner and organisation details are made mandatory.
   - If the provider details are **not** known, `Composition.author` SHALL reference an instance of [CND Organization Profile](StructureDefinition-cnd-organization.html).
+
   - This means that at a minimum the authoring organisation details SHALL be provided.
 - *Note*: `Composition.custodian` is a mandatory element. In some cases, it will be the same as the authoring organisation but it can be different in other scenarios, for example a parent organisation being the custodian while one of its members within a hierarchy is the authoring organisation.
 
 ### Recipient Information
-Below are key notes that implementers need to keep in mind regarding the recipient of the Aged Care Clinical Note Document:
+Below are key notes that implementers need to keep in mind regarding the recipient of the Clinical Note Document:
 
 - Document recipient information is captured in `Composition.extension[information-recipient]` element within the [CND Composition Profile](StructureDefinition-cnd-composition.html). This is a mandatory element that SHALL be populated. Each document SHALL have one or more recipient.
 - [Information Recipient](https://hl7.org/fhir/uv/fhir-clinical-document/2024Sep/StructureDefinition-information-recipient-extension.html) is a complex extension from the [FHIR Clinical Documents Implementation Guide](https://hl7.org/fhir/uv/fhir-clinical-document/2024Sep/StructureDefinition-information-recipient-extension.html).

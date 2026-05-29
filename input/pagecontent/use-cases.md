@@ -1,14 +1,14 @@
-This section outlines typical scenarios that lead to the creation of aged care clinical note documents. It aims to provide readers with context and background to help them understand the purpose, usage, and potential future applications of aged care clinical note documents.
+This section outlines typical scenarios that lead to the creation of clinical note documents. It aims to provide readers with context and background to help them understand the purpose, usage, and potential future applications of clinical note documents.
 
-This section is not exhaustive and does not include deviations or fringe examples but is provided to better position the reader on the potential application of aged care clinical note documents.
+This section is not exhaustive and does not include deviations or fringe examples but is provided to better position the reader on the potential application of clinical note documents.
 
-### Aged Care Clinical note document created in the residential aged care home (RACH)
+### Clinical note document created in the residential care home (RCH)
 
-Dr Randal has an agreement to attend a RACH on a regular basis and consults with multiple residents there. On this occasion Dr Randal visits Mr Peterson for a routine consult. During the consultation, Dr Randal takes notes regarding Mr Peterson’s weight and blood pressure. 
+Dr Randal has an agreement to attend a RCH on a regular basis and consults with multiple residents there. On this occasion Dr Randal visits Mr Peterson for a routine consult. During the consultation, Dr Randal takes notes regarding Mr Peterson’s weight and blood pressure. 
 
-After finishing her rounds, Dr Randal enters the notes from the consultation into Mr Peterson’s electronic record in the aged care CIS.
+After finishing her rounds, Dr Randal enters the notes from the consultation into Mr Peterson’s electronic record in the clinical CIS.
 
-Dr Randal needs to send the notes to her GP clinical software. Dr Randal includes a narrative (the human-readable, textual content within a clinical document, often rendered for viewing and understanding by healthcare professionals) and selects an optional sub-type (e.g. summary note - sub-type selection allows for further classification of type of information). Dr Randal then authors the clinical note document on the aged care CIS and sends the authored clinical note document to her GP clinical software using existing point-to-point transfer mechanisms.
+Dr Randal needs to send the notes to her GP clinical software. Dr Randal includes a narrative (the human-readable, textual content within a clinical document, often rendered for viewing and understanding by healthcare professionals) and selects an optional sub-type (e.g. summary note - sub-type selection allows for further classification of type of information). Dr Randal then authors the clinical note document on the clinical CIS and sends the authored clinical note document to her GP clinical software using existing point-to-point transfer mechanisms.
 
 #### Structured Scenario
 
@@ -19,7 +19,7 @@ Dr Randal needs to send the notes to her GP clinical software. Dr Randal include
   </tr>  
   <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 2</td>
-    <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal enters the notes into the aged care CIS.</td>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal enters the notes into the clinical CIS.</td>
   </tr>
   <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 3</td>
@@ -27,7 +27,7 @@ Dr Randal needs to send the notes to her GP clinical software. Dr Randal include
   </tr>
   <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 4</td>
-    <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal authors the clinical note document in the aged care CIS.</td>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal authors the clinical note document in the clinical CIS.</td>
   </tr>
   <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 5</td>
@@ -36,19 +36,19 @@ Dr Randal needs to send the notes to her GP clinical software. Dr Randal include
 </table>
 
 <figure style="text-align: center;">
-  <img style="padding-top:0;padding-bottom:10px;display: block; margin: 0 auto;width: 65%;height: auto;" src="scenario1.png" alt="Clinical note document created in the residential aged care home"/>
-  <figcaption style="text-align: center;">Figure 1: Clinical note document created in the residential aged care home</figcaption>
+  <img style="padding-top:0;padding-bottom:10px;display: block; margin: 0 auto;width: 65%;height: auto;" src="scenario1.png" alt="Clinical note document created in the residential care home"/>
+  <figcaption style="text-align: center;">Figure 1: Clinical note document created in the residential care home</figcaption>
 </figure>
 
 ### Author clinical note document with a PDF attachment in a GP clinic system
 
 (PDF files are commonly used as attachments to provide a human-readable version of the content, alongside the structured XML data. These PDF attachments are often used for diagnostic reports or other clinical documents where the original format is crucial for interpretation.)
 
-Dr Randal has an agreement to attend a RACH on a regular basis. Dr Randal consults with multiple residents and has a routine consultation with Mr Peterson. During the consultation, Dr Randal takes notes regarding Mr Peterson’s weight and blood pressure. 
+Dr Randal has an agreement to attend a RCH on a regular basis. Dr Randal consults with multiple residents and has a routine consultation with Mr Peterson. During the consultation, Dr Randal takes notes regarding Mr Peterson’s weight and blood pressure. 
 
 After finishing her rounds, Dr Randal returns to her GP clinic and enters the notes from Mr Peterson’s consultation into her GP clinical software. 
 
-Dr Randal needs to send the notes to the aged care CIS at Mr Peterson’s RACH. Dr Randal authors the clinical note document on the GP clinical software and attaches a PDF. Then, using existing point-to-point transfer mechanisms, sends the authored clinical note document to the aged care CIS. 
+Dr Randal needs to send the notes to the clinical CIS at Mr Peterson's RCH. Dr Randal authors the clinical note document on the GP clinical software and attaches a PDF. Then, using existing point-to-point transfer mechanisms, sends the authored clinical note document to the clinical CIS. 
  
 
 #### Structured Scenario
@@ -72,7 +72,7 @@ Dr Randal needs to send the notes to the aged care CIS at Mr Peterson’s RACH. 
   </tr>
   <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 5</td>
-    <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal sends the authored clinical note document (with PDF attachment) to the aged care CIS using existing point-to-point transfer mechanisms.</td>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal sends the authored clinical note document (with PDF attachment) to the clinical CIS using existing point-to-point transfer mechanisms.</td>
   </tr>
 </table>
 
@@ -83,11 +83,11 @@ Dr Randal needs to send the notes to the aged care CIS at Mr Peterson’s RACH. 
 
 ### Clinical note document created and sent to multiple providers
 
-Dr Randal visits the RACH and attends to Mr Peterson as part of a multidisciplinary care plan review. During the consultation, Dr Randal takes notes regarding Mr Peterson’s weight and blood pressure. 
+Dr Randal visits the RCH and attends to Mr Peterson as part of a multidisciplinary care plan review. During the consultation, Dr Randal takes notes regarding Mr Peterson’s weight and blood pressure. 
 
-Dr Randal then enters the notes from Mr Peterson’s consultation into the aged care CIS. 
+Dr Randal then enters the notes from Mr Peterson’s consultation into the clinical CIS. 
 
-Dr Randal needs to send the notes to her GP clinical software and to Dr Smith as part of a multidisciplinary care plan. Dr Randal authors the clinical note document on the aged care CIS. Then using existing point-to-point transfer mechanisms sends the authored clinical note document to Dr Smith and her own GP clinical software.
+Dr Randal needs to send the notes to her GP clinical software and to Dr Smith as part of a multidisciplinary care plan. Dr Randal authors the clinical note document on the clinical CIS. Then using existing point-to-point transfer mechanisms sends the authored clinical note document to Dr Smith and her own GP clinical software.
  
 
 
@@ -100,11 +100,11 @@ Dr Randal needs to send the notes to her GP clinical software and to Dr Smith as
   </tr>  
   <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 2</td>
-    <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal enters the notes into the aged care CIS.</td>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal enters the notes into the clinical CIS.</td>
   </tr>
   <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 3</td>
-    <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal authors the clinical note document in the aged care CIS.</td>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Dr Randal authors the clinical note document in the clinical CIS.</td>
   </tr>
   <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 4</td>
@@ -123,20 +123,20 @@ Dr Randal needs to send the notes to her GP clinical software and to Dr Smith as
 
 ### Clinical note document created for a patient transfer
 
-Mr Peterson has a planned transfer from his current RACH to another RACH closer to where his daughter lives. Bill is a nurse at the RACH and is the responsible staff member on duty. He reviews the clinical information in the aged care CIS to send to Mr Peterson’s new RACH. Bill includes Mr Peterson’s recent clinical information and his strict dietary needs. 
+Mr Peterson has a planned transfer from his current RCH to another RCH closer to where his daughter lives. Bill is a nurse at the RCH and is the responsible staff member on duty. He reviews the clinical information in the clinical CIS to send to Mr Peterson's new RCH. Bill includes Mr Peterson's recent clinical information and his strict dietary needs. 
 
-Bill authors the clinical note document on the aged care CIS and attaches any relevant information associated with the transfer e.g. dietary requirements, medication charts and recent blood test results. Bill uses existing point-to-point transfer mechanisms to send the clinical note document to the receiving RACH system. Bill also sends the authored clinical note document to Mr Peterson’s usual GP. 
+Bill authors the clinical note document on the clinical CIS and attaches any relevant information associated with the transfer e.g. dietary requirements, medication charts and recent blood test results. Bill uses existing point-to-point transfer mechanisms to send the clinical note document to the receiving RCH system. Bill also sends the authored clinical note document to Mr Peterson’s usual GP. 
 
 #### Structured Scenario
 
 <table style="border-collapse: collapse; border:none; width: 100%;">
   <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 1</td>
-    <td style="border: none; border-bottom: 1px solid #ddd;">Mr Peterson has a planned transfer to another residential aged care organisation.</td>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Mr Peterson has a planned transfer to another residential care organisation.</td>
   </tr>
   <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 2</td>
-    <td style="border: none; border-bottom: 1px solid #ddd;">Bill, the responsible staff member on duty, reviews clinical information in the aged care CIS.</td>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Bill, the responsible staff member on duty, reviews clinical information in the clinical CIS.</td>
   </tr>
   <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 3</td>
@@ -144,7 +144,7 @@ Bill authors the clinical note document on the aged care CIS and attaches any re
   </tr>
   <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 4</td>
-    <td style="border: none; border-bottom: 1px solid #ddd;">Bill sends the authored clinical note document and attachments to the receiving aged care CIS using existing point-to-point transfer mechanisms.</td>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Bill sends the authored clinical note document and attachments to the receiving clinical CIS using existing point-to-point transfer mechanisms.</td>
   </tr>
     <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 5</td>
@@ -163,9 +163,9 @@ Mr Peterson requires an after-hours consultation with a GP. The responsible staf
 
 Dr George enters the notes from Mr Peterson’s telehealth consultation into his GP clinical software. 
 
-Dr George needs to send his notes to the aged care CIS and to Mr Peterson’s usual GP. Dr George authors the clinical note document on the GP clinical software then, using existing point-to-point transfer mechanisms, sends the authored clinical note document to the aged care CIS and to Mr Peterson’s usual GP. 
+Dr George needs to send his notes to the clinical CIS and to Mr Peterson’s usual GP. Dr George authors the clinical note document on the GP clinical software then, using existing point-to-point transfer mechanisms, sends the authored clinical note document to the clinical CIS and to Mr Peterson’s usual GP. 
 
-Bill is the responsible staff member on duty at the RACH and reviews the clinical note document received from Dr George and feels confident in actioning documented instructions that confirm those discussed in the telehealth consultation.
+Bill is the responsible staff member on duty at the RCH and reviews the clinical note document received from Dr George and feels confident in actioning documented instructions that confirm those discussed in the telehealth consultation.
 
 #### Structured Scenario
 
@@ -184,11 +184,11 @@ Bill is the responsible staff member on duty at the RACH and reviews the clinica
   </tr>
   <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 4</td>
-    <td style="border: none; border-bottom: 1px solid #ddd;">Dr George sends the authored clinical note document to the aged care CIS and Mr Peterson’s usual GP using existing point-to-point transfer mechanisms.</td>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Dr George sends the authored clinical note document to the clinical CIS and Mr Peterson’s usual GP using existing point-to-point transfer mechanisms.</td>
   </tr>
   <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 5</td>
-    <td style="border: none; border-bottom: 1px solid #ddd;">Bill, the responsible staff member on duty at the RACH, reviews and actions the clinical note document received.</td>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Bill, the responsible staff member on duty at the RCH, reviews and actions the clinical note document received.</td>
   </tr>
 </table>
 

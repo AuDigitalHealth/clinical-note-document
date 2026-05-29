@@ -1,11 +1,11 @@
+
 Profile: CND_Bundle
 Parent: ClinicalDocumentBundle
 Id: cnd-bundle
 Title: "CND Bundle"
-Description: "This profile specialises the [FHIR Clinical Document Bundle](https://build.fhir.org/ig/HL7/fhir-clinical-document/StructureDefinition-clinical-document-bundle.html) for the purposes of the Aged Care Clinical Note Document in Australia."
+Description: "This profile specialises the [FHIR Clinical Document Bundle](https://build.fhir.org/ig/HL7/fhir-clinical-document/StructureDefinition-cnd-bundle.html) for the purposes of the Aged Care Clinical Note Document in Australia."
 
-
-* . ^short = "Australian Aged Care Clinical Note Document Bundle"
+* . ^short = "Australian Clinical Note Document Bundle"
 
 * identifier MS
 
@@ -23,7 +23,6 @@ Description: "This profile specialises the [FHIR Clinical Document Bundle](https
     medication 0..* MS and
     medicationStatement 0..* MS and
     medicationRequest 0..* MS
-    
 
 * entry[patient].resource only CND_Patient
 
@@ -39,4 +38,4 @@ Description: "This profile specialises the [FHIR Clinical Document Bundle](https
 
 * entry[medicationStatement].resource only CND_MedicationStatement
 
-* entry[medicationRequest].resource only AUCoreMedicationRequest
+* entry[medicationRequest].resource only CND_MedicationRequest

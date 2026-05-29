@@ -14,7 +14,7 @@ Id: cnd-composition
 Title: "CND Composition"
 Description: "This profile specialises the [FHIR Clinical Document Composition Profile](https://build.fhir.org/ig/HL7/fhir-clinical-document/StructureDefinition-clinical-document-composition.html) for the purposes of an Aged Care Clinical Note Document in Australia. All the guidelines and conformance requirements defined of the FHIR Clinical Document Composition apply."
 
-* . ^short = "Australian Aged Care Clinical Note Document Composition"
+* . ^short = "Australian Clinical Note Document Composition"
 
 * obeys inv-01-narrative-or-medications-section
 * obeys inv-02-narrative-text-or-entry
@@ -32,8 +32,6 @@ Description: "This profile specialises the [FHIR Clinical Document Composition P
 * category[agedCareClinicalNoteCategory] ^short = "Aged Care Clinical Note Document"
 * category[agedCareClinicalNoteCategory] = $nctis-data-components-1#100.32053
 * category[agedCareClinicalNoteCategory].text = "Aged and Residential Care Clinical Document"
-* category[clinicalnotecategory].text = "Clinical Note Document"
-
 
 * subject only Reference(CND_Patient)
 
@@ -47,8 +45,8 @@ Description: "This profile specialises the [FHIR Clinical Document Composition P
 * section ^slicing.discriminator[=].path = "code"
 * section ^slicing.ordered = false
 * section ^slicing.rules = #open
-* section ^short = "Sections composing the aged care clinical note document."
-* section ^definition = "The root of the sections that make up the aged care clinical note document composition."
+* section ^short = "Sections composing the clinical note document."
+* section ^definition = "The root of the sections that make up the clinical note document composition."
 
 * section.extension contains $section-note named section-note 0..1
 * section.extension[section-note] ^short = "Additional notes that apply to the section (but not to a specific resource)."

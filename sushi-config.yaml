@@ -3,19 +3,19 @@
 # │  used properties are included. For a list of all supported properties and their functions,     │
 # │  see: https://fshschool.org/docs/sushi/configuration/.                                         │
 # ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
-id: au.gov.digitalhealth.accnd
-packageId: au.gov.digitalhealth.accnd
-canonical: http://digitalhealth.gov.au/fhir/accnd
-name: AgedCareClinicalNoteDocument
-title: Aged Care Clinical Note Document
-description: This Implementation Guide defines an Aged Care Clinical Note document within Australian context.
+
+id: au.gov.digitalhealth.cnd
+packageId: au.gov.digitalhealth.cnd
+canonical: http://digitalhealth.gov.au/fhir/cnd
+name: ClinicalNoteDocument
+title: Clinical Note Document
+description: This Implementation Guide defines an Clinical Note document within Australian context.
 jurisdiction: urn:iso:std:iso:3166#AU "Australia"
 
 status: active # draft | active | retired | unknown
 
 releaseLabel: active
 experimental: false
-
 
 version: 26.0.0
 fhirVersion: 4.0.1 # https://www.hl7.org/fhir/valueset-FHIR-version.html

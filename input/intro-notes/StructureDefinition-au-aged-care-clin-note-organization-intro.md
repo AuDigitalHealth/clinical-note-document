@@ -10,5 +10,5 @@ The following are the indented usage scenarios for this profile:
 
 The following are the key changes made to the parent [AU Core Organization](https://build.fhir.org/ig/hl7au/au-fhir-core/StructureDefinition-au-core-organization.html) to meet the requirements of this Implementation Guide:
 
-- At least one `Organization.identifier` is required. The identifier *SHALL* meet the requirements of [AIHW Aged care provider—identifier, X[X\(19\)]](https://meteor.aihw.gov.au/content/774972). The use of HPIO is recommended to meet the requirements of the identifier.
+- At least one `Organization.identifier` is required. The identifier *SHALL* meet the requirements of [AIHW provider identifier, X[X\(19\)]](https://meteor.aihw.gov.au/content/774972). The use of HPIO is recommended to meet the requirements of the identifier.
 - While still optional, if an address is provided it *SHALL* contain a city, `Organization.address.city`, to meet the requirements [AIHW Address components cluster](https://meteor.aihw.gov.au/content/776938).

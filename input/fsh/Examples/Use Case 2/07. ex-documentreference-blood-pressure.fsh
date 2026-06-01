@@ -1,7 +1,7 @@
 Instance: ex-documentreference-blood-pressure
 InstanceOf: CND_DocumentReference
 Usage: #example
-Title: "Example DocumentReference - Blood Pressure Management"
+Title: "Blood Pressure Management"
 Description: "An example of a document reference that conforms to [Clinical Note Document - DocumentReference](StructureDefinition-cnd-documentreference.html) profile. This example represents managing blood pressure guide by the Heart Foundation."
 
 * status = #current

@@ -5,7 +5,7 @@ Id: cnd-documentreference
 Title: "CND DocumentReference"
 Description: "This profile of Document Reference supports Clinical Note Documents attachments such as, pathology reports and medication charts. This profile also supports describing a document that is made available to a system and is used for documents that are not authored and assembled in FHIR e.g. documents whose form is an attachment."
 
-* . ^short = "Australian Clinical Note Document DocumentReference"
+* . ^short = "Clinical Note Document DocumentReference"
 
 * subject only Reference(CND_Patient)
 * author only Reference(CND_Organization or CND_PractitionerRole)

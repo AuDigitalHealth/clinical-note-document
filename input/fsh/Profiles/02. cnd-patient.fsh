@@ -13,13 +13,13 @@ Parent: AUCorePatient
 Id: cnd-patient
 Title: "CND Patient"
 Description: "This profile defines a patient who is a resident or a consumer of Clinical Note Document."
-* . ^short = "Australian Clinical Note Document Patient"
+* . ^short = "Clinical Note Document Patient"
 
 * obeys inv-01-family-name-length-not-absent
 * obeys inv-02-given-name-length-if-not-absent
 
 * extension contains
-    AUInformalCarer named informalCarer 0..1
+    InformalCarer named informalCarer 0..1
 
 * extension[sexParameterForClinicalUse] MS
 

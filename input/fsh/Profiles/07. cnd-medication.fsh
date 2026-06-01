@@ -5,7 +5,7 @@ Id: cnd-medication
 Title: "CND Medication"
 Description: "The purpose of this profile is to provide a representation of a medication for the electronic exchange of health information between individuals, healthcare providers, and the My Health Record system infrastructure in Australia."
 
-* . ^short = "Australian Clinical Note Document Medication"
+* . ^short = "Clinical Note Document Medication"
 
 * extension ^slicing.discriminator.type = #value
 * extension ^slicing.discriminator.path = "url"

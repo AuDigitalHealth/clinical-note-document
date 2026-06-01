@@ -1,7 +1,7 @@
 Instance: ex-composition-anne
 InstanceOf: CND_Composition
 Usage: #example
-Title: "Example Composition - Clinical Note Composition for patient Anne"
+Title: "Clinical Note Composition for patient Anne"
 Description: "An example of a composition that conforms to [Clinical Note Document - Composition](StructureDefinition-cnd-composition.html)."
 
 * extension[information-recipient].extension[type].valueCodeableConcept = $v3-participation-type#PRCP "primary information recipient"

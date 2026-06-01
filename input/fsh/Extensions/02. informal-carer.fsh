@@ -8,8 +8,8 @@ Description: "If indicator is 'Yes', then at least one carer SHOULD be provided.
 Expression: "extension.where(url = 'indicator').value.coding.where(system = 'http://snomed.info/sct').code = '373066001' implies extension.where(url = 'carer').value.exists()"
 Severity: #warning
 
-Extension: AUInformalCarer
-Id: au-informal-carer
+Extension: InformalCarer
+Id: informal-carer
 Title: "Informal Carer"
 Description: "This extension can be used to represent information about an informal carer of a patient. An informal carer includes any person, such as a family member, friend or neighbour, who is giving regular, ongoing assistance to another person. This may provide healthcare providers with additional information on the patients support system and identified contact person. The definition for the patient’s informal carer existence indicator is the same described in the [definition section](https://meteor.aihw.gov.au/content/787901) of the NMDS. Additionally, this extension allows for the representation of the carer information."
 Context: Patient
@@ -25,7 +25,7 @@ Context: Patient
     carer 0..* MS
 
 * extension[indicator].value[x] only CodeableConcept
-* extension[indicator].value[x] from AUInformalCarerExistenceIndicatorValueSet (required)
+* extension[indicator].value[x] from InformalCarerExistenceIndicatorValueSet (required)
 * extension[indicator].value[x] ^short = "Informal carer existence indicator"
 * extension[indicator].value[x] 1..1
 

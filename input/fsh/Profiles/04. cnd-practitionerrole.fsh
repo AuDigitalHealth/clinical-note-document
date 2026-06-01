@@ -5,7 +5,7 @@ Id: cnd-practitionerrole
 Title: "CND PractitionerRole"
 Description: "This profile of PractitionerRole defines a Clinical Note Document Practitioner Role."
 
-* . ^short = "Australian Clinical Note Document PractitionerRole"
+* . ^short = "Clinical Note Document PractitionerRole"
 
 * identifier ^short = "Healthcare provider's identifier"
 * practitioner only Reference(CND_Practitioner)

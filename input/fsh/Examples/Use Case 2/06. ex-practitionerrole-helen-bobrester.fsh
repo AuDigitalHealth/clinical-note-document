@@ -1,7 +1,7 @@
 Instance: ex-practitionerrole-helen-bobrester
 InstanceOf: CND_PractitionerRole
 Usage: #example
-Title: "Example PractitionerRole - Dr Mayo GP at Bobrester Medical Center"
+Title: "Dr Mayo GP at Bobrester Medical Center"
 Description: "An example of a PractitionerRole that conforms to [Clinical Note Document - PractitionerRole](StructureDefinition-cnd-practitionerrole.html). It represent [Dr Mayo](Practitioner-ex-practitioner-helen.html) practicing as a GP at the [Bobrester Medical Center](Organization-ex-organization-bobrester.html)."
 
 * identifier[medicareProvider].value = "1234561A"

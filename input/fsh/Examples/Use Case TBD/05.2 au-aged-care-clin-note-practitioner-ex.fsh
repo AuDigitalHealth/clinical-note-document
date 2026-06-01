@@ -4,8 +4,8 @@
 /*Instance: ex-practitioner-megan
 InstanceOf: CND_Practitioner
 Usage: #example
-Title: "Example Practitioner - Dr Megan Randal"
-Description: "An example of a practitioner, Dr Megan Randal, that conforms to [AU Clinical Note Document - Practitioner](StructureDefinition-au-aged-care-clin-note-practitioner.html) profile."
+Title: "Dr Megan Randal"
+Description: "An example of a practitioner, Dr Megan Randal, that conforms to [Clinical Note Document - Practitioner](StructureDefinition-au-aged-care-clin-note-practitioner.html) profile."
 
 * identifier[hpii].value = "8003613233385129"
 * name.family = "Randal"

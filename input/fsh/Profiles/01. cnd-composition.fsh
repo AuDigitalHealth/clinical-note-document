@@ -12,9 +12,9 @@ Profile: CND_Composition
 Parent: ClinicalDocumentComposition
 Id: cnd-composition
 Title: "CND Composition"
-Description: "This profile specialises the [FHIR Clinical Document Composition Profile](https://build.fhir.org/ig/HL7/fhir-clinical-document/StructureDefinition-clinical-document-composition.html) for the purposes of an Aged Care Clinical Note Document in Australia. All the guidelines and conformance requirements defined of the FHIR Clinical Document Composition apply."
+Description: "This profile specialises the [FHIR Clinical Document Composition Profile](https://build.fhir.org/ig/HL7/fhir-clinical-document/StructureDefinition-clinical-document-composition.html) for the purposes of a Clinical Note Document in Australia. All the guidelines and conformance requirements defined of the FHIR Clinical Document Composition apply."
 
-* . ^short = "Australian Clinical Note Document Composition"
+* . ^short = "Clinical Note Document Composition"
 
 * obeys inv-01-narrative-or-medications-section
 * obeys inv-02-narrative-text-or-entry
@@ -23,19 +23,19 @@ Description: "This profile specialises the [FHIR Clinical Document Composition P
 
 * extension[information-recipient].extension[type].valueCodeableConcept from InformationRecipientTypeVS (required)
 
-* extension[information-recipient].extension[party].valueReference ^short = "If Practitioner details are known, use PractitionerRole profile. Otherwise, use the Organisation profile."
+* extension[information-recipient].extension[party].valueReference ^short = "If Practitioner details are known, use PractitionerRole profile. Otherwise, use the Organization profile."
 * extension[information-recipient].extension[party].valueReference only Reference(CND_Organization or CND_Department or CND_PractitionerRole)
 
 * type  = $nctis-data-components-1#100.32054
 
-* category contains agedCareClinicalNoteCategory 0..1 MS
-* category[agedCareClinicalNoteCategory] ^short = "Aged Care Clinical Note Document"
-* category[agedCareClinicalNoteCategory] = $nctis-data-components-1#100.32053
-* category[agedCareClinicalNoteCategory].text = "Aged and Residential Care Clinical Document"
+* category contains ClinicalNoteCategory 0..1 MS
+* category[ClinicalNoteCategory] ^short = "Clinical Note Document"
+* category[ClinicalNoteCategory] = $nctis-data-components-1#100.32053
+* category[ClinicalNoteCategory].text = "Residential Care Clinical Document"
 
 * subject only Reference(CND_Patient)
 
-* author ^short = "If Practitioner details are known, use PractitionerRole profile. Otherwise, use the Organisation profile."
+* author ^short = "If Practitioner details are known, use PractitionerRole profile. Otherwise, use the Organization profile."
 * author 1..1
 * author only Reference(CND_Organization or CND_PractitionerRole)
 

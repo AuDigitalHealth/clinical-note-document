@@ -1,7 +1,7 @@
 Instance: ex-medicationstatement-rosuvastatin-anne
 InstanceOf: CND_MedicationStatement
 Usage: #example
-Title: "Example MedicationStatement - Rosuvastatin by Dr Mayo for patient Anne"
+Title: "Rosuvastatin by Dr Mayo for patient Anne"
 Description: "An example of medication statement that conforms to [Clinical Note Document - MedicationStatement](StructureDefinition-cnd-medicationstatement.html). This statement was made by [Dr Mayo](Practitioner-ex-practitioner-helen.html) during a visit to [Sunshine Residential Aged Care Home](Organization-ex-organization-sunshine-acrh.html)."
 
 * status = #active

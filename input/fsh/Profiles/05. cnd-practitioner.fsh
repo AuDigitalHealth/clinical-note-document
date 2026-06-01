@@ -7,9 +7,9 @@ Profile: CND_Practitioner
 Parent: AUCorePractitioner
 Id: cnd-practitioner
 Title: "CND Practitioner"
-Description: "This profile defines a practitioner, in an Australian Clinical Note Document context."
+Description: "This profile defines a practitioner, in a Clinical Note Document context."
 
-* . ^short = "Australian Clinical Note Document Practitioner"
+* . ^short = "Clinical Note Document Practitioner"
 
 * identifier 1..*
 * identifier obeys inv-01-practitioner-identifier-length

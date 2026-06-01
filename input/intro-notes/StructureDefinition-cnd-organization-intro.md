@@ -2,8 +2,8 @@
 
 The following are the indented usage scenarios for this profile:
 
-- To represent the [authoring organisation](StructureDefinition-cnd-composition-definitions.html#key_Composition.author) of an Clinical Note document
-- To represent the [intended recipient - organisation](StructureDefinition-cnd-composition-definitions.html#key_Composition.extension:information-recipient.extension:party.value[x]) of an Clinical Note document
+- To represent the [authoring organisation](StructureDefinition-cnd-composition-definitions.html#key_Composition.author) of a Clinical Note document
+- To represent the [intended recipient - organisation](StructureDefinition-cnd-composition-definitions.html#key_Composition.extension:information-recipient.extension:party.value[x]) of a Clinical Note document
 - To represent the [organisation](StructureDefinition-cnd-practitionerrole-definitions.html#key_PractitionerRole.organization) where a certain practitioner role is available
 
 ### Key Changes to AU Core Organization Profile

@@ -1,8 +1,8 @@
 Instance: ex-patient-smith
 InstanceOf: CND_Patient
 Usage: #example
-Title: "Example Patient - Smith"
-Description: "An example of an aged care patient, Smith, that conforms to the [Clinical Note Document - Patient](StructureDefinition-cnd-patient.html). Smith lives at [Sunshine Residential Aged Care Home](Organization-ex-organization-sunshine-acrh.html)."
+Title: "Smith"
+Description: "An example of an aged care patient, John Smith, that conforms to the [Clinical Note Document - Patient](StructureDefinition-cnd-patient.html). John Smith lives at [Sunshine Residential Home](Organization-ex-organization-sunshine-acrh.html)."
 
 * extension[indigenousStatus].valueCoding = $australian-indigenous-status-cs#3 "Both Aboriginal and Torres Strait Islander origin"
 

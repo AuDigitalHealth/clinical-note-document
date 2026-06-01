@@ -1,5 +1,5 @@
-ValueSet: AUInformalCarerExistenceIndicatorValueSet
-Id: au-informal-carer-existence-indicator-vs
+ValueSet: InformalCarerExistenceIndicatorValueSet
+Id: informal-carer-existence-indicator-vs
 Title: "Informal Carer Existence Indicator"
 Description: "The Informal Carer Existence Indicator value set defines concepts for the existence of Informal Carer."
 * ^identifier.system = "urn:ietf:rfc:3986"

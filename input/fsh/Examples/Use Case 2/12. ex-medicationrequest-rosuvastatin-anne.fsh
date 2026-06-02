@@ -2,7 +2,7 @@ Instance: ex-medicationrequest-rosuvastatin-anne
 InstanceOf: CND_MedicationRequest
 Usage: #example
 Title: "Rosuvastatin for patient Anne"
-Description: "An example of a medication request that conforms to [Clinical Note Document - MedicationRequest](StructureDefinition-cnd-medicationrequest.html). This request was authored by [Dr Mayo](Practitioner-ex-practitioner-helen.html) during a visit to [Sunshine Residential Home](Organization-ex-organization-sunshine-acrh.html)."
+Description: "An example of a medication request that conforms to [Clinical Note Document - MedicationRequest](StructureDefinition-cnd-medicationrequest.html). This request was authored by [Dr Mayo](Practitioner-ex-practitioner-helen.html) during a visit to [Sunshine Residential Home](Organization-ex-organization-sunshine-rh.html)."
 
 * status = #active
 * intent = #order

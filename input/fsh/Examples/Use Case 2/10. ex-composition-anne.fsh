@@ -5,7 +5,7 @@ Title: "Clinical Note Composition for patient Anne"
 Description: "An example of a composition that conforms to [Clinical Note Document - Composition](StructureDefinition-cnd-composition.html)."
 
 * extension[information-recipient].extension[type].valueCodeableConcept = $v3-participation-type#PRCP "primary information recipient"
-* extension[information-recipient].extension[party].valueReference = Reference(Organization/ex-organization-sunshine-acrh)
+* extension[information-recipient].extension[party].valueReference = Reference(Organization/ex-organization-sunshine-rh)
 
 * status = #final
 

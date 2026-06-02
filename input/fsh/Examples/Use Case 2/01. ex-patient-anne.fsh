@@ -2,7 +2,7 @@ Instance: ex-patient-anne
 InstanceOf: CND_Patient
 Usage: #example
 Title: "Anne Thompson"
-Description: "An example of a patient, Anne Thompson, that conforms to the [Clinical Note Document - Patient](StructureDefinition-cnd-patient.html). Anne lives at [Sunshine Residential Home](Organization-ex-organization-sunshine-acrh.html)."
+Description: "An example of a patient, Anne Thompson, that conforms to the [Clinical Note Document - Patient](StructureDefinition-cnd-patient.html). Anne lives at [Sunshine Residential Home](Organization-ex-organization-sunshine-rh.html)."
 
 * extension[indigenousStatus].valueCoding = $australian-indigenous-status-cs#1 "Aboriginal but not Torres Strait Islander origin"
 
@@ -33,7 +33,7 @@ Description: "An example of a patient, Anne Thompson, that conforms to the [Clin
 * identifier[=].type.text = "Medical Record Number"
 * identifier[=].system = "urn:oid:2.16.840.1.113883.19.5"
 * identifier[=].value = "123456"
-* identifier[=].assigner = Reference(Organization/ex-organization-sunshine-acrh)
+* identifier[=].assigner = Reference(Organization/ex-organization-sunshine-rh)
 
 * address.use = #home
 * address.line = "123 Sunshine Blvd"

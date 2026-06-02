@@ -1,8 +1,8 @@
-Instance: ex-organization-sunshine-acrh
+Instance: ex-organization-sunshine-rh
 InstanceOf: CND_Organization
 Usage: #example
 Title: "Sunshine Residential Home"
-Description: "An example of an aged care facility, Sunshine Residential Home, that conforms to [Clinical Note Document - Organization](StructureDefinition-cnd-organization.html) profile. Sunshine Residential Home is where (Mrs. Anne Thompson)[Patient-ex-patient-anne.html] resides and where [Dr Mayo](Practitioner-ex-practitioner-helen.html) attends on regular basis."
+Description: "An example of a care facility, Sunshine Residential Home, that conforms to [Clinical Note Document - Organization](StructureDefinition-cnd-organization.html) profile. Sunshine Residential Home is where (Mrs. Anne Thompson)[Patient-ex-patient-anne.html] resides and where [Dr Mayo](Practitioner-ex-practitioner-helen.html) attends on regular basis."
 
 * identifier[hpio].value = "8003626566707032"
 

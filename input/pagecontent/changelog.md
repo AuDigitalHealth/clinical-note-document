@@ -4,6 +4,7 @@
 - Based on FHIR version: 4.0.1
 
 #### Changes in this version
-- Made adjustments to align with the Agency FHIR framework
-- Removed all references of draft from the FHIR IG
+- Updated to align with the Agency FHIR framework
+- Removed all “draft” references from the FHIR IG
+- Expanded the scope of the FHIR IG beyond Aged Care
 

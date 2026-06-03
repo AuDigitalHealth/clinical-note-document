@@ -1,5 +1,5 @@
 <p>
-The clinical note document provides a consistent method of passing clinical information from one healthcare organisation to another in a safe and secure method using existing point-to-point transfer mechanisms.
+The Clinical Note Document provides a consistent method of passing clinical information from one healthcare organisation to another in a safe and secure method using existing point-to-point transfer mechanisms.
 </p>
 
 <p>

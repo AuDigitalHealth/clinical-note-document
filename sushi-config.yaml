@@ -9,7 +9,7 @@ packageId: au.gov.digitalhealth.cnd
 canonical: http://digitalhealth.gov.au/fhir/cnd
 name: ClinicalNoteDocument
 title: Clinical Note Document
-description: This Implementation Guide defines a Clinical Note document within Australian context.
+description: This Implementation Guide defines a Clinical Note Document within Australian context.
 jurisdiction: urn:iso:std:iso:3166#AU "Australia"
 
 status: active # draft | active | retired | unknown

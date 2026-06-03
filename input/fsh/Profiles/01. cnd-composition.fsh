@@ -45,8 +45,8 @@ Description: "This profile specialises the [FHIR Clinical Document Composition P
 * section ^slicing.discriminator[=].path = "code"
 * section ^slicing.ordered = false
 * section ^slicing.rules = #open
-* section ^short = "Sections composing the clinical note document."
-* section ^definition = "The root of the sections that make up the clinical note document composition."
+* section ^short = "Sections composing the Clinical Note Document."
+* section ^definition = "The root of the sections that make up the Clinical Note Document composition."
 
 * section.extension contains $section-note named section-note 0..1
 * section.extension[section-note] ^short = "Additional notes that apply to the section (but not to a specific resource)."

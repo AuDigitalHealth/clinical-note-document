@@ -10,9 +10,6 @@ Description: "An example of a department, Memory Care Unit at Sunshine Residenti
 * identifier.system = "http://terminology.hl7.org/CodeSystem/v2-0203"
 * identifier.value = "81129842694"
 
-* type = $sct#309951009 "Geriatric assessment unit"
-* type.text = "Memory Care Unit"
-
-* name = "Memory Care Unit"
+* name = "Sunshine Memory Care Unit"
 
 * partOf = Reference(Organization/ex-organization-sunshine-rh)

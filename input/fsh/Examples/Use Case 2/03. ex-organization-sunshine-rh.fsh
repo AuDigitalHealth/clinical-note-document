@@ -8,7 +8,7 @@ Description: "An example of a care facility, Sunshine Residential Home, that con
 
 * type.coding[0] = $sct#257652008 "Care facility"
 
-* name = "Sunshine Care Home"
+* name = "Sunshine Residential Home"
 
 * telecom[0].system = #phone
 * telecom[=].value = "(03) 5550 4075"

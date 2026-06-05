@@ -9,6 +9,8 @@ The goal of the Clinical Note Document is to provide a consistent method for pas
 
 This Implementation Guide outlines scenarios where the Clinical Note Document is beneficial and recommends a structured format using FHIR artefacts. At this stage, it doesn't provide any guidance on how the Clinical Note Document may be exchanged. It assumes that already established exchange mechanisms will continue to be used in the first instance.
 
+The Clinical Note Document FHIR Implementation Guide is an open specification, allowing implementers to extend it for their own use cases as long as they meet its conformance requirements.
+
 ### Overview
 The development of the Clinical Note Document has emerged from the clinical information systems requirements workstream (ACCIS), which responded to recommendations 68 and 109 of the [Royal Commission into Quality and Safety](https://www.royalcommission.gov.au/aged-care). 
 The development of the ACCIS requirements identified a gap in how healthcare organisations transfer clinical information to and from a clinical information system (CIS) to another clinical software system where a standard format does not already exist. 

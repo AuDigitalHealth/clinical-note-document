@@ -194,7 +194,7 @@ Bill is the responsible staff member on duty at the RACH and reviews the Clinica
   </tr>
   <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 5</td>
-    <td style="border: none; border-bottom: 1px solid #ddd;">Dr George sends the authored Clinical Note Document to the CIS and Mr Peterson’s usual GP using existing point-to-point transfer mechanisms.</td>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Dr George sends the authored Clinical Note Document to the RACH CIS and Mr Peterson’s usual GP using existing point-to-point transfer mechanisms.</td>
   </tr>
   <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 6</td>

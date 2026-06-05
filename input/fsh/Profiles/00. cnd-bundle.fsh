@@ -5,6 +5,7 @@ Id: cnd-bundle
 Title: "CND Bundle"
 Description: "This profile specialises the [FHIR Clinical Document Bundle](https://build.fhir.org/ig/HL7/fhir-clinical-document/StructureDefinition-cnd-bundle.html) for the purposes of the Clinical Note Document in Australia."
 
+* ^purpose = "This profile defines the bundle structure for a Clinical Note Document in Australia, ensuring consistent packaging of clinical note content including the composition and all referenced resources for electronic exchange between healthcare providers."
 * . ^short = "Clinical Note Document Bundle"
 
 * identifier MS
@@ -38,4 +39,4 @@ Description: "This profile specialises the [FHIR Clinical Document Bundle](https
 
 * entry[medicationStatement].resource only CND_MedicationStatement
 
-* entry[medicationRequest].resource only CND_MedicationRequest
+* entry[medicationRequest].resource only AUCoreMedicationRequest

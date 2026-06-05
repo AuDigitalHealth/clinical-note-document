@@ -5,6 +5,7 @@ Id: cnd-medicationstatement
 Title: "CND MedicationStatement"
 Description: "This profile defines a medication statement structure that localises core concepts, including terminology, for use in a Clinical Note Document context. A medication statement is a statement of current and/or past medications taken by the patient. This is not a prescription or a legally recognised medicine chart."
 
+* ^purpose = "This profile defines medication statement requirements for a Clinical Note Document in Australia, ensuring consistent capture of current and past medication information including dosage details for inclusion in clinical notes exchanged between healthcare providers."
 * . ^short = "Clinical Note Document MedicationStatement"
 
 * medicationReference only Reference(CND_Medication)

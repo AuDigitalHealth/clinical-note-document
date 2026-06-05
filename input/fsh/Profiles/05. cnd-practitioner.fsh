@@ -9,6 +9,7 @@ Id: cnd-practitioner
 Title: "CND Practitioner"
 Description: "This profile defines a practitioner, in a Clinical Note Document context."
 
+* ^purpose = "This profile defines practitioner identification and demographic requirements for a Clinical Note Document in Australia, ensuring consistent capture of healthcare provider details including professional identifiers, qualifications, and contact information for clinical note authoring attribution."
 * . ^short = "Clinical Note Document Practitioner"
 
 * identifier 1..*

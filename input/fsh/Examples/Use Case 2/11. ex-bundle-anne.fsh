@@ -2,7 +2,7 @@ Instance: ex-bundle-anne
 InstanceOf: CND_Bundle
 Usage: #example
 Title: "Clinical Note Document Bundle"
-Description: "An example of a document Bundle that conforms to the requirements of a Clinical Note Document. This example is a representation of [Use Case 2](use-cases.html#author-clinical-note-document-with-a-pdf-attachment-in-a-gp-clinic-system)."
+Description: "An example of a document Bundle that conforms to the requirements of a Clinical Note Document. This example is a representation of [Use Case 2](use-cases.html#author-clinical-note-document-with-a-pdf-attachment-in-a-gp-cis)."
 
 * meta.lastUpdated =  "2025-03-17T08:39:24+10:00"
 * language = #en-AU

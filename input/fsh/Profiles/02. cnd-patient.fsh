@@ -13,6 +13,8 @@ Parent: AUCorePatient
 Id: cnd-patient
 Title: "CND Patient"
 Description: "This profile defines a patient or a consumer of Clinical Note Document."
+
+* ^purpose = "This profile defines patient identification and demographic requirements for a Clinical Note Document in Australia, ensuring consistent capture of consumer details including name and identity information for clinical note exchange across healthcare settings."
 * . ^short = "Clinical Note Document Patient"
 
 * obeys inv-01-family-name-length-not-absent

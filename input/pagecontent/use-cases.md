@@ -182,7 +182,7 @@ Bill is the responsible staff member on duty at the RACH and reviews the Clinica
   </tr>  
   <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 2</td>
-    <td style="border: none; border-bottom: 1px solid #ddd;">Dr Gerge takes notes during the consultation.</td>
+    <td style="border: none; border-bottom: 1px solid #ddd;">Dr George takes notes during the consultation.</td>
   </tr>  
   <tr style="border: none;">
     <td style="border: none; border-bottom: 1px solid #ddd;">Step 3</td>

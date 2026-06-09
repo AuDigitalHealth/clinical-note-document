@@ -2,7 +2,7 @@ Instance: ex-practitioner-helen
 InstanceOf: CND_Practitioner
 Usage: #example
 Title: "Dr Helen Mayo"
-Description: "An example of a practitioner, Dr Helen Mayo, that conforms to [Clinical Note Document - Practitioner](StructureDefinition-cnd-practitioner.html) profile. Dr Mayo practices at the [Bobrester Medical Center](Organization-ex-organization-bobrester.html) as a GP and visit [Sunshine Residential Home](Organization-ex-organization-sunshine-rh.html) on regular basis."
+Description: "An example of a practitioner, Dr Helen Mayo, that conforms to [Clinical Note Document - Practitioner](StructureDefinition-cnd-practitioner.html) profile. Dr Mayo practices at the [Bobrester Medical Center](Organization-ex-organization-bobrester.html) as a GP and visits [Sunshine Residential Home](Organization-ex-organization-sunshine-rh.html) on regular basis."
 
 * identifier[hpii].value = "8003619900015717"
 

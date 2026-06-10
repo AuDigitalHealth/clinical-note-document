@@ -94,6 +94,8 @@ pages:
     title: Examples
   support.md:
     title: Support
+    known-issues.md:
+      title: Known Issues
     downloads.md:
       title: Downloads 
   changelog.md:
@@ -169,6 +171,7 @@ menu:
     Terminology: terminology-artefacts.html
   Examples: examples.html
   Support:
+    "Known Issues": known-issues.html
     "Downloads": downloads.html
   Change Log: changelog.html
   Licence and Legal: legal.html

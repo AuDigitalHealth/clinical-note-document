@@ -1,11 +1,11 @@
 Invariant: inv-01-carer-indicator-error
 Description: "If indicator is not 'Yes', then no carers SHALL be provided."
-Expression: "extension.where(url = 'indicator').value.coding.where(system = 'http://snomed.info/sct').code != '373066001' implies extension.where(url = 'carer').empty()"
+Expression: "extension.where(url = 'indicator').value.coding.where(system = 'http://snomed.info/sct' and code = '373066001').empty() implies extension.where(url = 'carer').empty()"
 Severity: #error
 
 Invariant: inv-02-carer-indicator-warning
 Description: "If indicator is 'Yes', then at least one carer SHOULD be provided."
-Expression: "extension.where(url = 'indicator').value.coding.where(system = 'http://snomed.info/sct').code = '373066001' implies extension.where(url = 'carer').value.exists()"
+Expression: "extension.where(url = 'indicator').value.coding.where(system = 'http://snomed.info/sct' and code = '373066001').exists() implies extension.where(url = 'carer').value.exists()"
 Severity: #warning
 
 Extension: InformalCarer

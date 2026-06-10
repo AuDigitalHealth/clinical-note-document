@@ -1,12 +1,12 @@
 Invariant: inv-01-narrative-or-medications-section
 Description: "Composition must have either a sectionNarrative or a sectionMedications section."
 * severity = #error
-* expression = "section.where(code.coding.code = '61149-1').exists() or section.where(code.coding.code = '10160-0').exists()"
+* expression = "section.where(code.coding.where(code = '61149-1').exists()).exists() or section.where(code.coding.where(code = '10160-0').exists()).exists()"
 
 Invariant: inv-02-narrative-text-or-entry
 Description: "section[sectionNarrative] must have either text or at least one entry with a DocumentReference."
 * severity = #error
-* expression = "section.where(code.coding.code = '61149-1').all(text.exists() or entry.resolve().ofType(DocumentReference).exists())"
+* expression = "section.where(code.coding.where(code = '61149-1').exists()).all(text.exists() or entry.resolve().ofType(DocumentReference).exists())"
 
 Profile: CND_Composition
 Parent: ClinicalDocumentComposition

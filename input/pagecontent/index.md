@@ -49,9 +49,30 @@ This guide is divided into several pages which are listed at the top of each pag
   - [Terminology Artefacts](terminology-artefacts.html): This page lists the FHIR terminology that are defined in this guide.
 - [Examples](examples.html): This page lists all the examples used in this Implementation Guide.
 - [Support](downloads.html): This section provides support resources for implementers.
+  - [Known Issues](known-issues.html): This page lists known issues with this specification at the time of publishing along with their descriptions.
   - [Downloads](downloads.html): This page provides links to downloadable artefacts including the Agency FHIR NPM package.
 - [Change Log](changelog.html): This page documents the version history and changes made to this implementation guide across different releases.
 - [Licence and Legal](legal.html): This page lists the licensing, copyright, and disclaimers under which this guide is issued.
+
+### Document purpose and scope
+
+The primary aim of this implementation guide is to support implementers adopting the Clinical Note Document (CND) using [FHIR, Release 4 (v{{ site.data.fhir.version }}) [HL7FHIR4]](#HL7FHIR4). It provides the technical specifications, FHIR profiles, extensions, and terminology definitions required to create and consume interoperable Clinical Note Documents across healthcare organisations.
+
+This document describes specific conformance expectations such as profile obligations, cardinality and terminology constraints, validation requirements, and implementation guidance needed for consistent CND exchange. Other requirements, such as local workflow design, user interface behaviour, and organisation-specific operational processes, are managed separately and remain the responsibility of implementing systems.
+
+Reference has been made to International and Australian Standards, and to Standards from HL7. The following standards are referred to in the text in such a way that some or all of its content constitutes requirements for the purposes of this specification:
+* [FHIR, Release 4 (v{{ site.data.fhir.version }}) [HL7FHIR4]](#HL7FHIR4)
+* [Australian Base Profiles Implementation Guide [HL7AUBIG]](#HL7AUBIG)
+* [Australian Core Profiles Implementation Guide [HL7AUCIG]](#HL7AUCIG)
+* [FHIRPath Specification v2.0.0 [HL7FHIRPATH]](#HL7FHIRPATH)
+
+Wherever possible, material in this specification is based on existing standards. All efforts have been made to minimise divergence from the HL7 Australia standards ([AU Core [HL7AUCIG]](#HL7AUCIG) and [AU Base [HL7AUBIG]](#HL7AUBIG)) to provide for system interoperability and compatibility with other profiles. Issues of an editorial nature in the source material (such as spelling or punctuation errors) are intentionally reproduced. For a list of known issues (see below).
+
+### Intended audience
+
+This implementation guide is aimed at software development teams, architects, and designers that integrate with the Health Connect Provider Directory system.
+
+This implementation guide and related artefacts are technical in nature and the audience is expected to be familiar with the language of health data specifications and to have some familiarity with health information standards and specifications, such as FHIR.
 
 ### Relationships with other work
 
@@ -66,3 +87,17 @@ This implementation guide builds on other specifications, helping ensure a consi
 ### Global profiles
 
 {% include globals-table.xhtml %}
+
+### References
+
+|[<a name="HL7AUBIG">HL7AUBIG</a>]| HL7 Australia, FHIR R4 standard for AU Base Implementation Guide, v6.0.0|
+||[https://hl7.org.au/fhir/6.0.0/index.html](https://hl7.org.au/fhir/6.0.0/index.html)|  
+
+|[<a name="HL7FHIR4">HL7FHIR4</a>]|Health Level Seven, Inc., 30 October 2019, FHIR R4.|
+||[http://hl7.org/fhir/R4/](http://hl7.org/fhir/R4/)|
+
+|[<a name="HL7AUCIG">HL7AUCIG</a>]| HL7 Australia, FHIR R4 standard for AU Core Implementation Guide, v2.0.0|
+||[https://hl7.org.au/fhir/core/2.0.0/index.html](https://hl7.org.au/fhir/core/2.0.0/index.html)|  
+
+|[<a name="HL7FHIRPATH">HL7FHIRPATH</a>]| HL7 International, FHIRPath Specification, v2.0.0|
+||[http://hl7.org/fhirpath](http://hl7.org/fhirpath)|

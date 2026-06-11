@@ -65,6 +65,7 @@ Reference has been made to International and Australian Standards, and to Standa
 * [Australian Base Profiles Implementation Guide [HL7AUBIG]](#HL7AUBIG)
 * [Australian Core Profiles Implementation Guide [HL7AUCIG]](#HL7AUCIG)
 * [FHIRPath Specification v2.0.0 [HL7FHIRPATH]](#HL7FHIRPATH)
+* [FHIR Clinical Documents v1.0.1 [HL7FHIRCDIG]](#HL7FHIRCDIG)
 
 Wherever possible, material in this specification is based on existing standards. All efforts have been made to minimise divergence from the HL7 Australia standards ([AU Core [HL7AUCIG]](#HL7AUCIG) and [AU Base [HL7AUBIG]](#HL7AUBIG)) to provide for system interoperability and compatibility with other profiles. Issues of an editorial nature in the source material (such as spelling or punctuation errors) are intentionally reproduced.
 
@@ -101,3 +102,6 @@ This implementation guide builds on other specifications, helping ensure a consi
 
 |[<a name="HL7FHIRPATH">HL7FHIRPATH</a>]| HL7 International, FHIRPath Specification, v2.0.0|
 ||[http://hl7.org/fhirpath](http://hl7.org/fhirpath)|
+
+|[<a name="HL7FHIRCDIG">HL7FHIRCDIG</a>]|Health Level Seven, Inc., 30 January 2026, v.1.0.1|
+||[https://hl7.org/fhir/uv/fhir-clinical-document/en/](https://hl7.org/fhir/uv/fhir-clinical-document/en/)|

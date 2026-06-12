@@ -12,7 +12,7 @@ Profile: CND_Composition
 Parent: ClinicalDocumentComposition
 Id: cnd-composition
 Title: "CND Composition"
-Description: "This profile specialises the [FHIR Clinical Document Composition Profile](https://build.fhir.org/ig/HL7/fhir-clinical-document/StructureDefinition-clinical-document-composition.html) for the purposes of a Clinical Note Document in Australia. All the guidelines and conformance requirements defined of the FHIR Clinical Document Composition apply."
+Description: "This profile specialises the [FHIR Clinical Document Composition Profile](https://hl7.org/fhir/uv/fhir-clinical-document/en/StructureDefinition-clinical-document-composition.html) for the purposes of a Clinical Note Document in Australia. All the guidelines and conformance requirements defined of the FHIR Clinical Document Composition apply."
 
 * ^purpose = "This profile defines the composition structure for a Clinical Note Document in Australia, ensuring consistent organisation of clinical note content including narrative sections and medication information for exchange between healthcare providers."
 * . ^short = "Clinical Note Document Composition"

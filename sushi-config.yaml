@@ -22,8 +22,7 @@ fhirVersion: 4.0.1 # https://www.hl7.org/fhir/valueset-FHIR-version.html
 language: en
 
 copyrightYear: 2026+
-copyright: >-
-  Copyright © 2026 Australian Digital Health Agency - All rights reserved. This content is licensed under a Creative Commons Attribution 4.0 International License. See https://creativecommons.org/licenses/by/4.0/.
+copyright: This content is licensed under a Creative Commons Attribution 4.0 International License. See [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/)
 license: CC-BY-4.0 # https://www.hl7.org/fhir/valueset-spdx-license.html
 
 publisher:
@@ -131,15 +130,17 @@ parameters:  # see https://confluence.hl7.org/display/FHIR/Implementation+Guide+
   apply-publisher: true
   apply-version: true
   apply-license: true
+  apply-copyright: true
+  default-copyright: true
   propagate-status: true
   pin-canonicals: pin-multiples
-#   show-inherited-invariants: false
-#   usage-stats-opt-out: true
-#   excludexml: false
-#   excludejson: false
-#   excludettl: false
-#   excludemap: true
-#   shownav: false
+  show-inherited-invariants: false
+  usage-stats-opt-out: true
+  excludexml: false
+  excludejson: false
+  excludettl: false
+  excludemap: true
+  shownav: false
 #  logging:
 #     - tx #tx: Messages describing the use of the terminology server (for debugging)
 #     - html #html: Log when validating an html page (troubleshooting only - leave off)

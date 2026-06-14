@@ -7,7 +7,7 @@ Profile: CND_Practitioner
 Parent: AUCorePractitioner
 Id: cnd-practitioner
 Title: "CND Practitioner"
-Description: "This profile defines a practitioner, in a Clinical Note Document context."
+Description: "This profile constrains [AU Core Practitioner](https://hl7.org.au/fhir/core/StructureDefinition-au-core-practitioner.html) to meet the requirements of this Implementation Guide for a practitioner. Implementers are highly encouraged to review AU Core Practitioner profile before using this profile. This profile defines a practitioner, in a Clinical Note Document context. "
 
 * ^purpose = "This profile defines practitioner identification and demographic requirements for a Clinical Note Document in Australia, ensuring consistent capture of healthcare provider details including professional identifiers, qualifications, and contact information for clinical note authoring attribution."
 * . ^short = "Clinical Note Document Practitioner"

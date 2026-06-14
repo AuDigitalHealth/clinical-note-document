@@ -12,7 +12,7 @@ Profile: CND_Patient
 Parent: AUCorePatient
 Id: cnd-patient
 Title: "CND Patient"
-Description: "This profile defines a patient or a consumer of Clinical Note Document."
+Description: "This profile constrains [AU Core Patient](https://hl7.org.au/fhir/core/StructureDefinition-au-core-patient.html) to meet the requirements of this Implementation Guide for a patient or consumer. Implementers are highly encouraged to review AU Core Patient profile before using this profile. This profile defines a patient or a consumer of Clinical Note Document. "
 
 * ^purpose = "This profile defines patient identification and demographic requirements for a Clinical Note Document in Australia, ensuring consistent capture of consumer details including name and identity information for clinical note exchange across healthcare settings."
 * . ^short = "Clinical Note Document Patient"

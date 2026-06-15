@@ -7,9 +7,9 @@ Profile: CND_Organization
 Parent: AUCoreOrganization
 Id: cnd-organization
 Title: "CND Organization"
-Description: "This profile constrains [AU Core Organization](https://hl7.org.au/fhir/core/StructureDefinition-au-core-organization.html) to meet the requirements of this Implementation Guide for a healthcare organisation department or unit. Implementers are highly encouraged to review AU Core Organization profile before using this profile."
+Description: "This profile constrains [AU Core Organization](https://hl7.org.au/fhir/core/StructureDefinition-au-core-organization.html) to meet the requirements of this Implementation Guide for a healthcare organisation. Implementers are highly encouraged to review AU Core Organization profile before using this profile."
 
-* ^purpose = "This profile defines healthcare department or unit representation for a Clinical Note Document in Australia, ensuring consistent capture of sub-organisational details for clinical note authoring attribution and routing within healthcare organisations. "
+* ^purpose = "This profile defines healthcare organisation representation for a Clinical Note Document in Australia, ensuring consistent capture of organisational identifiers and address information for clinical note authoring, routing, and attribution."
 * . ^short = "Clinical Note Document Organization"
 
 * identifier 1..*

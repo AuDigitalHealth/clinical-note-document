@@ -14,7 +14,7 @@ jurisdiction: urn:iso:std:iso:3166#AU "Australia"
 
 status: active # draft | active | retired | unknown
 
-releaseLabel: active
+# releaseLabel: active
 experimental: false
 
 version: 26.0.0
@@ -147,7 +147,6 @@ parameters:  # see https://confluence.hl7.org/display/FHIR/Implementation+Guide+
 #     - generate #generate: Log when producing an individual resource (troubleshooting only - leave off)
 #     - init #init: Messages describing the start up process (for debugging)
 #     - progress #progress: Overall progress messages
-#   releaselabel: CI Build
 #
 # ╭────────────────────────────────────────────menu.xml────────────────────────────────────────────╮
 # │ The menu property will be used to generate the input/menu.xml file. The menu is represented    │

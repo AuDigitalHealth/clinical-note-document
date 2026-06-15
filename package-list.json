@@ -1,0 +1,24 @@
+{
+  "list" : [{
+    "version" : "current",
+      "path" : "http://digitalhealth.gov.au/fhir/cnd",
+    "status" : "ci-build",
+    "sequence" : "ci-build",
+    "desc" : "Latest released draft build"
+  },
+  {
+    "version" : "26.0.0",
+      "path" : "http://digitalhealth.gov.au/fhir/cnd/26.0.0",
+    "status" : "release",
+    "sequence" : "CND Release 1.0",
+    "fhirversion" : "4.0.1",
+    "date" : "2026-06-15",
+    "current" : true,
+    "desc" : "This is an implementation guide of the HL7™ FHIR® specification for the Clinical Note Document."
+  }],
+    "package-id" : "au.gov.digitalhealth.cnd",
+  "canonical" : "http://digitalhealth.gov.au/fhir/cnd/26.0.0",
+  "title" : "Clinical Note Document (CND)",
+  "category" : "Administration",
+  "introduction" : "Official implementation guide for au.gov.digitalhealth.cnd"
+}

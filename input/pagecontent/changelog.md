@@ -1,5 +1,5 @@
 ### Release 26.0.0 (initial release)
-- Publication date: 2026-05-xx
+- Publication date: 2026-06-16
 - Publication status: active
 - Based on FHIR version: 4.0.1
 

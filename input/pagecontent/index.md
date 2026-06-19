@@ -71,7 +71,7 @@ Wherever possible, material in this specification is based on existing standards
 
 ### Intended audience
 
-This implementation guide is aimed at software development teams, architects, and designers that integrate with the Clinical Note Document system.
+This implementation guide is aimed at software development teams, architects, and designers that implement the Clinical Note Document.
 
 This implementation guide and related artefacts are technical in nature and the audience is expected to be familiar with the language of health data specifications and to have some familiarity with health information standards and specifications, such as FHIR.
 

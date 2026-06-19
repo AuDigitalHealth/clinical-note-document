@@ -43,7 +43,7 @@ This guide is divided into several pages which are listed at the top of each pag
   - [Terminology](terminology-guidance.html): This page provide guidance on some key terminology concepts that are key for interoperability.
   - [Author and Recipient](author-and-recipient.html): This page provides guidance on how to represent authoring and receiving parties of the Clinical Note Document.
   - [Use Cases](use-cases.html): This page highlights some potential use cases for the Clinical Note Document.
-- [Security and Privacy](security-and-privacy.html): This page provides Security requirements including TLS encryption standards, FHIR communications security, and privacy obligations for Health Connect Provider Directory implementations.
+- [Security and Privacy](security-and-privacy.html): This page provides Security requirements including TLS encryption standards, FHIR communications security, and privacy obligations for Clinical Note Document implementations.
 - [FHIR Artefacts](artifacts.html): These pages provide detailed descriptions and formal definitions for all the FHIR artefacts defined in this guide.
   - [Profiles and Extensions](profiles-and-extensions.html): This page lists the FHIR profiles and extensions that are defined in this guide.
   - [Terminology Artefacts](terminology-artefacts.html): This page lists the FHIR terminology that are defined in this guide.
@@ -71,7 +71,7 @@ Wherever possible, material in this specification is based on existing standards
 
 ### Intended audience
 
-This implementation guide is aimed at software development teams, architects, and designers that integrate with the Health Connect Provider Directory system.
+This implementation guide is aimed at software development teams, architects, and designers that integrate with the Clinical Note Document system.
 
 This implementation guide and related artefacts are technical in nature and the audience is expected to be familiar with the language of health data specifications and to have some familiarity with health information standards and specifications, such as FHIR.
 

@@ -10,6 +10,11 @@
 
 {% include disclaimers-creativecommons.md %}
 
+### Australian Institute of Health and Welfare (AIHW)
+
+This Clinical Note Document FHIR Implementation Guide incorporates data elements sourced from the Australian Institute of Health and Welfare (AIHW) Metadata Online Registry (METEOR) data standards.
+This material is licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence. ©Australian Institute of Health and Welfare 2026. Source frameworks, definitions, and registers can be accessed via the AIHW Metadata Online Registry (METEOR).
+
 ### Regenstrief Institute (LOINC)
 
 {% include disclaimers-loinc.md %}

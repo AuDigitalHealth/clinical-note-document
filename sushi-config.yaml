@@ -43,7 +43,7 @@ contact:
 #
 dependencies:
   hl7.fhir.uv.fhir-clinical-document: 
-    version: 1.0.1
+    version: 1.1.0
     uri: http://hl7.org/fhir/uv/fhir-clinical-document/ImplementationGuide/hl7.fhir.uv.fhir-clinical-document
   hl7.fhir.au.base:
     version: 6.0.0
